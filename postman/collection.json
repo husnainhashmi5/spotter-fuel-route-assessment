@@ -1,0 +1,300 @@
+{
+  "info": {
+    "_postman_id": "30bd3b6d-3a7a-42c4-a553-dae5eb152ce0",
+    "name": "Route & Refuel — US Fuel Route API",
+    "description": "Run after migrating and importing both station files. Select the Local environment, then run requests in order. Known City, ST endpoints resolve from the bundled GeoNames lookup; coordinate and recognized-city trips use zero external geocoding calls and 1–3 routing calls before caching. Street addresses, ambiguous names, or unrecognized queries fall back to cached Nominatim. Public providers require internet and may return 422 for insufficient station coverage or 502 for provider failure. Repeated-cache assertions assume the immediately preceding coordinate request succeeded. No API key or CSRF token is required by this public stateless JSON API.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:8000",
+      "type": "string"
+    }
+  ],
+  "event": [
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "const data = pm.response.json();",
+          "if (pm.response.code === 200 && data.summary) {",
+          "  const s = data.summary;",
+          "  pm.test('Routing requests stay within the three-call budget', function () {",
+          "    pm.expect(data.metadata.routing_api_calls).to.be.within(0, 3);",
+          "    pm.expect(data.metadata.geocoding_api_calls).to.be.within(0, 2);",
+          "    pm.expect(data.metadata.range_verified).to.eql(true);",
+          "  });",
+          "  pm.test('Returned route and stop summary are consistent', function () {",
+          "    pm.expect(data.route.type).to.eql('Feature');",
+          "    pm.expect(data.route.geometry.type).to.eql('LineString');",
+          "    pm.expect(data.route.geometry.coordinates.length).to.be.above(1);",
+          "    pm.expect(s.stop_count).to.eql(data.fuel_stops.length);",
+          "    pm.expect(Number(s.total_fuel_cost_usd)).to.be.at.least(0);",
+          "    const balance = Number(s.initial_fuel_gallons) + Number(s.fuel_purchased_gallons) - Number(s.fuel_consumed_gallons);",
+          "    pm.expect(Math.abs(balance - Number(s.final_fuel_gallons))).to.be.below(0.00001);",
+          "    pm.expect(Number(s.final_fuel_gallons)).to.be.within(0, 50.000001);",
+          "  });",
+          "  pm.test('Purchase costs reconcile within displayed rounding', function () {",
+          "    const total = data.fuel_stops.reduce((sum, stop) => sum + Number(stop.cost), 0);",
+          "    pm.expect(Math.abs(total - Number(s.total_fuel_cost_usd))).to.be.at.most(0.005 * (data.fuel_stops.length + 1) + 0.000001);",
+          "  });",
+          "  pm.test('Displayed fuel purchases respect tank capacity and road progress', function () {",
+          "    let progress = 0;",
+          "    let fuel = Number(s.initial_fuel_gallons);",
+          "    data.fuel_stops.forEach(function (stop) {",
+          "      const position = Number(stop.distance_miles);",
+          "      pm.expect(position + 0.02).to.be.at.least(progress);",
+          "      pm.expect(position - progress).to.be.at.most(fuel * 10 + 0.02);",
+          "      pm.expect(Number(stop.gallons)).to.be.above(0);",
+          "      pm.expect(Number(stop.price_per_gallon)).to.be.above(0);",
+          "      pm.expect(Number(stop.arrival_fuel_gallons)).to.be.within(0, 50.000001);",
+          "      pm.expect(Number(stop.departure_fuel_gallons)).to.be.within(0, 50.000001);",
+          "      progress = position;",
+          "      fuel = Number(stop.departure_fuel_gallons);",
+          "    });",
+          "    pm.expect(Number(s.distance_miles) - progress).to.be.at.most(fuel * 10 + 0.02);",
+          "  });",
+          "}"
+        ]
+      }
+    }
+  ],
+  "item": [
+    {
+      "name": "Health — current station coverage",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{base_url}}/api/health/",
+        "description": "Reports actual imported and geolocated station counts."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Service is healthy', function () { pm.response.to.have.status(200); pm.expect(pm.response.json().status).to.eql('ok'); });",
+              "pm.test('Coverage counts reconcile', function () { const c = pm.response.json().coverage; pm.expect(c.station_count).to.be.at.least(0); pm.expect(c.geocoded_station_count).to.be.at.least(0); pm.expect(c.geocoded_station_count + c.stations_missing_coordinates).to.eql(c.station_count); });"
+            ]
+          }
+        }
+      ],
+      "response": []
+    },
+    {
+      "name": "City route — Chicago to Los Angeles",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"start\": \"Chicago, IL\",\n  \"finish\": \"Los Angeles, CA\",\n  \"initial_fuel_gallons\": 50\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": "{{base_url}}/api/routes/",
+        "description": "Longer city route. Chicago, IL and Los Angeles, CA resolve locally from GeoNames to representative city endpoints, requiring zero external geocoding calls. At most three routing requests are used before caching. Success depends on located-station coverage; station coordinates remain independently sourced."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Route is available', function () { pm.response.to.have.status(200); });"
+            ]
+          }
+        }
+      ],
+      "response": []
+    },
+    {
+      "name": "Coordinate route — Chicago to Los Angeles",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"start\": {\n    \"latitude\": 41.8781,\n    \"longitude\": -87.6298\n  },\n  \"finish\": {\n    \"latitude\": 34.0522,\n    \"longitude\": -118.2437\n  },\n  \"initial_fuel_gallons\": 50\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": "{{base_url}}/api/routes/",
+        "description": "Avoids endpoint geocoding. Run immediately before the repeat request to warm the provider cache."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Route is available', function () { pm.response.to.have.status(200); });",
+              "if (pm.response.code === 200) {",
+              "  pm.test('Coordinates avoid geocoding', function () { pm.expect(pm.response.json().metadata.geocoding_api_calls).to.eql(0); });",
+              "  pm.environment.set('last_coordinate_summary', JSON.stringify(pm.response.json().summary));",
+              "}"
+            ]
+          }
+        }
+      ],
+      "response": []
+    },
+    {
+      "name": "Repeat coordinate route — cache check",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"start\": {\n    \"latitude\": 41.8781,\n    \"longitude\": -87.6298\n  },\n  \"finish\": {\n    \"latitude\": 34.0522,\n    \"longitude\": -118.2437\n  },\n  \"initial_fuel_gallons\": 50\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": "{{base_url}}/api/routes/",
+        "description": "Exact repeat of the preceding coordinate request. Successful warmed requests should make zero outbound routing/geocoding calls. This is a network-call check, not a latency benchmark."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Route is available', function () { pm.response.to.have.status(200); });",
+              "if (pm.response.code === 200) {",
+              "  pm.test('Warm request uses cached providers', function () { const m = pm.response.json().metadata; pm.expect(m.routing_api_calls).to.eql(0); pm.expect(m.geocoding_api_calls).to.eql(0); pm.expect(m.provider_cache_hits).to.be.above(0); });",
+              "  pm.test('Repeat returns the same trip summary', function () { const saved = pm.environment.get('last_coordinate_summary'); pm.expect(saved, 'Run the preceding coordinate request first').to.be.a('string'); pm.expect(pm.response.json().summary).to.deep.eql(JSON.parse(saved)); });",
+              "}"
+            ]
+          }
+        }
+      ],
+      "response": []
+    },
+    {
+      "name": "Short route — Dallas to Austin",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"start\": {\n    \"latitude\": 32.7767,\n    \"longitude\": -96.797\n  },\n  \"finish\": {\n    \"latitude\": 30.2672,\n    \"longitude\": -97.7431\n  },\n  \"initial_fuel_gallons\": 50\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": "{{base_url}}/api/routes/",
+        "description": "A full starting tank should cover this trip. Additional purchase cost is zero; fuel consumption remains positive."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Route is available', function () { pm.response.to.have.status(200); });",
+              "if (pm.response.code === 200) {",
+              "  pm.test('Starting fuel covers this short route', function () { const d = pm.response.json(); pm.expect(d.fuel_stops).to.have.lengthOf(0); pm.expect(Number(d.summary.total_fuel_cost_usd)).to.eql(0); pm.expect(Number(d.summary.fuel_purchased_gallons)).to.eql(0); pm.expect(Number(d.summary.fuel_consumed_gallons)).to.be.above(0); pm.expect(d.metadata.routing_api_calls).to.be.within(0, 1); pm.expect(d.metadata.geocoding_api_calls).to.eql(0); });",
+              "}"
+            ]
+          }
+        }
+      ],
+      "response": []
+    },
+    {
+      "name": "Invalid input — missing finish",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"start\": \"Chicago, IL\",\n  \"initial_fuel_gallons\": 50\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": "{{base_url}}/api/routes/",
+        "description": "Validation occurs before provider work; this request requires no external API availability."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Missing finish returns a stable validation error', function () { pm.response.to.have.status(400); const error = pm.response.json().error; pm.expect(error.code).to.eql('invalid_input'); pm.expect(error.message).to.be.a('string').and.not.empty; });"
+            ]
+          }
+        }
+      ],
+      "response": []
+    },
+    {
+      "name": "OpenAPI schema",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{base_url}}/api/schema/",
+        "description": "Discover the route request schema and documented response statuses."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('OpenAPI contract is available', function () { pm.response.to.have.status(200); const schema = pm.response.json(); pm.expect(schema.openapi).to.eql('3.1.0'); pm.expect(schema.paths['/api/routes/'].post).to.have.property('requestBody'); });"
+            ]
+          }
+        }
+      ],
+      "response": []
+    }
+  ]
+}

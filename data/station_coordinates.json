@@ -1,0 +1,5877 @@
+{
+  "10015": {
+    "latitude": 36.2050563,
+    "longitude": -86.7718623,
+    "source": "https://www.openstreetmap.org/way/226612938"
+  },
+  "10030": {
+    "latitude": 37.1791356,
+    "longitude": -81.1397964,
+    "source": "https://www.openstreetmap.org/way/842802842"
+  },
+  "10057": {
+    "latitude": 39.6935406,
+    "longitude": -86.191722,
+    "source": "https://www.openstreetmap.org/way/221382311"
+  },
+  "10077": {
+    "latitude": 35.1542197,
+    "longitude": -90.1432019,
+    "source": "https://www.openstreetmap.org/way/219424140"
+  },
+  "10116": {
+    "latitude": 41.9363574,
+    "longitude": -89.0321977,
+    "source": "https://www.openstreetmap.org/way/219673980"
+  },
+  "10122": {
+    "latitude": 41.5625988,
+    "longitude": -87.3575662,
+    "source": "https://www.openstreetmap.org/way/219703184"
+  },
+  "10126": {
+    "latitude": 38.4928485,
+    "longitude": -85.7729299,
+    "source": "https://www.openstreetmap.org/way/225342705"
+  },
+  "10142": {
+    "latitude": 36.717645,
+    "longitude": -86.5257017,
+    "source": "https://www.openstreetmap.org/way/223478057"
+  },
+  "10144": {
+    "latitude": 37.0977551,
+    "longitude": -88.6913942,
+    "source": "https://www.openstreetmap.org/way/265728409"
+  },
+  "10146": {
+    "latitude": 36.7216015,
+    "longitude": -84.1678904,
+    "source": "https://www.openstreetmap.org/way/267333874"
+  },
+  "10150": {
+    "latitude": 30.477707,
+    "longitude": -90.4559515,
+    "source": "https://www.openstreetmap.org/way/219822811"
+  },
+  "1047": {
+    "latitude": 30.7186888,
+    "longitude": -85.1834057,
+    "source": "https://www.openstreetmap.org/way/1416276171"
+  },
+  "105": {
+    "latitude": 43.3517571,
+    "longitude": -83.8692772,
+    "source": "https://www.openstreetmap.org/way/229348474"
+  },
+  "1075": {
+    "latitude": 32.4904072,
+    "longitude": -82.934349,
+    "source": "https://www.openstreetmap.org/way/1306991928"
+  },
+  "1128": {
+    "latitude": 42.4836816,
+    "longitude": -87.9504442,
+    "source": "https://www.openstreetmap.org/way/229450892"
+  },
+  "1136": {
+    "latitude": 40.1239707,
+    "longitude": -87.7795222,
+    "source": "https://www.openstreetmap.org/way/416108170"
+  },
+  "1149": {
+    "latitude": 39.8210124,
+    "longitude": -85.9170734,
+    "source": "https://www.openstreetmap.org/way/267162028"
+  },
+  "1176": {
+    "latitude": 38.2766076,
+    "longitude": -84.5545134,
+    "source": "https://www.openstreetmap.org/way/231131953"
+  },
+  "1179": {
+    "latitude": 37.8268653,
+    "longitude": -85.7243685,
+    "source": "https://www.openstreetmap.org/way/267332894"
+  },
+  "1204": {
+    "latitude": 39.1186242,
+    "longitude": -88.5723387,
+    "source": "https://www.openstreetmap.org/way/219668193"
+  },
+  "121": {
+    "latitude": 32.8121516,
+    "longitude": -111.6688238,
+    "source": "https://www.openstreetmap.org/way/218547469"
+  },
+  "1304": {
+    "latitude": 36.0675808,
+    "longitude": -79.314385,
+    "source": "https://www.openstreetmap.org/way/1325265929"
+  },
+  "135": {
+    "latitude": 41.410572,
+    "longitude": -90.0174705,
+    "source": "https://www.openstreetmap.org/way/1256838183"
+  },
+  "1356": {
+    "latitude": 35.1839084,
+    "longitude": -107.8999243,
+    "source": "https://www.openstreetmap.org/way/220148906"
+  },
+  "1372": {
+    "latitude": 40.7493233,
+    "longitude": -81.40408,
+    "source": "https://www.openstreetmap.org/way/1311847744"
+  },
+  "1444": {
+    "latitude": 34.1917367,
+    "longitude": -80.6866744,
+    "source": "https://www.openstreetmap.org/way/1017578448"
+  },
+  "1445": {
+    "latitude": 41.1360971,
+    "longitude": -104.7072436,
+    "source": "https://www.openstreetmap.org/way/236135963"
+  },
+  "1479": {
+    "latitude": 34.9142865,
+    "longitude": -82.1103649,
+    "source": "https://www.openstreetmap.org/way/225353624"
+  },
+  "1516": {
+    "latitude": 35.1177015,
+    "longitude": -101.9071563,
+    "source": "https://www.openstreetmap.org/way/225718484"
+  },
+  "1582": {
+    "latitude": 35.188058,
+    "longitude": -102.0114368,
+    "source": "https://www.openstreetmap.org/way/225718028"
+  },
+  "159": {
+    "latitude": 30.2839636,
+    "longitude": -81.9842211,
+    "source": "https://www.openstreetmap.org/way/226883760"
+  },
+  "160": {
+    "latitude": 30.4517617,
+    "longitude": -90.9575112,
+    "source": "https://www.openstreetmap.org/way/1323499615"
+  },
+  "1625": {
+    "latitude": 33.4169684,
+    "longitude": -80.6667782,
+    "source": "https://www.openstreetmap.org/way/138737809"
+  },
+  "1632": {
+    "latitude": 32.296192,
+    "longitude": -106.810296,
+    "source": "https://www.openstreetmap.org/way/226934073"
+  },
+  "1634": {
+    "latitude": 42.8711215,
+    "longitude": -87.9448198,
+    "source": "https://www.openstreetmap.org/way/460901756"
+  },
+  "164": {
+    "latitude": 41.5871072,
+    "longitude": -87.2367562,
+    "source": "https://www.openstreetmap.org/way/229468360"
+  },
+  "167": {
+    "latitude": 41.2874752,
+    "longitude": -87.2934117,
+    "source": "https://www.openstreetmap.org/way/230775837"
+  },
+  "1671": {
+    "latitude": 35.340061,
+    "longitude": -78.5571158,
+    "source": "https://www.openstreetmap.org/way/224604681"
+  },
+  "1791": {
+    "latitude": 31.915201,
+    "longitude": -102.2151137,
+    "source": "https://www.openstreetmap.org/way/1318370619"
+  },
+  "1807": {
+    "latitude": 35.218731,
+    "longitude": -101.3816631,
+    "source": "https://www.openstreetmap.org/way/1257618972"
+  },
+  "1829": {
+    "latitude": 27.6995662,
+    "longitude": -80.9014063,
+    "source": "https://www.openstreetmap.org/way/1126109964"
+  },
+  "1858": {
+    "latitude": 29.4466461,
+    "longitude": -98.362278,
+    "source": "https://www.openstreetmap.org/way/1309238608"
+  },
+  "1861": {
+    "latitude": 35.1768016,
+    "longitude": -113.7866926,
+    "source": "https://www.openstreetmap.org/way/218547859"
+  },
+  "1914": {
+    "latitude": 38.9951634,
+    "longitude": -110.1846557,
+    "source": "https://www.openstreetmap.org/way/325139238"
+  },
+  "1944": {
+    "latitude": 36.5797157,
+    "longitude": -80.7400195,
+    "source": "https://www.openstreetmap.org/way/220795857"
+  },
+  "195": {
+    "latitude": 35.154644,
+    "longitude": -90.134478,
+    "source": "https://www.openstreetmap.org/way/219424144"
+  },
+  "1956": {
+    "latitude": 38.9673151,
+    "longitude": -78.4376529,
+    "source": "https://www.openstreetmap.org/way/220773570"
+  },
+  "20": {
+    "latitude": 32.9302388,
+    "longitude": -112.6731478,
+    "source": "https://www.openstreetmap.org/way/1306449077"
+  },
+  "20003": {
+    "latitude": 35.6708911,
+    "longitude": -80.8561419,
+    "source": "https://www.openstreetmap.org/way/1323376819"
+  },
+  "20012": {
+    "latitude": 41.091522,
+    "longitude": -96.2551577,
+    "source": "https://www.openstreetmap.org/way/230496820"
+  },
+  "20024": {
+    "latitude": 32.2694672,
+    "longitude": -106.9218446,
+    "source": "https://www.openstreetmap.org/way/226328158"
+  },
+  "20027": {
+    "latitude": 35.1594963,
+    "longitude": -103.7008413,
+    "source": "https://www.openstreetmap.org/way/226328564"
+  },
+  "20031": {
+    "latitude": 40.9603946,
+    "longitude": -117.7475709,
+    "source": "https://www.openstreetmap.org/way/1101863365"
+  },
+  "20033": {
+    "latitude": 42.376209,
+    "longitude": -77.3614365,
+    "source": "https://www.openstreetmap.org/way/1324384232"
+  },
+  "20042": {
+    "latitude": 41.5340924,
+    "longitude": -83.4607521,
+    "source": "https://www.openstreetmap.org/way/221632752"
+  },
+  "20045": {
+    "latitude": 41.1397757,
+    "longitude": -80.7194482,
+    "source": "https://www.openstreetmap.org/way/220262509"
+  },
+  "20049": {
+    "latitude": 34.7138957,
+    "longitude": -98.4018346,
+    "source": "https://www.openstreetmap.org/way/1323781279"
+  },
+  "20050": {
+    "latitude": 35.1839448,
+    "longitude": -97.4993027,
+    "source": "https://www.openstreetmap.org/way/669010287"
+  },
+  "20062": {
+    "latitude": 41.0273507,
+    "longitude": -76.0812562,
+    "source": "https://www.openstreetmap.org/way/220652778"
+  },
+  "20072": {
+    "latitude": 34.915679,
+    "longitude": -82.1075553,
+    "source": "https://www.openstreetmap.org/way/225353687"
+  },
+  "20086": {
+    "latitude": 33.2626125,
+    "longitude": -97.1795501,
+    "source": "https://www.openstreetmap.org/way/1021900177"
+  },
+  "20109": {
+    "latitude": 29.4399228,
+    "longitude": -98.3798849,
+    "source": "https://www.openstreetmap.org/way/1311847018"
+  },
+  "203": {
+    "latitude": 41.5674095,
+    "longitude": -87.4728293,
+    "source": "https://www.openstreetmap.org/way/267162551"
+  },
+  "2088": {
+    "latitude": 38.7887191,
+    "longitude": -112.0812735,
+    "source": "https://www.openstreetmap.org/way/1317988392"
+  },
+  "2089": {
+    "latitude": 41.9633407,
+    "longitude": -112.7095501,
+    "source": "https://www.openstreetmap.org/way/231141236"
+  },
+  "2167": {
+    "latitude": 45.4962812,
+    "longitude": -94.1487305,
+    "source": "https://www.openstreetmap.org/way/1307517283"
+  },
+  "2182": {
+    "latitude": 37.9324137,
+    "longitude": -79.2327734,
+    "source": "https://www.openstreetmap.org/way/220056894"
+  },
+  "2219": {
+    "latitude": 34.1198778,
+    "longitude": -83.761469,
+    "source": "https://www.openstreetmap.org/way/236474438"
+  },
+  "2336": {
+    "latitude": 36.935409,
+    "longitude": -80.9925865,
+    "source": "https://www.openstreetmap.org/way/220888558"
+  },
+  "235": {
+    "latitude": 29.2683,
+    "longitude": -82.1918267,
+    "source": "https://www.openstreetmap.org/way/224604270"
+  },
+  "253": {
+    "latitude": 35.1544324,
+    "longitude": -90.138956,
+    "source": "https://www.openstreetmap.org/way/219424146"
+  },
+  "2602": {
+    "latitude": 39.5434111,
+    "longitude": -84.2904497,
+    "source": "https://www.openstreetmap.org/way/236630254"
+  },
+  "2623": {
+    "latitude": 42.7143264,
+    "longitude": -88.9793109,
+    "source": "https://www.openstreetmap.org/way/105343012"
+  },
+  "2629": {
+    "latitude": 39.6813728,
+    "longitude": -75.47936,
+    "source": "https://www.openstreetmap.org/way/1107563506"
+  },
+  "2635": {
+    "latitude": 45.2333924,
+    "longitude": -122.8096461,
+    "source": "https://www.openstreetmap.org/way/30311434"
+  },
+  "269": {
+    "latitude": 41.9245546,
+    "longitude": -83.3662031,
+    "source": "https://www.openstreetmap.org/way/229351406"
+  },
+  "2764": {
+    "latitude": 36.8594482,
+    "longitude": -101.2081548,
+    "source": "https://www.openstreetmap.org/way/226291982"
+  },
+  "2765": {
+    "latitude": 38.0957563,
+    "longitude": -102.6204785,
+    "source": "https://www.openstreetmap.org/way/224603811"
+  },
+  "2772": {
+    "latitude": 41.7439758,
+    "longitude": -84.999456,
+    "source": "https://www.openstreetmap.org/way/219679923"
+  },
+  "2883": {
+    "latitude": 29.0246143,
+    "longitude": -82.1590997,
+    "source": "https://www.openstreetmap.org/way/236427140"
+  },
+  "289": {
+    "latitude": 39.0199871,
+    "longitude": -95.135184,
+    "source": "https://www.openstreetmap.org/way/279277298"
+  },
+  "2891": {
+    "latitude": 39.5239604,
+    "longitude": -119.7086365,
+    "source": "https://www.openstreetmap.org/way/357248038"
+  },
+  "2910": {
+    "latitude": 46.8340369,
+    "longitude": -96.8439165,
+    "source": "https://www.openstreetmap.org/way/1320738859"
+  },
+  "2922": {
+    "latitude": 35.1075132,
+    "longitude": -106.6490026,
+    "source": "https://www.openstreetmap.org/way/226327460"
+  },
+  "2923": {
+    "latitude": 37.9375913,
+    "longitude": -77.4663015,
+    "source": "https://www.openstreetmap.org/way/781067019"
+  },
+  "2937": {
+    "latitude": 38.8577226,
+    "longitude": -84.6267818,
+    "source": "https://www.openstreetmap.org/way/226933681"
+  },
+  "2956": {
+    "latitude": 35.270457,
+    "longitude": -80.8383457,
+    "source": "https://www.openstreetmap.org/way/236144485"
+  },
+  "2967": {
+    "latitude": 41.5338838,
+    "longitude": -83.4655404,
+    "source": "https://www.openstreetmap.org/way/217562545"
+  },
+  "3165": {
+    "latitude": 36.6507453,
+    "longitude": -97.3416922,
+    "source": "https://www.openstreetmap.org/way/226296851"
+  },
+  "326": {
+    "latitude": 41.4236523,
+    "longitude": -112.0523074,
+    "source": "https://www.openstreetmap.org/way/160558017"
+  },
+  "3330": {
+    "latitude": 43.0427442,
+    "longitude": -70.8184263,
+    "source": "https://www.openstreetmap.org/way/220503075"
+  },
+  "3432": {
+    "latitude": 40.766846,
+    "longitude": -87.1240054,
+    "source": "https://www.openstreetmap.org/way/219706897"
+  },
+  "3475": {
+    "latitude": 35.4983713,
+    "longitude": -80.5609374,
+    "source": "https://www.openstreetmap.org/way/236144896"
+  },
+  "3519": {
+    "latitude": 30.1118839,
+    "longitude": -93.8220905,
+    "source": "https://www.openstreetmap.org/way/265727452"
+  },
+  "3536": {
+    "latitude": 35.1904879,
+    "longitude": -101.7442793,
+    "source": "https://www.openstreetmap.org/way/220362824"
+  },
+  "3592": {
+    "latitude": 41.3141379,
+    "longitude": -110.5083606,
+    "source": "https://www.openstreetmap.org/way/229598469"
+  },
+  "3593": {
+    "latitude": 37.860817,
+    "longitude": -112.8296903,
+    "source": "https://www.openstreetmap.org/way/229593418"
+  },
+  "3614": {
+    "latitude": 41.7358176,
+    "longitude": -86.3366435,
+    "source": "https://www.openstreetmap.org/way/267162908"
+  },
+  "3616": {
+    "latitude": 41.7240629,
+    "longitude": -83.507461,
+    "source": "https://www.openstreetmap.org/way/229324848"
+  },
+  "3745": {
+    "latitude": 45.6447457,
+    "longitude": -109.2466575,
+    "source": "https://www.openstreetmap.org/way/1306441488"
+  },
+  "388": {
+    "latitude": 40.2652485,
+    "longitude": -82.9243514,
+    "source": "https://www.openstreetmap.org/way/229322739"
+  },
+  "391": {
+    "latitude": 41.029515,
+    "longitude": -81.9083361,
+    "source": "https://www.openstreetmap.org/way/225804797"
+  },
+  "3973": {
+    "latitude": 35.593961,
+    "longitude": -97.4366692,
+    "source": "https://www.openstreetmap.org/way/226296052"
+  },
+  "3974": {
+    "latitude": 35.422891,
+    "longitude": -99.3720661,
+    "source": "https://www.openstreetmap.org/node/11711407862"
+  },
+  "4035": {
+    "latitude": 35.2804176,
+    "longitude": -93.0920488,
+    "source": "https://www.openstreetmap.org/way/264988863"
+  },
+  "4156": {
+    "latitude": 29.4375603,
+    "longitude": -98.3792345,
+    "source": "https://www.openstreetmap.org/way/1446069529"
+  },
+  "4172": {
+    "latitude": 47.7110847,
+    "longitude": -116.9976858,
+    "source": "https://www.openstreetmap.org/way/1018879843"
+  },
+  "4187": {
+    "latitude": 34.5762258,
+    "longitude": -84.9471099,
+    "source": "https://www.openstreetmap.org/way/230493061"
+  },
+  "4204": {
+    "latitude": 34.7704344,
+    "longitude": -85.5417846,
+    "source": "https://www.openstreetmap.org/way/236500667"
+  },
+  "421": {
+    "latitude": 35.4668371,
+    "longitude": -97.4742679,
+    "source": "https://www.openstreetmap.org/way/220278747"
+  },
+  "4227": {
+    "latitude": 35.4580636,
+    "longitude": -97.6883431,
+    "source": "https://www.openstreetmap.org/way/226293091"
+  },
+  "4332": {
+    "latitude": 40.7507068,
+    "longitude": -88.0018058,
+    "source": "https://www.openstreetmap.org/way/264000142"
+  },
+  "4417": {
+    "latitude": 35.0087859,
+    "longitude": -106.0653627,
+    "source": "https://www.openstreetmap.org/way/226934266"
+  },
+  "4441": {
+    "latitude": 36.3205843,
+    "longitude": -82.831981,
+    "source": "https://www.openstreetmap.org/way/268184389"
+  },
+  "4446": {
+    "latitude": 35.1914141,
+    "longitude": -101.7618086,
+    "source": "https://www.openstreetmap.org/way/221639651"
+  },
+  "4482": {
+    "latitude": 43.571179,
+    "longitude": -116.1895007,
+    "source": "https://www.openstreetmap.org/way/226826414"
+  },
+  "4555": {
+    "latitude": 35.3047569,
+    "longitude": -86.8845532,
+    "source": "https://www.openstreetmap.org/way/268173108"
+  },
+  "4563": {
+    "latitude": 40.4820676,
+    "longitude": -89.0172208,
+    "source": "https://www.openstreetmap.org/way/223479764"
+  },
+  "46": {
+    "latitude": 32.4058429,
+    "longitude": -85.955894,
+    "source": "https://www.openstreetmap.org/node/12323045415"
+  },
+  "4620": {
+    "latitude": 28.8739354,
+    "longitude": -82.095962,
+    "source": "https://www.openstreetmap.org/way/226887665"
+  },
+  "4742": {
+    "latitude": 46.9297946,
+    "longitude": -104.0095061,
+    "source": "https://www.openstreetmap.org/way/1309481020"
+  },
+  "4818": {
+    "latitude": 43.1419207,
+    "longitude": -115.6634536,
+    "source": "https://www.openstreetmap.org/way/235563325"
+  },
+  "4860": {
+    "latitude": 41.1803215,
+    "longitude": -90.337076,
+    "source": "https://www.openstreetmap.org/way/264238453"
+  },
+  "4885": {
+    "latitude": 38.8746589,
+    "longitude": -89.3875034,
+    "source": "https://www.openstreetmap.org/way/1042322751"
+  },
+  "4910": {
+    "latitude": 38.9955522,
+    "longitude": -110.1484468,
+    "source": "https://www.openstreetmap.org/way/241717704"
+  },
+  "4918": {
+    "latitude": 35.9986421,
+    "longitude": -83.7781068,
+    "source": "https://www.openstreetmap.org/way/1116156721"
+  },
+  "4921": {
+    "latitude": 36.9749958,
+    "longitude": -84.1072271,
+    "source": "https://www.openstreetmap.org/way/225807077"
+  },
+  "496": {
+    "latitude": 35.9034667,
+    "longitude": -84.1407199,
+    "source": "https://www.openstreetmap.org/way/291534748"
+  },
+  "509": {
+    "latitude": 31.0400319,
+    "longitude": -104.8193094,
+    "source": "https://www.openstreetmap.org/way/1325284701"
+  },
+  "52048": {
+    "latitude": 30.5591722,
+    "longitude": -88.2053251,
+    "source": "https://www.openstreetmap.org/way/1311861335"
+  },
+  "52067": {
+    "latitude": 33.78835,
+    "longitude": -84.4889348,
+    "source": "https://www.openstreetmap.org/way/219426002"
+  },
+  "52107": {
+    "latitude": 35.6120947,
+    "longitude": -80.520223,
+    "source": "https://www.openstreetmap.org/way/1323376981"
+  },
+  "52142": {
+    "latitude": 42.2961059,
+    "longitude": -83.8793297,
+    "source": "https://www.openstreetmap.org/way/192033417"
+  },
+  "52145": {
+    "latitude": 39.6975636,
+    "longitude": -86.1855798,
+    "source": "https://www.openstreetmap.org/way/221381426"
+  },
+  "52146": {
+    "latitude": 42.8519713,
+    "longitude": -106.2694685,
+    "source": "https://www.openstreetmap.org/way/225053079"
+  },
+  "52149": {
+    "latitude": 38.9173672,
+    "longitude": -84.6326265,
+    "source": "https://www.openstreetmap.org/way/226932906"
+  },
+  "52150": {
+    "latitude": 42.0699863,
+    "longitude": -80.0380053,
+    "source": "https://www.openstreetmap.org/way/1189772496"
+  },
+  "52152": {
+    "latitude": 41.3270196,
+    "longitude": -105.6111942,
+    "source": "https://www.openstreetmap.org/way/236136533"
+  },
+  "52153": {
+    "latitude": 42.4878412,
+    "longitude": -87.9515364,
+    "source": "https://www.openstreetmap.org/way/1024460112"
+  },
+  "52163": {
+    "latitude": 34.2720166,
+    "longitude": -84.80727,
+    "source": "https://www.openstreetmap.org/way/226929943"
+  },
+  "52212": {
+    "latitude": 41.7790087,
+    "longitude": -107.3088341,
+    "source": "https://www.openstreetmap.org/way/235560506"
+  },
+  "52221": {
+    "latitude": 32.6572543,
+    "longitude": -96.7522154,
+    "source": "https://www.openstreetmap.org/way/230362086"
+  },
+  "52222": {
+    "latitude": 30.1165822,
+    "longitude": -93.8192936,
+    "source": "https://www.openstreetmap.org/way/236133149"
+  },
+  "52235": {
+    "latitude": 41.3295157,
+    "longitude": -105.6203442,
+    "source": "https://www.openstreetmap.org/way/218186839"
+  },
+  "52239": {
+    "latitude": 31.4278919,
+    "longitude": -83.5154679,
+    "source": "https://www.openstreetmap.org/way/223443492"
+  },
+  "52250": {
+    "latitude": 42.0652961,
+    "longitude": -72.1084137,
+    "source": "https://www.openstreetmap.org/way/220522190"
+  },
+  "5227": {
+    "latitude": 35.3184092,
+    "longitude": -78.5757737,
+    "source": "https://www.openstreetmap.org/way/236144789"
+  },
+  "5236": {
+    "latitude": 39.6387104,
+    "longitude": -75.8071876,
+    "source": "https://www.openstreetmap.org/way/217813301"
+  },
+  "52364": {
+    "latitude": 32.4590073,
+    "longitude": -91.7598333,
+    "source": "https://www.openstreetmap.org/way/264709751"
+  },
+  "52383": {
+    "latitude": 33.3214629,
+    "longitude": -87.047446,
+    "source": "https://www.openstreetmap.org/way/230484835"
+  },
+  "52384": {
+    "latitude": 34.2331747,
+    "longitude": -79.8017288,
+    "source": "https://www.openstreetmap.org/way/225353569"
+  },
+  "52385": {
+    "latitude": 40.2678098,
+    "longitude": -82.9246117,
+    "source": "https://www.openstreetmap.org/way/229323377"
+  },
+  "52388": {
+    "latitude": 35.1421761,
+    "longitude": -81.5101004,
+    "source": "https://www.openstreetmap.org/way/231125526"
+  },
+  "52400": {
+    "latitude": 42.7793768,
+    "longitude": -87.9517995,
+    "source": "https://www.openstreetmap.org/way/267159345"
+  },
+  "52401": {
+    "latitude": 35.1731204,
+    "longitude": -92.7435324,
+    "source": "https://www.openstreetmap.org/way/224315668"
+  },
+  "52402": {
+    "latitude": 32.4448869,
+    "longitude": -93.9788938,
+    "source": "https://www.openstreetmap.org/way/225809553"
+  },
+  "52403": {
+    "latitude": 30.4210808,
+    "longitude": -89.1383237,
+    "source": "https://www.openstreetmap.org/way/230878375"
+  },
+  "52405": {
+    "latitude": 41.6024199,
+    "longitude": -90.6248925,
+    "source": "https://www.openstreetmap.org/way/235551495"
+  },
+  "52413": {
+    "latitude": 41.1363365,
+    "longitude": -83.6605896,
+    "source": "https://www.openstreetmap.org/way/229319779"
+  },
+  "52427": {
+    "latitude": 39.6144649,
+    "longitude": -119.2663768,
+    "source": "https://www.openstreetmap.org/way/225364561"
+  },
+  "52428": {
+    "latitude": 33.9298379,
+    "longitude": -81.0785276,
+    "source": "https://www.openstreetmap.org/way/236633338"
+  },
+  "52441": {
+    "latitude": 35.5835437,
+    "longitude": -78.1486192,
+    "source": "https://www.openstreetmap.org/way/1323388059"
+  },
+  "52454": {
+    "latitude": 39.9971381,
+    "longitude": -81.5771756,
+    "source": "https://www.openstreetmap.org/way/220778517"
+  },
+  "52456": {
+    "latitude": 37.0044077,
+    "longitude": -94.5531946,
+    "source": "https://www.openstreetmap.org/way/220037943"
+  },
+  "52458": {
+    "latitude": 34.781537,
+    "longitude": -92.1274741,
+    "source": "https://www.openstreetmap.org/way/218548057"
+  },
+  "52463": {
+    "latitude": 36.2414424,
+    "longitude": -115.0978894,
+    "source": "https://www.openstreetmap.org/way/264216828"
+  },
+  "52465": {
+    "latitude": 35.2831538,
+    "longitude": -93.0894274,
+    "source": "https://www.openstreetmap.org/way/230489758"
+  },
+  "52466": {
+    "latitude": 39.6259143,
+    "longitude": -75.9496572,
+    "source": "https://www.openstreetmap.org/way/217813576"
+  },
+  "52467": {
+    "latitude": 34.0649954,
+    "longitude": -81.0246796,
+    "source": "https://www.openstreetmap.org/way/223168329"
+  },
+  "52468": {
+    "latitude": 35.4585748,
+    "longitude": -97.690816,
+    "source": "https://www.openstreetmap.org/way/226294167"
+  },
+  "52469": {
+    "latitude": 33.8871889,
+    "longitude": -98.4689115,
+    "source": "https://www.openstreetmap.org/way/1323781535"
+  },
+  "52471": {
+    "latitude": 40.8322871,
+    "longitude": -83.9673143,
+    "source": "https://www.openstreetmap.org/way/229321016"
+  },
+  "52472": {
+    "latitude": 40.2357708,
+    "longitude": -77.1227789,
+    "source": "https://www.openstreetmap.org/way/1323386529"
+  },
+  "52473": {
+    "latitude": 39.6856444,
+    "longitude": -111.8362901,
+    "source": "https://www.openstreetmap.org/way/235915350"
+  },
+  "52474": {
+    "latitude": 42.3030398,
+    "longitude": -85.0825749,
+    "source": "https://www.openstreetmap.org/way/229347254"
+  },
+  "52478": {
+    "latitude": 38.3416035,
+    "longitude": -82.9416478,
+    "source": "https://www.openstreetmap.org/way/220774396"
+  },
+  "52480": {
+    "latitude": 34.366734,
+    "longitude": -96.1412374,
+    "source": "https://www.openstreetmap.org/way/226285320"
+  },
+  "52483": {
+    "latitude": 38.8792429,
+    "longitude": -97.5923952,
+    "source": "https://www.openstreetmap.org/way/231115326"
+  },
+  "52512": {
+    "latitude": 32.4426643,
+    "longitude": -98.6942764,
+    "source": "https://www.openstreetmap.org/way/1365846506"
+  },
+  "52513": {
+    "latitude": 32.27675,
+    "longitude": -90.1599564,
+    "source": "https://www.openstreetmap.org/way/225871953"
+  },
+  "52514": {
+    "latitude": 36.7607919,
+    "longitude": -89.5404973,
+    "source": "https://www.openstreetmap.org/way/226181250"
+  },
+  "52516": {
+    "latitude": 35.0154004,
+    "longitude": -110.6734154,
+    "source": "https://www.openstreetmap.org/way/144341243"
+  },
+  "52527": {
+    "latitude": 29.409832,
+    "longitude": -82.2465551,
+    "source": "https://www.openstreetmap.org/way/219425373"
+  },
+  "52539": {
+    "latitude": 33.685299,
+    "longitude": -84.3127319,
+    "source": "https://www.openstreetmap.org/way/220530875"
+  },
+  "5254": {
+    "latitude": 35.543337,
+    "longitude": -82.7541723,
+    "source": "https://www.openstreetmap.org/node/13954897810"
+  },
+  "52542": {
+    "latitude": 28.3268496,
+    "longitude": -82.3217731,
+    "source": "https://www.openstreetmap.org/way/223428883"
+  },
+  "52551": {
+    "latitude": 30.7258742,
+    "longitude": -85.1870854,
+    "source": "https://www.openstreetmap.org/way/1488639871"
+  },
+  "52552": {
+    "latitude": 38.7227774,
+    "longitude": -94.4516771,
+    "source": "https://www.openstreetmap.org/way/231121233"
+  },
+  "52553": {
+    "latitude": 35.0798641,
+    "longitude": -106.7462996,
+    "source": "https://www.openstreetmap.org/way/206483754"
+  },
+  "52558": {
+    "latitude": 35.5116327,
+    "longitude": -93.8224546,
+    "source": "https://www.openstreetmap.org/way/224315750"
+  },
+  "52563": {
+    "latitude": 30.6410919,
+    "longitude": -83.1896121,
+    "source": "https://www.openstreetmap.org/way/226930519"
+  },
+  "52564": {
+    "latitude": 37.0559114,
+    "longitude": -94.4294403,
+    "source": "https://www.openstreetmap.org/way/231120261"
+  },
+  "52565": {
+    "latitude": 27.6841057,
+    "longitude": -99.4613257,
+    "source": "https://www.openstreetmap.org/node/10923495246"
+  },
+  "52575": {
+    "latitude": 37.0603189,
+    "longitude": -113.5820058,
+    "source": "https://www.openstreetmap.org/way/147454336"
+  },
+  "52577": {
+    "latitude": 41.2361984,
+    "longitude": -95.8783856,
+    "source": "https://www.openstreetmap.org/way/221904917"
+  },
+  "52580": {
+    "latitude": 31.1381407,
+    "longitude": -81.5712525,
+    "source": "https://www.openstreetmap.org/way/223435251"
+  },
+  "52581": {
+    "latitude": 32.2690079,
+    "longitude": -109.848377,
+    "source": "https://www.openstreetmap.org/way/226825427"
+  },
+  "52590": {
+    "latitude": 36.6627305,
+    "longitude": -86.553371,
+    "source": "https://www.openstreetmap.org/way/230874094"
+  },
+  "52591": {
+    "latitude": 37.9331394,
+    "longitude": -77.472539,
+    "source": "https://www.openstreetmap.org/way/220795019"
+  },
+  "52601": {
+    "latitude": 34.7863383,
+    "longitude": -92.124205,
+    "source": "https://www.openstreetmap.org/way/1201524770"
+  },
+  "52605": {
+    "latitude": 41.4277998,
+    "longitude": -87.757047,
+    "source": "https://www.openstreetmap.org/way/219671141"
+  },
+  "52607": {
+    "latitude": 36.0226831,
+    "longitude": -87.341357,
+    "source": "https://www.openstreetmap.org/way/268182457"
+  },
+  "52608": {
+    "latitude": 35.7209916,
+    "longitude": -81.1889206,
+    "source": "https://www.openstreetmap.org/way/1323376528"
+  },
+  "52610": {
+    "latitude": 42.1415913,
+    "longitude": -79.9244743,
+    "source": "https://www.openstreetmap.org/node/7887487648"
+  },
+  "52615": {
+    "latitude": 41.4650858,
+    "longitude": -82.0605058,
+    "source": "https://www.openstreetmap.org/way/225804000"
+  },
+  "52616": {
+    "latitude": 40.1127995,
+    "longitude": -85.5658204,
+    "source": "https://www.openstreetmap.org/way/267160035"
+  },
+  "52618": {
+    "latitude": 34.710781,
+    "longitude": -82.4974778,
+    "source": "https://www.openstreetmap.org/way/236635974"
+  },
+  "52624": {
+    "latitude": 45.7656416,
+    "longitude": -119.2060597,
+    "source": "https://www.openstreetmap.org/way/686308078"
+  },
+  "52625": {
+    "latitude": 38.2251222,
+    "longitude": -91.1586724,
+    "source": "https://www.openstreetmap.org/way/231121590"
+  },
+  "52626": {
+    "latitude": 31.140379,
+    "longitude": -81.5783774,
+    "source": "https://www.openstreetmap.org/way/223436883"
+  },
+  "52629": {
+    "latitude": 47.0081699,
+    "longitude": -120.5859875,
+    "source": "https://www.openstreetmap.org/way/225046489"
+  },
+  "52630": {
+    "latitude": 45.0481974,
+    "longitude": -122.9752977,
+    "source": "https://www.openstreetmap.org/way/261983953"
+  },
+  "52632": {
+    "latitude": 39.5524966,
+    "longitude": -86.044511,
+    "source": "https://www.openstreetmap.org/way/225345484"
+  },
+  "52633": {
+    "latitude": 36.0662136,
+    "longitude": -79.3089095,
+    "source": "https://www.openstreetmap.org/way/236145257"
+  },
+  "52634": {
+    "latitude": 40.8188038,
+    "longitude": -97.6001768,
+    "source": "https://www.openstreetmap.org/way/220043912"
+  },
+  "52636": {
+    "latitude": 38.1730068,
+    "longitude": -87.5516932,
+    "source": "https://www.openstreetmap.org/way/223485832"
+  },
+  "52641": {
+    "latitude": 32.1882766,
+    "longitude": -81.1955229,
+    "source": "https://www.openstreetmap.org/way/236500107"
+  },
+  "52646": {
+    "latitude": 39.7628378,
+    "longitude": -104.7942378,
+    "source": "https://www.openstreetmap.org/way/226616573"
+  },
+  "52647": {
+    "latitude": 39.9427641,
+    "longitude": -82.598537,
+    "source": "https://www.openstreetmap.org/way/229322028"
+  },
+  "52649": {
+    "latitude": 30.4929093,
+    "longitude": -84.4295707,
+    "source": "https://www.openstreetmap.org/way/1120903116"
+  },
+  "52652": {
+    "latitude": 38.275904,
+    "longitude": -84.5595787,
+    "source": "https://www.openstreetmap.org/way/231131450"
+  },
+  "52658": {
+    "latitude": 35.4210079,
+    "longitude": -96.3011608,
+    "source": "https://www.openstreetmap.org/node/11684356605"
+  },
+  "52659": {
+    "latitude": 32.3541532,
+    "longitude": -108.7357089,
+    "source": "https://www.openstreetmap.org/way/1034926392"
+  },
+  "52661": {
+    "latitude": 32.5984186,
+    "longitude": -97.3170475,
+    "source": "https://www.openstreetmap.org/way/225725250"
+  },
+  "52664": {
+    "latitude": 41.3301301,
+    "longitude": -75.7411249,
+    "source": "https://www.openstreetmap.org/way/217821829"
+  },
+  "52674": {
+    "latitude": 32.4614797,
+    "longitude": -99.8719078,
+    "source": "https://www.openstreetmap.org/way/1318372821"
+  },
+  "52675": {
+    "latitude": 46.3972808,
+    "longitude": -105.8211088,
+    "source": "https://www.openstreetmap.org/way/1306440659"
+  },
+  "52676": {
+    "latitude": 41.1416664,
+    "longitude": -78.7825481,
+    "source": "https://www.openstreetmap.org/way/220636010"
+  },
+  "52679": {
+    "latitude": 40.1199173,
+    "longitude": -74.7081668,
+    "source": "https://www.openstreetmap.org/way/217783539"
+  },
+  "52680": {
+    "latitude": 30.0658823,
+    "longitude": -81.4942097,
+    "source": "https://www.openstreetmap.org/way/226884512"
+  },
+  "52683": {
+    "latitude": 36.176381,
+    "longitude": -94.1933219,
+    "source": "https://www.openstreetmap.org/way/840386223"
+  },
+  "52685": {
+    "latitude": 34.9865691,
+    "longitude": -90.9047288,
+    "source": "https://www.openstreetmap.org/way/224315867"
+  },
+  "52686": {
+    "latitude": 34.954848,
+    "longitude": -110.312032,
+    "source": "https://www.openstreetmap.org/way/223539259"
+  },
+  "52687": {
+    "latitude": 33.6573459,
+    "longitude": -114.2414015,
+    "source": "https://www.openstreetmap.org/way/223540173"
+  },
+  "52690": {
+    "latitude": 27.4139537,
+    "longitude": -80.3980231,
+    "source": "https://www.openstreetmap.org/way/223432260"
+  },
+  "52691": {
+    "latitude": 33.6824432,
+    "longitude": -85.2642866,
+    "source": "https://www.openstreetmap.org/way/236501659"
+  },
+  "52692": {
+    "latitude": 38.7311901,
+    "longitude": -89.9088921,
+    "source": "https://www.openstreetmap.org/way/229453442"
+  },
+  "52697": {
+    "latitude": 40.1874491,
+    "longitude": -111.6404328,
+    "source": "https://www.openstreetmap.org/way/241716669"
+  },
+  "5306": {
+    "latitude": 40.9596065,
+    "longitude": -80.6604142,
+    "source": "https://www.openstreetmap.org/way/220785757"
+  },
+  "5310": {
+    "latitude": 44.4705059,
+    "longitude": -93.2948284,
+    "source": "https://www.openstreetmap.org/way/265726417"
+  },
+  "5389": {
+    "latitude": 41.2312152,
+    "longitude": -112.0073246,
+    "source": "https://www.openstreetmap.org/node/10923316992"
+  },
+  "5399": {
+    "latitude": 36.9447447,
+    "longitude": -80.9441598,
+    "source": "https://www.openstreetmap.org/way/220891399"
+  },
+  "5446": {
+    "latitude": 32.4450955,
+    "longitude": -93.9024385,
+    "source": "https://www.openstreetmap.org/way/219823640"
+  },
+  "5464": {
+    "latitude": 37.5959826,
+    "longitude": -85.8651281,
+    "source": "https://www.openstreetmap.org/way/219796289"
+  },
+  "5479": {
+    "latitude": 26.8938437,
+    "longitude": -82.0090788,
+    "source": "https://www.openstreetmap.org/way/236429504"
+  },
+  "5523": {
+    "latitude": 39.2706906,
+    "longitude": -103.706896,
+    "source": "https://www.openstreetmap.org/node/1441571881"
+  },
+  "5529": {
+    "latitude": 36.4875152,
+    "longitude": -80.7469556,
+    "source": "https://www.openstreetmap.org/way/265727845"
+  },
+  "5569": {
+    "latitude": 37.1173239,
+    "longitude": -92.4201948,
+    "source": "https://www.openstreetmap.org/way/1331890411"
+  },
+  "5570": {
+    "latitude": 30.4775257,
+    "longitude": -90.4593378,
+    "source": "https://www.openstreetmap.org/way/219816644"
+  },
+  "5651": {
+    "latitude": 38.1515411,
+    "longitude": -85.069035,
+    "source": "https://www.openstreetmap.org/way/225808569"
+  },
+  "566": {
+    "latitude": 41.5718986,
+    "longitude": -87.4059385,
+    "source": "https://www.openstreetmap.org/way/229466255"
+  },
+  "5667": {
+    "latitude": 35.5721686,
+    "longitude": -82.9554491,
+    "source": "https://www.openstreetmap.org/way/236145342"
+  },
+  "5674": {
+    "latitude": 33.5515302,
+    "longitude": -83.475257,
+    "source": "https://www.openstreetmap.org/way/226931009"
+  },
+  "5691": {
+    "latitude": 42.0889134,
+    "longitude": -86.4126045,
+    "source": "https://www.openstreetmap.org/way/229353195"
+  },
+  "5739": {
+    "latitude": 41.9632971,
+    "longitude": -83.3537089,
+    "source": "https://www.openstreetmap.org/way/229352670"
+  },
+  "5751": {
+    "latitude": 30.6443038,
+    "longitude": -83.1870404,
+    "source": "https://www.openstreetmap.org/way/226930453"
+  },
+  "578": {
+    "latitude": 45.5434535,
+    "longitude": -122.3921652,
+    "source": "https://www.openstreetmap.org/way/520589051"
+  },
+  "579": {
+    "latitude": 41.6086619,
+    "longitude": -109.2309211,
+    "source": "https://www.openstreetmap.org/way/235560676"
+  },
+  "5946": {
+    "latitude": 44.1130589,
+    "longitude": -103.2735431,
+    "source": "https://www.openstreetmap.org/way/265138449"
+  },
+  "5999": {
+    "latitude": 34.1869903,
+    "longitude": -93.0696112,
+    "source": "https://www.openstreetmap.org/way/1306509263"
+  },
+  "60191": {
+    "latitude": 33.49496,
+    "longitude": -112.9380568,
+    "source": "https://www.openstreetmap.org/way/951751970"
+  },
+  "60206": {
+    "latitude": 37.653651,
+    "longitude": -104.7946748,
+    "source": "https://www.openstreetmap.org/way/1331885999"
+  },
+  "60373": {
+    "latitude": 36.9224338,
+    "longitude": -89.3137301,
+    "source": "https://www.openstreetmap.org/way/231117194"
+  },
+  "60374": {
+    "latitude": 37.8745277,
+    "longitude": -93.6212204,
+    "source": "https://www.openstreetmap.org/way/1307669845"
+  },
+  "6057": {
+    "latitude": 38.8747628,
+    "longitude": -97.6105415,
+    "source": "https://www.openstreetmap.org/way/219793324"
+  },
+  "6106": {
+    "latitude": 44.2931624,
+    "longitude": -117.2243215,
+    "source": "https://www.openstreetmap.org/way/1063418635"
+  },
+  "61099": {
+    "latitude": 38.0060776,
+    "longitude": -90.2262765,
+    "source": "https://www.openstreetmap.org/way/410044540"
+  },
+  "61269": {
+    "latitude": 47.8875967,
+    "longitude": -97.0921388,
+    "source": "https://www.openstreetmap.org/way/1311870645"
+  },
+  "61616": {
+    "latitude": 34.5081635,
+    "longitude": -81.0008723,
+    "source": "https://www.openstreetmap.org/way/1311862534"
+  },
+  "6164": {
+    "latitude": 41.6145064,
+    "longitude": -90.7821862,
+    "source": "https://www.openstreetmap.org/way/221388081"
+  },
+  "61642": {
+    "latitude": 39.3693511,
+    "longitude": -94.3732268,
+    "source": "https://www.openstreetmap.org/way/265139484"
+  },
+  "6167": {
+    "latitude": 37.835376,
+    "longitude": -94.3253145,
+    "source": "https://www.openstreetmap.org/way/265142312"
+  },
+  "6173": {
+    "latitude": 42.3010655,
+    "longitude": -83.8759998,
+    "source": "https://www.openstreetmap.org/way/229341761"
+  },
+  "61968": {
+    "latitude": 34.2005964,
+    "longitude": -97.1667942,
+    "source": "https://www.openstreetmap.org/way/235552842"
+  },
+  "62008": {
+    "latitude": 40.449067,
+    "longitude": -76.5151388,
+    "source": "https://www.openstreetmap.org/way/217785332"
+  },
+  "6218": {
+    "latitude": 35.5063886,
+    "longitude": -108.8341956,
+    "source": "https://www.openstreetmap.org/way/226327874"
+  },
+  "6221": {
+    "latitude": 31.6593735,
+    "longitude": -106.2373143,
+    "source": "https://www.openstreetmap.org/way/220371105"
+  },
+  "6252": {
+    "latitude": 41.5228408,
+    "longitude": -83.4617679,
+    "source": "https://www.openstreetmap.org/way/221632283"
+  },
+  "62701": {
+    "latitude": 39.6919369,
+    "longitude": -79.1008759,
+    "source": "https://www.openstreetmap.org/way/220735021"
+  },
+  "6271": {
+    "latitude": 33.2619423,
+    "longitude": -97.1757635,
+    "source": "https://www.openstreetmap.org/way/196949871"
+  },
+  "62817": {
+    "latitude": 35.2916442,
+    "longitude": -84.8169986,
+    "source": "https://www.openstreetmap.org/way/226609163"
+  },
+  "62824": {
+    "latitude": 39.615084,
+    "longitude": -119.2161584,
+    "source": "https://www.openstreetmap.org/way/1153975087"
+  },
+  "6293": {
+    "latitude": 35.1799206,
+    "longitude": -107.903013,
+    "source": "https://www.openstreetmap.org/way/220149157"
+  },
+  "6308": {
+    "latitude": 38.2098577,
+    "longitude": -85.3481579,
+    "source": "https://www.openstreetmap.org/way/267333787"
+  },
+  "63246": {
+    "latitude": 42.7251814,
+    "longitude": -87.9556989,
+    "source": "https://www.openstreetmap.org/way/102924200"
+  },
+  "6327": {
+    "latitude": 35.876115,
+    "longitude": -84.2349871,
+    "source": "https://www.openstreetmap.org/relation/13640541"
+  },
+  "63349": {
+    "latitude": 36.697905,
+    "longitude": -87.4549754,
+    "source": "https://www.openstreetmap.org/way/230874854"
+  },
+  "63353": {
+    "latitude": 40.3401104,
+    "longitude": -88.7607433,
+    "source": "https://www.openstreetmap.org/way/225052151"
+  },
+  "63379": {
+    "latitude": 39.0146814,
+    "longitude": -94.132627,
+    "source": "https://www.openstreetmap.org/way/220041471"
+  },
+  "63391": {
+    "latitude": 41.1011368,
+    "longitude": -100.7272349,
+    "source": "https://www.openstreetmap.org/way/225057812"
+  },
+  "63409": {
+    "latitude": 43.0010702,
+    "longitude": -78.407596,
+    "source": "https://www.openstreetmap.org/way/220511338"
+  },
+  "63442": {
+    "latitude": 36.0269967,
+    "longitude": -87.1717635,
+    "source": "https://www.openstreetmap.org/way/230498064"
+  },
+  "63455": {
+    "latitude": 39.2899875,
+    "longitude": -78.0872074,
+    "source": "https://www.openstreetmap.org/way/220739937"
+  },
+  "63498": {
+    "latitude": 36.0704934,
+    "longitude": -79.3508509,
+    "source": "https://www.openstreetmap.org/way/229625110"
+  },
+  "63501": {
+    "latitude": 40.2300433,
+    "longitude": -77.1438117,
+    "source": "https://www.openstreetmap.org/way/659716944"
+  },
+  "63502": {
+    "latitude": 35.5957453,
+    "longitude": -97.4369412,
+    "source": "https://www.openstreetmap.org/way/226295914"
+  },
+  "63509": {
+    "latitude": 34.3892707,
+    "longitude": -83.2267463,
+    "source": "https://www.openstreetmap.org/way/1323375944"
+  },
+  "6351": {
+    "latitude": 33.6019378,
+    "longitude": -114.5237894,
+    "source": "https://www.openstreetmap.org/way/230486090"
+  },
+  "63510": {
+    "latitude": 34.345242,
+    "longitude": -79.5341105,
+    "source": "https://www.openstreetmap.org/way/1317851191"
+  },
+  "63511": {
+    "latitude": 33.2693114,
+    "longitude": -80.5677065,
+    "source": "https://www.openstreetmap.org/way/1317852435"
+  },
+  "63517": {
+    "latitude": 33.5863504,
+    "longitude": -86.1243038,
+    "source": "https://www.openstreetmap.org/node/12307861848"
+  },
+  "63519": {
+    "latitude": 38.4438325,
+    "longitude": -81.8305567,
+    "source": "https://www.openstreetmap.org/way/220733376"
+  },
+  "63522": {
+    "latitude": 36.1795406,
+    "longitude": -86.2989217,
+    "source": "https://www.openstreetmap.org/way/291650440"
+  },
+  "63523": {
+    "latitude": 34.5380807,
+    "longitude": -86.9109746,
+    "source": "https://www.openstreetmap.org/way/236742062"
+  },
+  "63524": {
+    "latitude": 31.960237,
+    "longitude": -83.7469253,
+    "source": "https://www.openstreetmap.org/way/236479360"
+  },
+  "63533": {
+    "latitude": 43.6612126,
+    "longitude": -116.6542671,
+    "source": "https://www.openstreetmap.org/way/230494855"
+  },
+  "63545": {
+    "latitude": 35.1566265,
+    "longitude": -81.477771,
+    "source": "https://www.openstreetmap.org/way/225349120"
+  },
+  "63563": {
+    "latitude": 31.0358872,
+    "longitude": -104.8295682,
+    "source": "https://www.openstreetmap.org/way/1322073231"
+  },
+  "63564": {
+    "latitude": 39.9735398,
+    "longitude": -83.1002641,
+    "source": "https://www.openstreetmap.org/way/229324195"
+  },
+  "63565": {
+    "latitude": 32.9443583,
+    "longitude": -112.7336055,
+    "source": "https://www.openstreetmap.org/way/223538943"
+  },
+  "63568": {
+    "latitude": 38.4111699,
+    "longitude": -96.2373766,
+    "source": "https://www.openstreetmap.org/way/231113903"
+  },
+  "63570": {
+    "latitude": 40.999303,
+    "longitude": -81.9977852,
+    "source": "https://www.openstreetmap.org/way/225055249"
+  },
+  "63572": {
+    "latitude": 34.728311,
+    "longitude": -114.3150115,
+    "source": "https://www.openstreetmap.org/way/223539707"
+  },
+  "63577": {
+    "latitude": 41.4609744,
+    "longitude": -88.2729619,
+    "source": "https://www.openstreetmap.org/way/264009004"
+  },
+  "63580": {
+    "latitude": 42.4599738,
+    "longitude": -92.252697,
+    "source": "https://www.openstreetmap.org/way/391839996"
+  },
+  "63584": {
+    "latitude": 33.7187124,
+    "longitude": -85.0300635,
+    "source": "https://www.openstreetmap.org/way/221378544"
+  },
+  "63586": {
+    "latitude": 36.1636312,
+    "longitude": -95.3430221,
+    "source": "https://www.openstreetmap.org/way/226286187"
+  },
+  "63594": {
+    "latitude": 36.6788198,
+    "longitude": -87.4040243,
+    "source": "https://www.openstreetmap.org/way/230877339"
+  },
+  "63596": {
+    "latitude": 36.2272588,
+    "longitude": -89.7257875,
+    "source": "https://www.openstreetmap.org/way/265139080"
+  },
+  "63597": {
+    "latitude": 32.342175,
+    "longitude": -108.6815098,
+    "source": "https://www.openstreetmap.org/way/231124847"
+  },
+  "63598": {
+    "latitude": 43.7973982,
+    "longitude": -90.0503183,
+    "source": "https://www.openstreetmap.org/way/267158950"
+  },
+  "63600": {
+    "latitude": 32.273325,
+    "longitude": -90.1918196,
+    "source": "https://www.openstreetmap.org/way/220036049"
+  },
+  "63601": {
+    "latitude": 32.7267201,
+    "longitude": -97.8253768,
+    "source": "https://www.openstreetmap.org/way/320321663"
+  },
+  "63602": {
+    "latitude": 34.9463224,
+    "longitude": -104.6377439,
+    "source": "https://www.openstreetmap.org/way/1267215554"
+  },
+  "63603": {
+    "latitude": 31.3282367,
+    "longitude": -94.6899293,
+    "source": "https://www.openstreetmap.org/way/1324217155"
+  },
+  "63605": {
+    "latitude": 38.1564259,
+    "longitude": -85.0667983,
+    "source": "https://www.openstreetmap.org/way/225809120"
+  },
+  "63606": {
+    "latitude": 40.0330816,
+    "longitude": -86.4731929,
+    "source": "https://www.openstreetmap.org/way/230775623"
+  },
+  "63612": {
+    "latitude": 27.4493334,
+    "longitude": -80.3975526,
+    "source": "https://www.openstreetmap.org/way/223429285"
+  },
+  "63613": {
+    "latitude": 32.3404488,
+    "longitude": -108.6762332,
+    "source": "https://www.openstreetmap.org/way/231124485"
+  },
+  "63614": {
+    "latitude": 40.1151159,
+    "longitude": -85.5734741,
+    "source": "https://www.openstreetmap.org/way/267160221"
+  },
+  "63619": {
+    "latitude": 32.5084772,
+    "longitude": -92.1933818,
+    "source": "https://www.openstreetmap.org/way/264710166"
+  },
+  "63620": {
+    "latitude": 32.2796581,
+    "longitude": -90.1544129,
+    "source": "https://www.openstreetmap.org/way/225871866"
+  },
+  "63623": {
+    "latitude": 27.4142312,
+    "longitude": -80.4000025,
+    "source": "https://www.openstreetmap.org/way/223430141"
+  },
+  "63625": {
+    "latitude": 39.683749,
+    "longitude": -75.4852604,
+    "source": "https://www.openstreetmap.org/way/1107452401"
+  },
+  "63627": {
+    "latitude": 34.4677358,
+    "longitude": -89.0059411,
+    "source": "https://www.openstreetmap.org/way/236750654"
+  },
+  "63628": {
+    "latitude": 30.8727903,
+    "longitude": -88.0465244,
+    "source": "https://www.openstreetmap.org/relation/17761413"
+  },
+  "63630": {
+    "latitude": 39.7914063,
+    "longitude": -104.9053659,
+    "source": "https://www.openstreetmap.org/way/199432471"
+  },
+  "63636": {
+    "latitude": 31.4312823,
+    "longitude": -110.962185,
+    "source": "https://www.openstreetmap.org/way/226827513"
+  },
+  "63637": {
+    "latitude": 39.9586755,
+    "longitude": -83.3686071,
+    "source": "https://www.openstreetmap.org/way/221628743"
+  },
+  "63639": {
+    "latitude": 39.451319,
+    "longitude": -87.1245883,
+    "source": "https://www.openstreetmap.org/way/219684155"
+  },
+  "63641": {
+    "latitude": 28.0097286,
+    "longitude": -82.3035688,
+    "source": "https://www.openstreetmap.org/way/226885967"
+  },
+  "63653": {
+    "latitude": 42.0872097,
+    "longitude": -110.947576,
+    "source": "https://www.openstreetmap.org/way/1314567400"
+  },
+  "63661": {
+    "latitude": 34.9282982,
+    "longitude": -89.7935569,
+    "source": "https://www.openstreetmap.org/way/230879552"
+  },
+  "63662": {
+    "latitude": 32.6130395,
+    "longitude": -83.7445668,
+    "source": "https://www.openstreetmap.org/way/236476510"
+  },
+  "63668": {
+    "latitude": 33.63291,
+    "longitude": -80.8793397,
+    "source": "https://www.openstreetmap.org/way/1309481744"
+  },
+  "63690": {
+    "latitude": 33.8288371,
+    "longitude": -93.3956061,
+    "source": "https://www.openstreetmap.org/way/224315976"
+  },
+  "63694": {
+    "latitude": 33.4850161,
+    "longitude": -89.770112,
+    "source": "https://www.openstreetmap.org/way/236753597"
+  },
+  "63695": {
+    "latitude": 33.7191471,
+    "longitude": -85.0251013,
+    "source": "https://www.openstreetmap.org/way/221377658"
+  },
+  "63701": {
+    "latitude": 40.6865009,
+    "longitude": -112.2659962,
+    "source": "https://www.openstreetmap.org/way/38847069"
+  },
+  "63715": {
+    "latitude": 40.8358382,
+    "longitude": -111.9335794,
+    "source": "https://www.openstreetmap.org/way/235915457"
+  },
+  "63720": {
+    "latitude": 33.4609866,
+    "longitude": -112.2058924,
+    "source": "https://www.openstreetmap.org/way/1226629845"
+  },
+  "63722": {
+    "latitude": 30.4454967,
+    "longitude": -91.2425091,
+    "source": "https://www.openstreetmap.org/way/225870591"
+  },
+  "63724": {
+    "latitude": 35.6792908,
+    "longitude": -88.7419522,
+    "source": "https://www.openstreetmap.org/way/226611047"
+  },
+  "63726": {
+    "latitude": 36.1624259,
+    "longitude": -95.8314322,
+    "source": "https://www.openstreetmap.org/way/235555161"
+  },
+  "63727": {
+    "latitude": 42.1015417,
+    "longitude": -75.8353463,
+    "source": "https://www.openstreetmap.org/way/217816928"
+  },
+  "63728": {
+    "latitude": 41.6195275,
+    "longitude": -90.7853452,
+    "source": "https://www.openstreetmap.org/way/1023361439"
+  },
+  "63729": {
+    "latitude": 40.7399516,
+    "longitude": -114.0656806,
+    "source": "https://www.openstreetmap.org/way/264209939"
+  },
+  "63730": {
+    "latitude": 39.7373625,
+    "longitude": -81.5278143,
+    "source": "https://www.openstreetmap.org/way/815099971"
+  },
+  "63731": {
+    "latitude": 30.2533701,
+    "longitude": -93.0121056,
+    "source": "https://www.openstreetmap.org/way/225869900"
+  },
+  "63732": {
+    "latitude": 32.807148,
+    "longitude": -111.6726877,
+    "source": "https://www.openstreetmap.org/way/218547754"
+  },
+  "6374": {
+    "latitude": 42.1451914,
+    "longitude": -88.5096574,
+    "source": "https://www.openstreetmap.org/node/9461873215"
+  },
+  "63743": {
+    "latitude": 41.3139843,
+    "longitude": -75.7541696,
+    "source": "https://www.openstreetmap.org/way/421845511"
+  },
+  "63744": {
+    "latitude": 36.6924207,
+    "longitude": -87.4506703,
+    "source": "https://www.openstreetmap.org/way/230874936"
+  },
+  "63745": {
+    "latitude": 38.175029,
+    "longitude": -87.548689,
+    "source": "https://www.openstreetmap.org/way/223487573"
+  },
+  "63746": {
+    "latitude": 35.0778735,
+    "longitude": -81.7040994,
+    "source": "https://www.openstreetmap.org/way/236635041"
+  },
+  "63747": {
+    "latitude": 38.4540004,
+    "longitude": -85.297055,
+    "source": "https://www.openstreetmap.org/way/267333698"
+  },
+  "63753": {
+    "latitude": 34.558873,
+    "longitude": -84.9350884,
+    "source": "https://www.openstreetmap.org/way/1069913129"
+  },
+  "63755": {
+    "latitude": 35.4039066,
+    "longitude": -94.5214896,
+    "source": "https://www.openstreetmap.org/way/265529437"
+  },
+  "63756": {
+    "latitude": 33.5244006,
+    "longitude": -82.0331308,
+    "source": "https://www.openstreetmap.org/way/236473285"
+  },
+  "63763": {
+    "latitude": 41.3693494,
+    "longitude": -89.0985419,
+    "source": "https://www.openstreetmap.org/way/230774784"
+  },
+  "63764": {
+    "latitude": 31.7285443,
+    "longitude": -96.1827568,
+    "source": "https://www.openstreetmap.org/way/225725165"
+  },
+  "63766": {
+    "latitude": 41.7994437,
+    "longitude": -83.6940087,
+    "source": "https://www.openstreetmap.org/way/229352825"
+  },
+  "63768": {
+    "latitude": 39.0026759,
+    "longitude": -93.7338413,
+    "source": "https://www.openstreetmap.org/way/265139315"
+  },
+  "63770": {
+    "latitude": 41.7899793,
+    "longitude": -80.856474,
+    "source": "https://www.openstreetmap.org/way/1323268129"
+  },
+  "63771": {
+    "latitude": 42.4702568,
+    "longitude": -93.5720747,
+    "source": "https://www.openstreetmap.org/way/235552232"
+  },
+  "63774": {
+    "latitude": 39.6339062,
+    "longitude": -77.8069205,
+    "source": "https://www.openstreetmap.org/way/225803788"
+  },
+  "63775": {
+    "latitude": 42.49388,
+    "longitude": -88.9976453,
+    "source": "https://www.openstreetmap.org/way/230775262"
+  },
+  "63781": {
+    "latitude": 39.5581743,
+    "longitude": -82.9572313,
+    "source": "https://www.openstreetmap.org/way/229324452"
+  },
+  "63787": {
+    "latitude": 30.4520092,
+    "longitude": -88.9331971,
+    "source": "https://www.openstreetmap.org/way/225872933"
+  },
+  "63789": {
+    "latitude": 41.290582,
+    "longitude": -87.2946838,
+    "source": "https://www.openstreetmap.org/way/230776419"
+  },
+  "63790": {
+    "latitude": 36.1095579,
+    "longitude": -83.333883,
+    "source": "https://www.openstreetmap.org/way/1219873487"
+  },
+  "63791": {
+    "latitude": 31.4556717,
+    "longitude": -97.1711751,
+    "source": "https://www.openstreetmap.org/way/293130105"
+  },
+  "63792": {
+    "latitude": 29.2655143,
+    "longitude": -82.1892479,
+    "source": "https://www.openstreetmap.org/way/224604317"
+  },
+  "63794": {
+    "latitude": 33.1169633,
+    "longitude": -95.6342214,
+    "source": "https://www.openstreetmap.org/way/1323211510"
+  },
+  "63795": {
+    "latitude": 36.4451902,
+    "longitude": -103.1796503,
+    "source": "https://www.openstreetmap.org/way/226327817"
+  },
+  "63796": {
+    "latitude": 36.0770647,
+    "longitude": -79.2266276,
+    "source": "https://www.openstreetmap.org/way/220259605"
+  },
+  "63799": {
+    "latitude": 35.3055535,
+    "longitude": -95.5886352,
+    "source": "https://www.openstreetmap.org/way/226291362"
+  },
+  "63800": {
+    "latitude": 41.2363615,
+    "longitude": -73.0221164,
+    "source": "https://www.openstreetmap.org/way/220523116"
+  },
+  "63801": {
+    "latitude": 39.156307,
+    "longitude": -94.4763138,
+    "source": "https://www.openstreetmap.org/way/1314143115"
+  },
+  "63812": {
+    "latitude": 37.5990113,
+    "longitude": -85.8722065,
+    "source": "https://www.openstreetmap.org/way/219795613"
+  },
+  "63850": {
+    "latitude": 35.2388012,
+    "longitude": -111.8224011,
+    "source": "https://www.openstreetmap.org/way/264996048"
+  },
+  "63855": {
+    "latitude": 31.9625428,
+    "longitude": -110.3448722,
+    "source": "https://www.openstreetmap.org/way/223008699"
+  },
+  "63856": {
+    "latitude": 34.3272627,
+    "longitude": -112.1176144,
+    "source": "https://www.openstreetmap.org/way/1216383857"
+  },
+  "63912": {
+    "latitude": 30.7603289,
+    "longitude": -81.6559225,
+    "source": "https://www.openstreetmap.org/way/235562662"
+  },
+  "63925": {
+    "latitude": 30.7542629,
+    "longitude": -83.2734516,
+    "source": "https://www.openstreetmap.org/way/236502828"
+  },
+  "6393": {
+    "latitude": 38.2394432,
+    "longitude": -86.3626571,
+    "source": "https://www.openstreetmap.org/way/267162690"
+  },
+  "63931": {
+    "latitude": 34.4188457,
+    "longitude": -79.4159537,
+    "source": "https://www.openstreetmap.org/way/225349160"
+  },
+  "63964": {
+    "latitude": 29.3105585,
+    "longitude": -98.6182575,
+    "source": "https://www.openstreetmap.org/way/225733171"
+  },
+  "64040": {
+    "latitude": 30.2529966,
+    "longitude": -93.0149273,
+    "source": "https://www.openstreetmap.org/way/416143568"
+  },
+  "64048": {
+    "latitude": 30.4541649,
+    "longitude": -91.2461168,
+    "source": "https://www.openstreetmap.org/way/296891343"
+  },
+  "64122": {
+    "latitude": 35.1583197,
+    "longitude": -103.7045842,
+    "source": "https://www.openstreetmap.org/way/226328545"
+  },
+  "64218": {
+    "latitude": 42.7815391,
+    "longitude": -74.029215,
+    "source": "https://www.openstreetmap.org/way/220507489"
+  },
+  "64285": {
+    "latitude": 35.1664472,
+    "longitude": -81.4505267,
+    "source": "https://www.openstreetmap.org/way/1174692706"
+  },
+  "64288": {
+    "latitude": 34.1927733,
+    "longitude": -80.2825088,
+    "source": "https://www.openstreetmap.org/way/845186501"
+  },
+  "64336": {
+    "latitude": 43.9609082,
+    "longitude": -90.3772365,
+    "source": "https://www.openstreetmap.org/node/993718581"
+  },
+  "64347": {
+    "latitude": 36.5826159,
+    "longitude": -79.3550729,
+    "source": "https://www.openstreetmap.org/way/220906406"
+  },
+  "64399": {
+    "latitude": 34.7229774,
+    "longitude": -100.5336119,
+    "source": "https://www.openstreetmap.org/way/225729011"
+  },
+  "64423": {
+    "latitude": 29.2796524,
+    "longitude": -98.6691366,
+    "source": "https://www.openstreetmap.org/way/320429517"
+  },
+  "64438": {
+    "latitude": 36.6757141,
+    "longitude": -78.9271627,
+    "source": "https://www.openstreetmap.org/way/220915819"
+  },
+  "64477": {
+    "latitude": 35.6428052,
+    "longitude": -82.0398057,
+    "source": "https://www.openstreetmap.org/way/1317876389"
+  },
+  "64478": {
+    "latitude": 41.2692774,
+    "longitude": -110.9412022,
+    "source": "https://www.openstreetmap.org/way/235560250"
+  },
+  "64481": {
+    "latitude": 37.0132385,
+    "longitude": -94.5442401,
+    "source": "https://www.openstreetmap.org/way/226181120"
+  },
+  "64482": {
+    "latitude": 32.6032583,
+    "longitude": -90.0727562,
+    "source": "https://www.openstreetmap.org/way/225871277"
+  },
+  "64484": {
+    "latitude": 30.6539396,
+    "longitude": -87.7595389,
+    "source": "https://www.openstreetmap.org/way/220390606"
+  },
+  "64485": {
+    "latitude": 32.6415612,
+    "longitude": -96.7804661,
+    "source": "https://www.openstreetmap.org/way/292983026"
+  },
+  "64487": {
+    "latitude": 39.1491561,
+    "longitude": -88.5300285,
+    "source": "https://www.openstreetmap.org/way/263999840"
+  },
+  "64488": {
+    "latitude": 30.2943223,
+    "longitude": -91.9137884,
+    "source": "https://www.openstreetmap.org/way/264706874"
+  },
+  "64514": {
+    "latitude": 31.9964932,
+    "longitude": -106.5863997,
+    "source": "https://www.openstreetmap.org/way/236124448"
+  },
+  "64520": {
+    "latitude": 39.8704297,
+    "longitude": -84.9327768,
+    "source": "https://www.openstreetmap.org/way/1237285239"
+  },
+  "64525": {
+    "latitude": 41.1286683,
+    "longitude": -80.7705993,
+    "source": "https://www.openstreetmap.org/way/220782793"
+  },
+  "64526": {
+    "latitude": 35.8823396,
+    "longitude": -87.8023724,
+    "source": "https://www.openstreetmap.org/way/268190140"
+  },
+  "64527": {
+    "latitude": 38.4569662,
+    "longitude": -85.2998848,
+    "source": "https://www.openstreetmap.org/way/267333743"
+  },
+  "64529": {
+    "latitude": 35.1949594,
+    "longitude": -101.7402809,
+    "source": "https://www.openstreetmap.org/way/220362344"
+  },
+  "64530": {
+    "latitude": 33.5602698,
+    "longitude": -83.4794411,
+    "source": "https://www.openstreetmap.org/way/226931348"
+  },
+  "64532": {
+    "latitude": 33.2097101,
+    "longitude": -84.0558465,
+    "source": "https://www.openstreetmap.org/way/219842528"
+  },
+  "64535": {
+    "latitude": 34.3474336,
+    "longitude": -83.3222952,
+    "source": "https://www.openstreetmap.org/way/219429219"
+  },
+  "64536": {
+    "latitude": 42.6492706,
+    "longitude": -114.4417182,
+    "source": "https://www.openstreetmap.org/way/223467962"
+  },
+  "64537": {
+    "latitude": 31.5072287,
+    "longitude": -97.1460342,
+    "source": "https://www.openstreetmap.org/way/1130265489"
+  },
+  "64538": {
+    "latitude": 41.604878,
+    "longitude": -87.1154165,
+    "source": "https://www.openstreetmap.org/way/229477117"
+  },
+  "64569": {
+    "latitude": 30.7411386,
+    "longitude": -88.1111368,
+    "source": "https://www.openstreetmap.org/way/1290269397"
+  },
+  "64571": {
+    "latitude": 36.2786014,
+    "longitude": -115.0261503,
+    "source": "https://www.openstreetmap.org/way/220068652"
+  },
+  "64592": {
+    "latitude": 32.8453304,
+    "longitude": -86.5919009,
+    "source": "https://www.openstreetmap.org/way/318167707"
+  },
+  "64595": {
+    "latitude": 30.4854737,
+    "longitude": -84.4212475,
+    "source": "https://www.openstreetmap.org/way/1120903215"
+  },
+  "64671": {
+    "latitude": 44.2958196,
+    "longitude": -90.829968,
+    "source": "https://www.openstreetmap.org/way/231135472"
+  },
+  "64672": {
+    "latitude": 39.8513273,
+    "longitude": -85.4126342,
+    "source": "https://www.openstreetmap.org/way/230776608"
+  },
+  "64676": {
+    "latitude": 35.4617941,
+    "longitude": -97.6869818,
+    "source": "https://www.openstreetmap.org/way/226294987"
+  },
+  "64679": {
+    "latitude": 34.6082509,
+    "longitude": -92.5329101,
+    "source": "https://www.openstreetmap.org/way/264987549"
+  },
+  "64681": {
+    "latitude": 32.7384286,
+    "longitude": -111.549148,
+    "source": "https://www.openstreetmap.org/way/223410639"
+  },
+  "64682": {
+    "latitude": 35.2655405,
+    "longitude": -99.6402613,
+    "source": "https://www.openstreetmap.org/way/235554990"
+  },
+  "64687": {
+    "latitude": 34.6563565,
+    "longitude": -84.9802914,
+    "source": "https://www.openstreetmap.org/way/236484275"
+  },
+  "64755": {
+    "latitude": 38.9396571,
+    "longitude": -92.774345,
+    "source": "https://www.openstreetmap.org/way/554602290"
+  },
+  "6480": {
+    "latitude": 45.2976908,
+    "longitude": -118.0434415,
+    "source": "https://www.openstreetmap.org/way/230497656"
+  },
+  "64876": {
+    "latitude": 40.6904325,
+    "longitude": -95.7924435,
+    "source": "https://www.openstreetmap.org/way/223405457"
+  },
+  "65033": {
+    "latitude": 40.8338361,
+    "longitude": -83.9652468,
+    "source": "https://www.openstreetmap.org/way/229320513"
+  },
+  "65320": {
+    "latitude": 40.8921299,
+    "longitude": -74.6857592,
+    "source": "https://www.openstreetmap.org/way/267162756"
+  },
+  "6547": {
+    "latitude": 44.2774541,
+    "longitude": -105.4956651,
+    "source": "https://www.openstreetmap.org/way/1311871037"
+  },
+  "65490": {
+    "latitude": 33.3207224,
+    "longitude": -84.7782598,
+    "source": "https://www.openstreetmap.org/way/34846502"
+  },
+  "65494": {
+    "latitude": 33.5467213,
+    "longitude": -83.0774594,
+    "source": "https://www.openstreetmap.org/way/230493428"
+  },
+  "65532": {
+    "latitude": 41.0340836,
+    "longitude": -77.5155817,
+    "source": "https://www.openstreetmap.org/way/220644705"
+  },
+  "6562": {
+    "latitude": 39.6011049,
+    "longitude": -94.7907345,
+    "source": "https://www.openstreetmap.org/way/1086839011"
+  },
+  "6578": {
+    "latitude": 48.512396,
+    "longitude": -111.8727252,
+    "source": "https://www.openstreetmap.org/way/1306439939"
+  },
+  "65836": {
+    "latitude": 32.9572685,
+    "longitude": -97.30773,
+    "source": "https://www.openstreetmap.org/way/292983106"
+  },
+  "65837": {
+    "latitude": 40.3703876,
+    "longitude": -82.8307708,
+    "source": "https://www.openstreetmap.org/way/487061375"
+  },
+  "65857": {
+    "latitude": 32.545072,
+    "longitude": -93.5164177,
+    "source": "https://www.openstreetmap.org/way/264709079"
+  },
+  "65860": {
+    "latitude": 32.9179105,
+    "longitude": -96.4192073,
+    "source": "https://www.openstreetmap.org/way/1134060048"
+  },
+  "65862": {
+    "latitude": 38.0200357,
+    "longitude": -79.1421017,
+    "source": "https://www.openstreetmap.org/way/220906171"
+  },
+  "65866": {
+    "latitude": 41.8250029,
+    "longitude": -75.6829879,
+    "source": "https://www.openstreetmap.org/way/220548460"
+  },
+  "65873": {
+    "latitude": 36.9388863,
+    "longitude": -80.9919593,
+    "source": "https://www.openstreetmap.org/way/220889017"
+  },
+  "65883": {
+    "latitude": 38.1755668,
+    "longitude": -87.5523637,
+    "source": "https://www.openstreetmap.org/way/223487412"
+  },
+  "65885": {
+    "latitude": 33.3449108,
+    "longitude": -96.5843708,
+    "source": "https://www.openstreetmap.org/way/1305176138"
+  },
+  "65969": {
+    "latitude": 30.7815042,
+    "longitude": -92.1870612,
+    "source": "https://www.openstreetmap.org/way/1323498519"
+  },
+  "66015": {
+    "latitude": 28.0446418,
+    "longitude": -99.3484654,
+    "source": "https://www.openstreetmap.org/way/845090021"
+  },
+  "66016": {
+    "latitude": 38.3650122,
+    "longitude": -82.6965727,
+    "source": "https://www.openstreetmap.org/way/220774715"
+  },
+  "66017": {
+    "latitude": 29.7501592,
+    "longitude": -81.3448347,
+    "source": "https://www.openstreetmap.org/way/230492226"
+  },
+  "66020": {
+    "latitude": 39.9679394,
+    "longitude": -81.9033505,
+    "source": "https://www.openstreetmap.org/way/220778963"
+  },
+  "66021": {
+    "latitude": 37.9800954,
+    "longitude": -85.694558,
+    "source": "https://www.openstreetmap.org/way/225808187"
+  },
+  "66022": {
+    "latitude": 33.4564265,
+    "longitude": -112.2742653,
+    "source": "https://www.openstreetmap.org/way/264995969"
+  },
+  "66024": {
+    "latitude": 36.9512422,
+    "longitude": -80.8839233,
+    "source": "https://www.openstreetmap.org/way/220796143"
+  },
+  "66026": {
+    "latitude": 39.1334085,
+    "longitude": -88.5659959,
+    "source": "https://www.openstreetmap.org/way/223479933"
+  },
+  "66036": {
+    "latitude": 33.5627663,
+    "longitude": -86.8314248,
+    "source": "https://www.openstreetmap.org/way/230483734"
+  },
+  "66038": {
+    "latitude": 43.4405078,
+    "longitude": -112.1148325,
+    "source": "https://www.openstreetmap.org/way/375324347"
+  },
+  "66039": {
+    "latitude": 32.3880319,
+    "longitude": -91.1975005,
+    "source": "https://www.openstreetmap.org/way/225869989"
+  },
+  "66040": {
+    "latitude": 35.19961,
+    "longitude": -113.903988,
+    "source": "https://www.openstreetmap.org/way/223539583"
+  },
+  "66041": {
+    "latitude": 45.6692089,
+    "longitude": -120.8355459,
+    "source": "https://www.openstreetmap.org/way/226329064"
+  },
+  "66042": {
+    "latitude": 41.1722982,
+    "longitude": -79.0960629,
+    "source": "https://www.openstreetmap.org/way/220637817"
+  },
+  "66043": {
+    "latitude": 32.4832466,
+    "longitude": -97.01134,
+    "source": "https://www.openstreetmap.org/way/1324212426"
+  },
+  "66045": {
+    "latitude": 39.6462885,
+    "longitude": -83.5389201,
+    "source": "https://www.openstreetmap.org/way/230497167"
+  },
+  "66050": {
+    "latitude": 41.276112,
+    "longitude": -81.6261027,
+    "source": "https://www.openstreetmap.org/way/225804449"
+  },
+  "66054": {
+    "latitude": 41.0976319,
+    "longitude": -104.848781,
+    "source": "https://www.openstreetmap.org/way/225052587"
+  },
+  "66056": {
+    "latitude": 35.9861625,
+    "longitude": -85.0124567,
+    "source": "https://www.openstreetmap.org/way/268180191"
+  },
+  "66061": {
+    "latitude": 41.0283527,
+    "longitude": -77.5234362,
+    "source": "https://www.openstreetmap.org/way/220645846"
+  },
+  "66062": {
+    "latitude": 43.6038544,
+    "longitude": -96.767994,
+    "source": "https://www.openstreetmap.org/way/235555447"
+  },
+  "66065": {
+    "latitude": 36.9776148,
+    "longitude": -84.1166044,
+    "source": "https://www.openstreetmap.org/way/225807456"
+  },
+  "66106": {
+    "latitude": 38.29259,
+    "longitude": -112.6532146,
+    "source": "https://www.openstreetmap.org/way/235915020"
+  },
+  "66110": {
+    "latitude": 42.4346601,
+    "longitude": -96.3802967,
+    "source": "https://www.openstreetmap.org/way/225361257"
+  },
+  "66114": {
+    "latitude": 39.7222177,
+    "longitude": -94.7861384,
+    "source": "https://www.openstreetmap.org/way/226183424"
+  },
+  "66115": {
+    "latitude": 41.1829563,
+    "longitude": -80.5703402,
+    "source": "https://www.openstreetmap.org/way/220784791"
+  },
+  "66119": {
+    "latitude": 38.7600048,
+    "longitude": -90.0643271,
+    "source": "https://www.openstreetmap.org/way/223480509"
+  },
+  "66120": {
+    "latitude": 36.0119881,
+    "longitude": -83.5323062,
+    "source": "https://www.openstreetmap.org/node/6616599586"
+  },
+  "66125": {
+    "latitude": 39.9608583,
+    "longitude": -89.5625959,
+    "source": "https://www.openstreetmap.org/way/225052360"
+  },
+  "66126": {
+    "latitude": 32.4444241,
+    "longitude": -93.983583,
+    "source": "https://www.openstreetmap.org/way/225809913"
+  },
+  "66133": {
+    "latitude": 28.1552767,
+    "longitude": -81.8011538,
+    "source": "https://www.openstreetmap.org/way/224604084"
+  },
+  "66138": {
+    "latitude": 33.2084381,
+    "longitude": -84.0578062,
+    "source": "https://www.openstreetmap.org/way/219843089"
+  },
+  "66139": {
+    "latitude": 38.9655106,
+    "longitude": -78.4403425,
+    "source": "https://www.openstreetmap.org/way/1229743090"
+  },
+  "66176": {
+    "latitude": 34.9946904,
+    "longitude": -78.1296024,
+    "source": "https://www.openstreetmap.org/way/1311873774"
+  },
+  "66177": {
+    "latitude": 35.2984786,
+    "longitude": -79.7265709,
+    "source": "https://www.openstreetmap.org/way/1320726527"
+  },
+  "66178": {
+    "latitude": 26.3865246,
+    "longitude": -98.1403993,
+    "source": "https://www.openstreetmap.org/way/225722296"
+  },
+  "66179": {
+    "latitude": 39.6179068,
+    "longitude": -119.267187,
+    "source": "https://www.openstreetmap.org/way/225364454"
+  },
+  "66227": {
+    "latitude": 38.3130449,
+    "longitude": -88.9617573,
+    "source": "https://www.openstreetmap.org/way/229452546"
+  },
+  "66229": {
+    "latitude": 35.6576831,
+    "longitude": -81.963898,
+    "source": "https://www.openstreetmap.org/way/224604560"
+  },
+  "66235": {
+    "latitude": 37.8428627,
+    "longitude": -84.3244562,
+    "source": "https://www.openstreetmap.org/way/225808104"
+  },
+  "66236": {
+    "latitude": 40.8193144,
+    "longitude": -97.9984937,
+    "source": "https://www.openstreetmap.org/way/225056798"
+  },
+  "66257": {
+    "latitude": 41.6756324,
+    "longitude": -107.982929,
+    "source": "https://www.openstreetmap.org/node/1038018936"
+  },
+  "66273": {
+    "latitude": 33.995083,
+    "longitude": -86.0827357,
+    "source": "https://www.openstreetmap.org/node/12302815184"
+  },
+  "66274": {
+    "latitude": 41.0980244,
+    "longitude": -114.956618,
+    "source": "https://www.openstreetmap.org/way/220070594"
+  },
+  "66278": {
+    "latitude": 41.5207241,
+    "longitude": -74.1130227,
+    "source": "https://www.openstreetmap.org/way/220505477"
+  },
+  "6628": {
+    "latitude": 36.0720869,
+    "longitude": -79.3536501,
+    "source": "https://www.openstreetmap.org/way/229625061"
+  },
+  "66292": {
+    "latitude": 33.6913088,
+    "longitude": -85.1901232,
+    "source": "https://www.openstreetmap.org/way/225051151"
+  },
+  "66294": {
+    "latitude": 42.7879232,
+    "longitude": -84.677959,
+    "source": "https://www.openstreetmap.org/way/229353579"
+  },
+  "66295": {
+    "latitude": 42.8705604,
+    "longitude": -87.9413027,
+    "source": "https://www.openstreetmap.org/node/11691932934"
+  },
+  "66310": {
+    "latitude": 40.1706326,
+    "longitude": -79.7316618,
+    "source": "https://www.openstreetmap.org/way/220626591"
+  },
+  "66313": {
+    "latitude": 36.7581816,
+    "longitude": -89.5409829,
+    "source": "https://www.openstreetmap.org/way/226181174"
+  },
+  "66317": {
+    "latitude": 35.7245839,
+    "longitude": -86.3201309,
+    "source": "https://www.openstreetmap.org/way/226609373"
+  },
+  "66322": {
+    "latitude": 38.1557025,
+    "longitude": -88.9104662,
+    "source": "https://www.openstreetmap.org/way/225051864"
+  },
+  "66328": {
+    "latitude": 32.4960211,
+    "longitude": -82.9814681,
+    "source": "https://www.openstreetmap.org/way/225048872"
+  },
+  "66346": {
+    "latitude": 40.0457938,
+    "longitude": -86.820729,
+    "source": "https://www.openstreetmap.org/way/267159747"
+  },
+  "66357": {
+    "latitude": 41.3700698,
+    "longitude": -89.0089267,
+    "source": "https://www.openstreetmap.org/way/225052326"
+  },
+  "66368": {
+    "latitude": 42.9650025,
+    "longitude": -76.8445346,
+    "source": "https://www.openstreetmap.org/way/217821643"
+  },
+  "66369": {
+    "latitude": 39.8772649,
+    "longitude": -86.4746644,
+    "source": "https://www.openstreetmap.org/way/225344800"
+  },
+  "66406": {
+    "latitude": 36.6056193,
+    "longitude": -77.5600825,
+    "source": "https://www.openstreetmap.org/way/224605258"
+  },
+  "6642": {
+    "latitude": 27.6371928,
+    "longitude": -80.5111782,
+    "source": "https://www.openstreetmap.org/way/226886445"
+  },
+  "66437": {
+    "latitude": 36.1081113,
+    "longitude": -83.3391884,
+    "source": "https://www.openstreetmap.org/way/911947406"
+  },
+  "66478": {
+    "latitude": 39.019141,
+    "longitude": -95.5084179,
+    "source": "https://www.openstreetmap.org/way/379404861"
+  },
+  "66480": {
+    "latitude": 37.2024253,
+    "longitude": -85.9354073,
+    "source": "https://www.openstreetmap.org/way/225807861"
+  },
+  "66523": {
+    "latitude": 31.4152346,
+    "longitude": -83.5026769,
+    "source": "https://www.openstreetmap.org/way/1017057682"
+  },
+  "66527": {
+    "latitude": 40.2666666,
+    "longitude": -103.6209444,
+    "source": "https://www.openstreetmap.org/way/1331885800"
+  },
+  "66534": {
+    "latitude": 38.9337945,
+    "longitude": -92.7799246,
+    "source": "https://www.openstreetmap.org/way/226177920"
+  },
+  "66601": {
+    "latitude": 40.5546563,
+    "longitude": -85.5490205,
+    "source": "https://www.openstreetmap.org/way/225342495"
+  },
+  "66613": {
+    "latitude": 30.1734947,
+    "longitude": -93.5884388,
+    "source": "https://www.openstreetmap.org/way/1182384318"
+  },
+  "66747": {
+    "latitude": 42.4555849,
+    "longitude": -88.9981138,
+    "source": "https://www.openstreetmap.org/way/225052242"
+  },
+  "66760": {
+    "latitude": 33.4583721,
+    "longitude": -80.735532,
+    "source": "https://www.openstreetmap.org/node/11687451782"
+  },
+  "66769": {
+    "latitude": 30.7948082,
+    "longitude": -81.6661193,
+    "source": "https://www.openstreetmap.org/way/219430577"
+  },
+  "66771": {
+    "latitude": 26.3363033,
+    "longitude": -98.1430203,
+    "source": "https://www.openstreetmap.org/way/1311861595"
+  },
+  "66843": {
+    "latitude": 31.6621223,
+    "longitude": -106.2387869,
+    "source": "https://www.openstreetmap.org/way/220375980"
+  },
+  "66853": {
+    "latitude": 27.5299608,
+    "longitude": -97.8427546,
+    "source": "https://www.openstreetmap.org/way/1324398512"
+  },
+  "66858": {
+    "latitude": 33.2793555,
+    "longitude": -111.9622835,
+    "source": "https://www.openstreetmap.org/way/223538480"
+  },
+  "66862": {
+    "latitude": 36.1392868,
+    "longitude": -85.6308942,
+    "source": "https://www.openstreetmap.org/way/226608919"
+  },
+  "66874": {
+    "latitude": 33.5932811,
+    "longitude": -101.8412002,
+    "source": "https://www.openstreetmap.org/way/463589862"
+  },
+  "66876": {
+    "latitude": 37.2554931,
+    "longitude": -87.4485756,
+    "source": "https://www.openstreetmap.org/way/223215969"
+  },
+  "66877": {
+    "latitude": 46.7570297,
+    "longitude": -114.0809874,
+    "source": "https://www.openstreetmap.org/way/758606869"
+  },
+  "66879": {
+    "latitude": 35.2216181,
+    "longitude": -92.8259331,
+    "source": "https://www.openstreetmap.org/way/1330230242"
+  },
+  "66880": {
+    "latitude": 41.026722,
+    "longitude": -76.3192045,
+    "source": "https://www.openstreetmap.org/way/217784975"
+  },
+  "66888": {
+    "latitude": 42.5649976,
+    "longitude": -113.7406865,
+    "source": "https://www.openstreetmap.org/way/223312757"
+  },
+  "66892": {
+    "latitude": 42.2793966,
+    "longitude": -84.9306198,
+    "source": "https://www.openstreetmap.org/way/224604420"
+  },
+  "66894": {
+    "latitude": 35.7849898,
+    "longitude": -95.4014339,
+    "source": "https://www.openstreetmap.org/way/265529094"
+  },
+  "66897": {
+    "latitude": 32.1939864,
+    "longitude": -86.4201223,
+    "source": "https://www.openstreetmap.org/way/230485298"
+  },
+  "66898": {
+    "latitude": 37.3112064,
+    "longitude": -77.391014,
+    "source": "https://www.openstreetmap.org/way/220909443"
+  },
+  "66899": {
+    "latitude": 35.000765,
+    "longitude": -80.9774878,
+    "source": "https://www.openstreetmap.org/way/225349684"
+  },
+  "66906": {
+    "latitude": 32.6243165,
+    "longitude": -96.6935841,
+    "source": "https://www.openstreetmap.org/way/225726619"
+  },
+  "66911": {
+    "latitude": 32.4116637,
+    "longitude": -88.5055275,
+    "source": "https://www.openstreetmap.org/way/225873121"
+  },
+  "66912": {
+    "latitude": 37.7257749,
+    "longitude": -113.0519551,
+    "source": "https://www.openstreetmap.org/way/225054742"
+  },
+  "66914": {
+    "latitude": 35.5742071,
+    "longitude": -78.1466749,
+    "source": "https://www.openstreetmap.org/way/220152188"
+  },
+  "66921": {
+    "latitude": 31.9599634,
+    "longitude": -81.3319535,
+    "source": "https://www.openstreetmap.org/way/1325270049"
+  },
+  "66922": {
+    "latitude": 31.8172935,
+    "longitude": -102.3800804,
+    "source": "https://www.openstreetmap.org/way/1325284208"
+  },
+  "66923": {
+    "latitude": 34.2271699,
+    "longitude": -83.4998274,
+    "source": "https://www.openstreetmap.org/node/11684386991"
+  },
+  "66925": {
+    "latitude": 34.855861,
+    "longitude": -81.0064941,
+    "source": "https://www.openstreetmap.org/node/11382448409"
+  },
+  "66927": {
+    "latitude": 38.0861055,
+    "longitude": -83.8982334,
+    "source": "https://www.openstreetmap.org/way/231139675"
+  },
+  "66928": {
+    "latitude": 27.6856943,
+    "longitude": -99.4659342,
+    "source": "https://www.openstreetmap.org/way/229304830"
+  },
+  "66929": {
+    "latitude": 38.5766074,
+    "longitude": -90.0993379,
+    "source": "https://www.openstreetmap.org/way/230774548"
+  },
+  "66937": {
+    "latitude": 37.9818611,
+    "longitude": -91.7189582,
+    "source": "https://www.openstreetmap.org/way/677336597"
+  },
+  "66941": {
+    "latitude": 33.0440198,
+    "longitude": -96.1769826,
+    "source": "https://www.openstreetmap.org/way/1323211843"
+  },
+  "66944": {
+    "latitude": 29.3399943,
+    "longitude": -81.1344462,
+    "source": "https://www.openstreetmap.org/way/1325271264"
+  },
+  "66945": {
+    "latitude": 37.4995666,
+    "longitude": -77.0894098,
+    "source": "https://www.openstreetmap.org/way/1309481490"
+  },
+  "66953": {
+    "latitude": 38.4904974,
+    "longitude": -85.7690103,
+    "source": "https://www.openstreetmap.org/way/225342535"
+  },
+  "66954": {
+    "latitude": 35.0749847,
+    "longitude": -89.9512547,
+    "source": "https://www.openstreetmap.org/way/226611756"
+  },
+  "66955": {
+    "latitude": 32.6859496,
+    "longitude": -114.5834024,
+    "source": "https://www.openstreetmap.org/way/223540367"
+  },
+  "66956": {
+    "latitude": 37.0042165,
+    "longitude": -88.3185512,
+    "source": "https://www.openstreetmap.org/way/225806477"
+  },
+  "66957": {
+    "latitude": 35.6443393,
+    "longitude": -86.8918091,
+    "source": "https://www.openstreetmap.org/way/226610046"
+  },
+  "66959": {
+    "latitude": 32.3463385,
+    "longitude": -88.7282307,
+    "source": "https://www.openstreetmap.org/way/236749239"
+  },
+  "66962": {
+    "latitude": 39.5833181,
+    "longitude": -85.8177515,
+    "source": "https://www.openstreetmap.org/way/267162877"
+  },
+  "66964": {
+    "latitude": 40.8344185,
+    "longitude": -83.245519,
+    "source": "https://www.openstreetmap.org/way/229321286"
+  },
+  "66966": {
+    "latitude": 39.6207372,
+    "longitude": -83.613594,
+    "source": "https://www.openstreetmap.org/way/225055312"
+  },
+  "66968": {
+    "latitude": 40.3961627,
+    "longitude": -91.5697696,
+    "source": "https://www.openstreetmap.org/way/231122015"
+  },
+  "66972": {
+    "latitude": 47.5911055,
+    "longitude": -117.5605303,
+    "source": "https://www.openstreetmap.org/way/931856278"
+  },
+  "66987": {
+    "latitude": 33.5141603,
+    "longitude": -82.5041028,
+    "source": "https://www.openstreetmap.org/way/225050855"
+  },
+  "66993": {
+    "latitude": 41.3414846,
+    "longitude": -86.2643643,
+    "source": "https://www.openstreetmap.org/way/267162804"
+  },
+  "66994": {
+    "latitude": 41.4163112,
+    "longitude": -84.1043073,
+    "source": "https://www.openstreetmap.org/way/220265674"
+  },
+  "66995": {
+    "latitude": 42.3776396,
+    "longitude": -77.3643048,
+    "source": "https://www.openstreetmap.org/way/220514430"
+  },
+  "66997": {
+    "latitude": 32.5821229,
+    "longitude": -93.2493616,
+    "source": "https://www.openstreetmap.org/way/225869960"
+  },
+  "67008": {
+    "latitude": 38.7335531,
+    "longitude": -89.909937,
+    "source": "https://www.openstreetmap.org/node/2295351549"
+  },
+  "67009": {
+    "latitude": 43.144784,
+    "longitude": -93.3583173,
+    "source": "https://www.openstreetmap.org/way/230776717"
+  },
+  "67030": {
+    "latitude": 43.6597178,
+    "longitude": -93.3155476,
+    "source": "https://www.openstreetmap.org/way/219825973"
+  },
+  "67034": {
+    "latitude": 41.1733399,
+    "longitude": -83.6518762,
+    "source": "https://www.openstreetmap.org/node/11113139587"
+  },
+  "67037": {
+    "latitude": 40.9965463,
+    "longitude": -81.9943785,
+    "source": "https://www.openstreetmap.org/way/225055027"
+  },
+  "67038": {
+    "latitude": 31.5811533,
+    "longitude": -84.0856853,
+    "source": "https://www.openstreetmap.org/way/236470824"
+  },
+  "67040": {
+    "latitude": 31.1918439,
+    "longitude": -85.3998896,
+    "source": "https://www.openstreetmap.org/way/230484018"
+  },
+  "67044": {
+    "latitude": 33.6337301,
+    "longitude": -113.7687241,
+    "source": "https://www.openstreetmap.org/way/1314428239"
+  },
+  "67051": {
+    "latitude": 38.4880262,
+    "longitude": -90.7583887,
+    "source": "https://www.openstreetmap.org/way/265142466"
+  },
+  "67054": {
+    "latitude": 40.7700575,
+    "longitude": -111.9410082,
+    "source": "https://www.openstreetmap.org/way/225054894"
+  },
+  "67055": {
+    "latitude": 42.6599327,
+    "longitude": -112.2064927,
+    "source": "https://www.openstreetmap.org/way/230495148"
+  },
+  "67057": {
+    "latitude": 42.4980509,
+    "longitude": -73.6745645,
+    "source": "https://www.openstreetmap.org/way/220504296"
+  },
+  "67058": {
+    "latitude": 39.9077226,
+    "longitude": -88.8947879,
+    "source": "https://www.openstreetmap.org/way/263998057"
+  },
+  "67060": {
+    "latitude": 46.9541737,
+    "longitude": -122.9352683,
+    "source": "https://www.openstreetmap.org/way/1314426473"
+  },
+  "67063": {
+    "latitude": 29.6773279,
+    "longitude": -98.1570169,
+    "source": "https://www.openstreetmap.org/way/292983578"
+  },
+  "67064": {
+    "latitude": 35.5262726,
+    "longitude": -98.3519952,
+    "source": "https://www.openstreetmap.org/way/226291693"
+  },
+  "67066": {
+    "latitude": 41.6806617,
+    "longitude": -92.9978601,
+    "source": "https://www.openstreetmap.org/way/225360873"
+  },
+  "67067": {
+    "latitude": 40.0777408,
+    "longitude": -104.6481718,
+    "source": "https://www.openstreetmap.org/way/224603747"
+  },
+  "67069": {
+    "latitude": 39.2749942,
+    "longitude": -103.709403,
+    "source": "https://www.openstreetmap.org/way/162342763"
+  },
+  "67073": {
+    "latitude": 40.9651975,
+    "longitude": -80.1395495,
+    "source": "https://www.openstreetmap.org/way/220625682"
+  },
+  "67081": {
+    "latitude": 33.1586647,
+    "longitude": -84.8713531,
+    "source": "https://www.openstreetmap.org/way/225050450"
+  },
+  "67082": {
+    "latitude": 39.6290565,
+    "longitude": -77.7826754,
+    "source": "https://www.openstreetmap.org/way/220739416"
+  },
+  "67085": {
+    "latitude": 41.0920823,
+    "longitude": -74.1555745,
+    "source": "https://www.openstreetmap.org/way/1323504389"
+  },
+  "67088": {
+    "latitude": 34.2405493,
+    "longitude": -81.4599377,
+    "source": "https://www.openstreetmap.org/way/1311874506"
+  },
+  "67090": {
+    "latitude": 33.881108,
+    "longitude": -96.4990698,
+    "source": "https://www.openstreetmap.org/way/1324214995"
+  },
+  "67106": {
+    "latitude": 37.1848477,
+    "longitude": -77.3174855,
+    "source": "https://www.openstreetmap.org/way/220906933"
+  },
+  "67120": {
+    "latitude": 30.3774,
+    "longitude": -83.2980187,
+    "source": "https://www.openstreetmap.org/way/1112611802"
+  },
+  "67125": {
+    "latitude": 41.1736191,
+    "longitude": -80.5707805,
+    "source": "https://www.openstreetmap.org/way/220784543"
+  },
+  "67126": {
+    "latitude": 35.6824297,
+    "longitude": -88.7768564,
+    "source": "https://www.openstreetmap.org/way/291533759"
+  },
+  "67127": {
+    "latitude": 34.3667241,
+    "longitude": -86.893439,
+    "source": "https://www.openstreetmap.org/way/220388751"
+  },
+  "67129": {
+    "latitude": 39.3638955,
+    "longitude": -101.0321699,
+    "source": "https://www.openstreetmap.org/way/229317320"
+  },
+  "67130": {
+    "latitude": 41.4573966,
+    "longitude": -88.1920404,
+    "source": "https://www.openstreetmap.org/way/1234079333"
+  },
+  "67133": {
+    "latitude": 41.0990725,
+    "longitude": -114.9607355,
+    "source": "https://www.openstreetmap.org/way/220070309"
+  },
+  "67137": {
+    "latitude": 40.9314321,
+    "longitude": -117.8052551,
+    "source": "https://www.openstreetmap.org/way/1317987325"
+  },
+  "67139": {
+    "latitude": 38.6938395,
+    "longitude": -84.9381728,
+    "source": "https://www.openstreetmap.org/way/225808359"
+  },
+  "67155": {
+    "latitude": 38.9703556,
+    "longitude": -89.1364897,
+    "source": "https://www.openstreetmap.org/way/1318432317"
+  },
+  "67160": {
+    "latitude": 38.7572531,
+    "longitude": -81.6898164,
+    "source": "https://www.openstreetmap.org/way/220728676"
+  },
+  "67162": {
+    "latitude": 41.6982534,
+    "longitude": -92.3594656,
+    "source": "https://www.openstreetmap.org/way/263299909"
+  },
+  "67163": {
+    "latitude": 40.5174655,
+    "longitude": -76.1121724,
+    "source": "https://www.openstreetmap.org/way/217816135"
+  },
+  "67164": {
+    "latitude": 39.2556647,
+    "longitude": -112.116115,
+    "source": "https://www.openstreetmap.org/way/235915986"
+  },
+  "67167": {
+    "latitude": 44.0453796,
+    "longitude": -116.9760429,
+    "source": "https://www.openstreetmap.org/way/225047096"
+  },
+  "67168": {
+    "latitude": 38.9474204,
+    "longitude": -99.5608065,
+    "source": "https://www.openstreetmap.org/way/225364113"
+  },
+  "67243": {
+    "latitude": 34.7240952,
+    "longitude": -114.3153781,
+    "source": "https://www.openstreetmap.org/way/264993830"
+  },
+  "67255": {
+    "latitude": 31.1903685,
+    "longitude": -90.4865984,
+    "source": "https://www.openstreetmap.org/way/225872642"
+  },
+  "67262": {
+    "latitude": 33.5931241,
+    "longitude": -86.1594429,
+    "source": "https://www.openstreetmap.org/way/236741010"
+  },
+  "67272": {
+    "latitude": 48.369852,
+    "longitude": -114.2384033,
+    "source": "https://www.openstreetmap.org/way/989750908"
+  },
+  "67273": {
+    "latitude": 34.2968099,
+    "longitude": -81.5437407,
+    "source": "https://www.openstreetmap.org/way/225349692"
+  },
+  "67279": {
+    "latitude": 39.4501476,
+    "longitude": -85.6259345,
+    "source": "https://www.openstreetmap.org/way/225342381"
+  },
+  "67283": {
+    "latitude": 36.1768958,
+    "longitude": -85.9492797,
+    "source": "https://www.openstreetmap.org/way/1488638439"
+  },
+  "67284": {
+    "latitude": 41.1029252,
+    "longitude": -100.723378,
+    "source": "https://www.openstreetmap.org/way/225057381"
+  },
+  "67292": {
+    "latitude": 33.9334899,
+    "longitude": -86.1907135,
+    "source": "https://www.openstreetmap.org/way/220391027"
+  },
+  "67296": {
+    "latitude": 36.3802971,
+    "longitude": -114.8969943,
+    "source": "https://www.openstreetmap.org/way/961407744"
+  },
+  "67316": {
+    "latitude": 36.7290921,
+    "longitude": -102.5000161,
+    "source": "https://www.openstreetmap.org/way/226285797"
+  },
+  "67321": {
+    "latitude": 34.3522919,
+    "longitude": -89.9156309,
+    "source": "https://www.openstreetmap.org/way/225871185"
+  },
+  "67322": {
+    "latitude": 34.316225,
+    "longitude": -88.7917828,
+    "source": "https://www.openstreetmap.org/way/225873587"
+  },
+  "67325": {
+    "latitude": 31.4203937,
+    "longitude": -87.0073134,
+    "source": "https://www.openstreetmap.org/way/220385119"
+  },
+  "67329": {
+    "latitude": 34.5046726,
+    "longitude": -82.9607542,
+    "source": "https://www.openstreetmap.org/way/217372088"
+  },
+  "67331": {
+    "latitude": 33.2784447,
+    "longitude": -87.0991159,
+    "source": "https://www.openstreetmap.org/way/218492784"
+  },
+  "67336": {
+    "latitude": 28.5211446,
+    "longitude": -98.1846174,
+    "source": "https://www.openstreetmap.org/way/225733959"
+  },
+  "67348": {
+    "latitude": 41.9142797,
+    "longitude": -80.5705645,
+    "source": "https://www.openstreetmap.org/way/1247339311"
+  },
+  "67357": {
+    "latitude": 46.8313182,
+    "longitude": -96.8437506,
+    "source": "https://www.openstreetmap.org/way/1323924653"
+  },
+  "67393": {
+    "latitude": 33.4311266,
+    "longitude": -112.5921003,
+    "source": "https://www.openstreetmap.org/way/223537902"
+  },
+  "67411": {
+    "latitude": 38.3424209,
+    "longitude": -104.6234726,
+    "source": "https://www.openstreetmap.org/way/1324454885"
+  },
+  "67414": {
+    "latitude": 45.8613951,
+    "longitude": -95.4225775,
+    "source": "https://www.openstreetmap.org/way/265726037"
+  },
+  "67419": {
+    "latitude": 34.1188218,
+    "longitude": -84.7431036,
+    "source": "https://www.openstreetmap.org/way/1056361083"
+  },
+  "67420": {
+    "latitude": 35.99218,
+    "longitude": -87.487849,
+    "source": "https://www.openstreetmap.org/way/226610532"
+  },
+  "67421": {
+    "latitude": 30.8951013,
+    "longitude": -96.6024187,
+    "source": "https://www.openstreetmap.org/way/225725359"
+  },
+  "67432": {
+    "latitude": 28.1177585,
+    "longitude": -81.6384755,
+    "source": "https://www.openstreetmap.org/way/236423690"
+  },
+  "67438": {
+    "latitude": 29.2682916,
+    "longitude": -82.1978336,
+    "source": "https://www.openstreetmap.org/way/1189051485"
+  },
+  "67439": {
+    "latitude": 33.0563693,
+    "longitude": -97.4841018,
+    "source": "https://www.openstreetmap.org/way/225729881"
+  },
+  "6744": {
+    "latitude": 48.223944,
+    "longitude": -101.35022,
+    "source": "https://www.openstreetmap.org/way/265138668"
+  },
+  "67440": {
+    "latitude": 39.5391264,
+    "longitude": -79.9940461,
+    "source": "https://www.openstreetmap.org/way/220731476"
+  },
+  "67442": {
+    "latitude": 35.5445403,
+    "longitude": -84.565681,
+    "source": "https://www.openstreetmap.org/way/1311872582"
+  },
+  "67443": {
+    "latitude": 35.2327218,
+    "longitude": -85.8254584,
+    "source": "https://www.openstreetmap.org/way/1210215211"
+  },
+  "6755": {
+    "latitude": 34.7816792,
+    "longitude": -92.1303207,
+    "source": "https://www.openstreetmap.org/way/218547986"
+  },
+  "67620": {
+    "latitude": 34.7087059,
+    "longitude": -97.2416964,
+    "source": "https://www.openstreetmap.org/way/226296279"
+  },
+  "67622": {
+    "latitude": 46.6037009,
+    "longitude": -122.90702,
+    "source": "https://www.openstreetmap.org/way/1325290623"
+  },
+  "67623": {
+    "latitude": 47.7108644,
+    "longitude": -117.0039317,
+    "source": "https://www.openstreetmap.org/way/223313114"
+  },
+  "67624": {
+    "latitude": 39.7407236,
+    "longitude": -104.4343359,
+    "source": "https://www.openstreetmap.org/way/224603696"
+  },
+  "67625": {
+    "latitude": 30.7495497,
+    "longitude": -85.3821121,
+    "source": "https://www.openstreetmap.org/way/1124553425"
+  },
+  "67627": {
+    "latitude": 28.8741733,
+    "longitude": -82.0904284,
+    "source": "https://www.openstreetmap.org/way/226888092"
+  },
+  "67628": {
+    "latitude": 41.1436359,
+    "longitude": -87.2615717,
+    "source": "https://www.openstreetmap.org/way/225342476"
+  },
+  "67635": {
+    "latitude": 41.53747,
+    "longitude": -83.4659438,
+    "source": "https://www.openstreetmap.org/way/223010495"
+  },
+  "67636": {
+    "latitude": 38.5728624,
+    "longitude": -95.2654151,
+    "source": "https://www.openstreetmap.org/way/225364253"
+  },
+  "67724": {
+    "latitude": 37.2757836,
+    "longitude": -93.1114618,
+    "source": "https://www.openstreetmap.org/way/226183137"
+  },
+  "67793": {
+    "latitude": 41.0405516,
+    "longitude": -93.7949228,
+    "source": "https://www.openstreetmap.org/way/263302698"
+  },
+  "67815": {
+    "latitude": 39.6160404,
+    "longitude": -86.4779954,
+    "source": "https://www.openstreetmap.org/way/229464672"
+  },
+  "67818": {
+    "latitude": 34.6568381,
+    "longitude": -92.4135506,
+    "source": "https://www.openstreetmap.org/way/1324937565"
+  },
+  "67837": {
+    "latitude": 30.0345863,
+    "longitude": -97.686802,
+    "source": "https://www.openstreetmap.org/way/416139200"
+  },
+  "67859": {
+    "latitude": 27.2116813,
+    "longitude": -98.141352,
+    "source": "https://www.openstreetmap.org/way/1323390326"
+  },
+  "67943": {
+    "latitude": 39.9791264,
+    "longitude": -86.3953228,
+    "source": "https://www.openstreetmap.org/way/225347312"
+  },
+  "68154": {
+    "latitude": 41.0725939,
+    "longitude": -87.8666247,
+    "source": "https://www.openstreetmap.org/way/225052012"
+  },
+  "6823": {
+    "latitude": 31.6604039,
+    "longitude": -106.2431636,
+    "source": "https://www.openstreetmap.org/way/220376499"
+  },
+  "68243": {
+    "latitude": 47.2420227,
+    "longitude": -122.4120193,
+    "source": "https://www.openstreetmap.org/way/1033370988"
+  },
+  "68257": {
+    "latitude": 41.1138658,
+    "longitude": -88.4155093,
+    "source": "https://www.openstreetmap.org/way/225051524"
+  },
+  "68301": {
+    "latitude": 29.56209,
+    "longitude": -98.0346691,
+    "source": "https://www.openstreetmap.org/way/1324400348"
+  },
+  "68302": {
+    "latitude": 33.1934144,
+    "longitude": -80.6024758,
+    "source": "https://www.openstreetmap.org/way/231127720"
+  },
+  "68335": {
+    "latitude": 35.1521125,
+    "longitude": -84.9537104,
+    "source": "https://www.openstreetmap.org/way/268168667"
+  },
+  "68339": {
+    "latitude": 29.9820219,
+    "longitude": -98.9022357,
+    "source": "https://www.openstreetmap.org/way/1324400204"
+  },
+  "68359": {
+    "latitude": 33.7915222,
+    "longitude": -87.2429068,
+    "source": "https://www.openstreetmap.org/way/220389475"
+  },
+  "68367": {
+    "latitude": 31.9990118,
+    "longitude": -106.5811513,
+    "source": "https://www.openstreetmap.org/way/225718777"
+  },
+  "68375": {
+    "latitude": 38.4805317,
+    "longitude": -78.8171182,
+    "source": "https://www.openstreetmap.org/way/1311707908"
+  },
+  "68377": {
+    "latitude": 33.6042561,
+    "longitude": -81.8411957,
+    "source": "https://www.openstreetmap.org/way/1104771475"
+  },
+  "68378": {
+    "latitude": 42.9765306,
+    "longitude": -82.5414769,
+    "source": "https://www.openstreetmap.org/way/268180333"
+  },
+  "68405": {
+    "latitude": 31.4488675,
+    "longitude": -96.0794799,
+    "source": "https://www.openstreetmap.org/way/1314200646"
+  },
+  "68465": {
+    "latitude": 30.4518913,
+    "longitude": -82.934742,
+    "source": "https://www.openstreetmap.org/way/1159524695"
+  },
+  "68494": {
+    "latitude": 36.7482756,
+    "longitude": -78.0984525,
+    "source": "https://www.openstreetmap.org/way/220796445"
+  },
+  "68622": {
+    "latitude": 38.705059,
+    "longitude": -80.6635223,
+    "source": "https://www.openstreetmap.org/way/220733063"
+  },
+  "68623": {
+    "latitude": 41.0584459,
+    "longitude": -84.9792696,
+    "source": "https://www.openstreetmap.org/way/230776504"
+  },
+  "68624": {
+    "latitude": 30.4383251,
+    "longitude": -88.5292529,
+    "source": "https://www.openstreetmap.org/way/1307520865"
+  },
+  "68625": {
+    "latitude": 44.9621556,
+    "longitude": -92.5607363,
+    "source": "https://www.openstreetmap.org/way/231136929"
+  },
+  "68663": {
+    "latitude": 48.24348,
+    "longitude": -103.6212171,
+    "source": "https://www.openstreetmap.org/way/264992862"
+  },
+  "68708": {
+    "latitude": 41.6047054,
+    "longitude": -90.6228602,
+    "source": "https://www.openstreetmap.org/way/314203777"
+  },
+  "68734": {
+    "latitude": 43.4366223,
+    "longitude": -112.1207847,
+    "source": "https://www.openstreetmap.org/way/1119091061"
+  },
+  "68798": {
+    "latitude": 31.3386958,
+    "longitude": -110.9662512,
+    "source": "https://www.openstreetmap.org/node/12248018520"
+  },
+  "68815": {
+    "latitude": 29.1843935,
+    "longitude": -98.8468937,
+    "source": "https://www.openstreetmap.org/way/1324400085"
+  },
+  "68840": {
+    "latitude": 32.4511245,
+    "longitude": -100.4406784,
+    "source": "https://www.openstreetmap.org/way/1225682756"
+  },
+  "68841": {
+    "latitude": 30.7627347,
+    "longitude": -81.6506206,
+    "source": "https://www.openstreetmap.org/way/235562392"
+  },
+  "68843": {
+    "latitude": 29.2199692,
+    "longitude": -98.4150178,
+    "source": "https://www.openstreetmap.org/way/1323213386"
+  },
+  "68844": {
+    "latitude": 30.9050508,
+    "longitude": -102.8855372,
+    "source": "https://www.openstreetmap.org/way/229355777"
+  },
+  "68845": {
+    "latitude": 36.6071955,
+    "longitude": -77.5603075,
+    "source": "https://www.openstreetmap.org/way/379239161"
+  },
+  "68885": {
+    "latitude": 28.4530079,
+    "longitude": -99.2380938,
+    "source": "https://www.openstreetmap.org/way/1323390164"
+  },
+  "68891": {
+    "latitude": 35.8707132,
+    "longitude": -84.3210413,
+    "source": "https://www.openstreetmap.org/way/230149930"
+  },
+  "68928": {
+    "latitude": 35.0103238,
+    "longitude": -106.0448832,
+    "source": "https://www.openstreetmap.org/way/359240195"
+  },
+  "68930": {
+    "latitude": 32.269011,
+    "longitude": -81.0818929,
+    "source": "https://www.openstreetmap.org/way/1317853171"
+  },
+  "68946": {
+    "latitude": 39.9024972,
+    "longitude": -84.1926885,
+    "source": "https://www.openstreetmap.org/way/264992750"
+  },
+  "68947": {
+    "latitude": 32.1254767,
+    "longitude": -110.873428,
+    "source": "https://www.openstreetmap.org/way/1322072228"
+  },
+  "68971": {
+    "latitude": 31.8644064,
+    "longitude": -102.3024398,
+    "source": "https://www.openstreetmap.org/way/1318370799"
+  },
+  "68985": {
+    "latitude": 40.4654663,
+    "longitude": -93.9792042,
+    "source": "https://www.openstreetmap.org/way/410045514"
+  },
+  "68990": {
+    "latitude": 35.037115,
+    "longitude": -85.5830591,
+    "source": "https://www.openstreetmap.org/way/410063888"
+  },
+  "68991": {
+    "latitude": 47.1136105,
+    "longitude": -118.3673366,
+    "source": "https://www.openstreetmap.org/way/410065312"
+  },
+  "69006": {
+    "latitude": 40.0573948,
+    "longitude": -81.050561,
+    "source": "https://www.openstreetmap.org/way/291659968"
+  },
+  "69009": {
+    "latitude": 33.1018891,
+    "longitude": -97.4697925,
+    "source": "https://www.openstreetmap.org/way/1318373194"
+  },
+  "69010": {
+    "latitude": 31.3173033,
+    "longitude": -94.6990948,
+    "source": "https://www.openstreetmap.org/way/1323498815"
+  },
+  "69028": {
+    "latitude": 39.734155,
+    "longitude": -84.2093644,
+    "source": "https://www.openstreetmap.org/way/253463413"
+  },
+  "69029": {
+    "latitude": 38.6854712,
+    "longitude": -90.2167636,
+    "source": "https://www.openstreetmap.org/way/291658244"
+  },
+  "69030": {
+    "latitude": 33.9238361,
+    "longitude": -81.2916754,
+    "source": "https://www.openstreetmap.org/way/1106156250"
+  },
+  "69031": {
+    "latitude": 31.3993742,
+    "longitude": -103.4798911,
+    "source": "https://www.openstreetmap.org/way/421296310"
+  },
+  "69051": {
+    "latitude": 38.5549843,
+    "longitude": -89.8055236,
+    "source": "https://www.openstreetmap.org/way/1092307982"
+  },
+  "69053": {
+    "latitude": 33.7654141,
+    "longitude": -112.5140344,
+    "source": "https://www.openstreetmap.org/way/1156507591"
+  },
+  "69059": {
+    "latitude": 33.5759479,
+    "longitude": -86.4787053,
+    "source": "https://www.openstreetmap.org/way/291658742"
+  },
+  "69073": {
+    "latitude": 40.1629727,
+    "longitude": -111.6518549,
+    "source": "https://www.openstreetmap.org/way/923227496"
+  },
+  "69077": {
+    "latitude": 28.3364407,
+    "longitude": -98.0229974,
+    "source": "https://www.openstreetmap.org/way/710744494"
+  },
+  "69078": {
+    "latitude": 32.2654396,
+    "longitude": -101.4753815,
+    "source": "https://www.openstreetmap.org/way/1318372275"
+  },
+  "69099": {
+    "latitude": 30.2516138,
+    "longitude": -92.1952513,
+    "source": "https://www.openstreetmap.org/way/408891756"
+  },
+  "69103": {
+    "latitude": 32.3056494,
+    "longitude": -102.5411631,
+    "source": "https://www.openstreetmap.org/way/1325284289"
+  },
+  "69112": {
+    "latitude": 41.2934829,
+    "longitude": -89.0852737,
+    "source": "https://www.openstreetmap.org/way/408946551"
+  },
+  "69124": {
+    "latitude": 27.4456967,
+    "longitude": -80.3976749,
+    "source": "https://www.openstreetmap.org/way/359243307"
+  },
+  "69132": {
+    "latitude": 31.1898563,
+    "longitude": -101.4497434,
+    "source": "https://www.openstreetmap.org/way/1318372564"
+  },
+  "69133": {
+    "latitude": 32.6978093,
+    "longitude": -103.1841624,
+    "source": "https://www.openstreetmap.org/way/1318369346"
+  },
+  "69134": {
+    "latitude": 35.3961961,
+    "longitude": -97.2668278,
+    "source": "https://www.openstreetmap.org/way/1323912912"
+  },
+  "69141": {
+    "latitude": 37.7443427,
+    "longitude": -99.9804119,
+    "source": "https://www.openstreetmap.org/way/1323685097"
+  },
+  "69142": {
+    "latitude": 39.1144483,
+    "longitude": -108.645873,
+    "source": "https://www.openstreetmap.org/way/414412486"
+  },
+  "69151": {
+    "latitude": 39.112264,
+    "longitude": -108.6478089,
+    "source": "https://www.openstreetmap.org/way/414412482"
+  },
+  "69152": {
+    "latitude": 35.2185866,
+    "longitude": -91.7169729,
+    "source": "https://www.openstreetmap.org/way/408902637"
+  },
+  "69153": {
+    "latitude": 34.1171727,
+    "longitude": -86.864232,
+    "source": "https://www.openstreetmap.org/way/1314211595"
+  },
+  "69155": {
+    "latitude": 36.6965652,
+    "longitude": -97.3492411,
+    "source": "https://www.openstreetmap.org/way/1133970310"
+  },
+  "69177": {
+    "latitude": 41.4962844,
+    "longitude": -95.4532074,
+    "source": "https://www.openstreetmap.org/way/1323921477"
+  },
+  "69178": {
+    "latitude": 26.7129708,
+    "longitude": -81.8149165,
+    "source": "https://www.openstreetmap.org/way/314203813"
+  },
+  "69185": {
+    "latitude": 36.6618586,
+    "longitude": -76.9392147,
+    "source": "https://www.openstreetmap.org/way/540083794"
+  },
+  "69186": {
+    "latitude": 41.6326598,
+    "longitude": -85.0509828,
+    "source": "https://www.openstreetmap.org/way/1215649107"
+  },
+  "69187": {
+    "latitude": 33.4569308,
+    "longitude": -90.6307019,
+    "source": "https://www.openstreetmap.org/way/1109147270"
+  },
+  "69188": {
+    "latitude": 45.7743593,
+    "longitude": -111.1993272,
+    "source": "https://www.openstreetmap.org/way/923618683"
+  },
+  "69189": {
+    "latitude": 30.8939212,
+    "longitude": -102.8524871,
+    "source": "https://www.openstreetmap.org/way/1259614188"
+  },
+  "69190": {
+    "latitude": 30.7339651,
+    "longitude": -86.348269,
+    "source": "https://www.openstreetmap.org/node/11684347254"
+  },
+  "69221": {
+    "latitude": 41.3955235,
+    "longitude": -88.420217,
+    "source": "https://www.openstreetmap.org/way/1257558321"
+  },
+  "69222": {
+    "latitude": 34.4350932,
+    "longitude": -100.2309921,
+    "source": "https://www.openstreetmap.org/way/1311874918"
+  },
+  "69223": {
+    "latitude": 31.4276658,
+    "longitude": -85.6189106,
+    "source": "https://www.openstreetmap.org/way/1147422695"
+  },
+  "69233": {
+    "latitude": 39.3391499,
+    "longitude": -82.9520909,
+    "source": "https://www.openstreetmap.org/way/414419924"
+  },
+  "69239": {
+    "latitude": 34.6968317,
+    "longitude": -87.6360941,
+    "source": "https://www.openstreetmap.org/node/5474122686"
+  },
+  "69263": {
+    "latitude": 33.5185999,
+    "longitude": -88.3769416,
+    "source": "https://www.openstreetmap.org/way/1323594357"
+  },
+  "69290": {
+    "latitude": 43.7490172,
+    "longitude": -88.4653926,
+    "source": "https://www.openstreetmap.org/node/4108451495"
+  },
+  "69291": {
+    "latitude": 38.9317862,
+    "longitude": -111.8531613,
+    "source": "https://www.openstreetmap.org/way/360714712"
+  },
+  "69306": {
+    "latitude": 30.5158745,
+    "longitude": -83.0583975,
+    "source": "https://www.openstreetmap.org/way/1488766379"
+  },
+  "69307": {
+    "latitude": 38.8905214,
+    "longitude": -89.8345319,
+    "source": "https://www.openstreetmap.org/way/1324624103"
+  },
+  "69308": {
+    "latitude": 40.2263976,
+    "longitude": -76.7210343,
+    "source": "https://www.openstreetmap.org/way/358958470"
+  },
+  "69309": {
+    "latitude": 40.9825124,
+    "longitude": -91.5396533,
+    "source": "https://www.openstreetmap.org/way/1323210315"
+  },
+  "69310": {
+    "latitude": 30.5053795,
+    "longitude": -99.7768349,
+    "source": "https://www.openstreetmap.org/way/1309479941"
+  },
+  "69392": {
+    "latitude": 39.9922984,
+    "longitude": -85.8459046,
+    "source": "https://www.openstreetmap.org/way/1323902315"
+  },
+  "69393": {
+    "latitude": 38.875338,
+    "longitude": -82.2964678,
+    "source": "https://www.openstreetmap.org/way/1325294764"
+  },
+  "69405": {
+    "latitude": 32.3738304,
+    "longitude": -99.0072339,
+    "source": "https://www.openstreetmap.org/way/915966162"
+  },
+  "69410": {
+    "latitude": 44.1200197,
+    "longitude": -103.052485,
+    "source": "https://www.openstreetmap.org/way/408947488"
+  },
+  "69426": {
+    "latitude": 35.263682,
+    "longitude": -112.1939996,
+    "source": "https://www.openstreetmap.org/way/408901331"
+  },
+  "69438": {
+    "latitude": 36.8793176,
+    "longitude": -94.428607,
+    "source": "https://www.openstreetmap.org/way/1323783780"
+  },
+  "69439": {
+    "latitude": 38.3701266,
+    "longitude": -97.6157677,
+    "source": "https://www.openstreetmap.org/node/11691875860"
+  },
+  "69440": {
+    "latitude": 41.1408686,
+    "longitude": -84.8509468,
+    "source": "https://www.openstreetmap.org/way/1323914655"
+  },
+  "69441": {
+    "latitude": 32.403044,
+    "longitude": -99.3837016,
+    "source": "https://www.openstreetmap.org/way/1325283624"
+  },
+  "69451": {
+    "latitude": 30.5163465,
+    "longitude": -81.632847,
+    "source": "https://www.openstreetmap.org/way/408944359"
+  },
+  "69459": {
+    "latitude": 38.5340879,
+    "longitude": -89.7316643,
+    "source": "https://www.openstreetmap.org/way/408945821"
+  },
+  "69462": {
+    "latitude": 30.8460558,
+    "longitude": -89.4977433,
+    "source": "https://www.openstreetmap.org/way/1040075162"
+  },
+  "69474": {
+    "latitude": 32.4043207,
+    "longitude": -85.9571745,
+    "source": "https://www.openstreetmap.org/way/358962070"
+  },
+  "69477": {
+    "latitude": 39.7626289,
+    "longitude": -92.5624538,
+    "source": "https://www.openstreetmap.org/way/410034821"
+  },
+  "69483": {
+    "latitude": 35.8041577,
+    "longitude": -90.6348845,
+    "source": "https://www.openstreetmap.org/way/408903859"
+  },
+  "69496": {
+    "latitude": 39.8435207,
+    "longitude": -85.558139,
+    "source": "https://www.openstreetmap.org/way/1323902065"
+  },
+  "69512": {
+    "latitude": 33.6418744,
+    "longitude": -101.8375098,
+    "source": "https://www.openstreetmap.org/way/1325300325"
+  },
+  "69514": {
+    "latitude": 31.9797429,
+    "longitude": -102.0337501,
+    "source": "https://www.openstreetmap.org/way/403542849"
+  },
+  "69541": {
+    "latitude": 35.2355596,
+    "longitude": -102.4288255,
+    "source": "https://www.openstreetmap.org/way/1323505674"
+  },
+  "69542": {
+    "latitude": 41.6633613,
+    "longitude": -87.7012663,
+    "source": "https://www.openstreetmap.org/way/416115504"
+  },
+  "69545": {
+    "latitude": 32.1936247,
+    "longitude": -96.898474,
+    "source": "https://www.openstreetmap.org/way/1183774680"
+  },
+  "69560": {
+    "latitude": 35.0649254,
+    "longitude": -106.7847833,
+    "source": "https://www.openstreetmap.org/way/958340167"
+  },
+  "69565": {
+    "latitude": 42.741225,
+    "longitude": -86.0707462,
+    "source": "https://www.openstreetmap.org/way/1307516725"
+  },
+  "69566": {
+    "latitude": 41.4798748,
+    "longitude": -88.0788848,
+    "source": "https://www.openstreetmap.org/way/681391752"
+  },
+  "69574": {
+    "latitude": 44.9068076,
+    "longitude": -91.8566021,
+    "source": "https://www.openstreetmap.org/way/452193321"
+  },
+  "69575": {
+    "latitude": 39.6718973,
+    "longitude": -78.7163838,
+    "source": "https://www.openstreetmap.org/way/1324385594"
+  },
+  "69576": {
+    "latitude": 34.3646289,
+    "longitude": -96.140262,
+    "source": "https://www.openstreetmap.org/way/1082220736"
+  },
+  "69584": {
+    "latitude": 34.0048805,
+    "longitude": -95.1013463,
+    "source": "https://www.openstreetmap.org/way/1324215367"
+  },
+  "69585": {
+    "latitude": 38.3806091,
+    "longitude": -84.5730207,
+    "source": "https://www.openstreetmap.org/way/793382637"
+  },
+  "69589": {
+    "latitude": 35.8800212,
+    "longitude": -97.3916732,
+    "source": "https://www.openstreetmap.org/way/1323686606"
+  },
+  "69590": {
+    "latitude": 35.4055558,
+    "longitude": -97.9382296,
+    "source": "https://www.openstreetmap.org/way/1323670574"
+  },
+  "6960": {
+    "latitude": 41.2647947,
+    "longitude": -110.9778719,
+    "source": "https://www.openstreetmap.org/way/235560175"
+  },
+  "69601": {
+    "latitude": 36.5066844,
+    "longitude": -101.774565,
+    "source": "https://www.openstreetmap.org/way/1255419625"
+  },
+  "69615": {
+    "latitude": 41.3126221,
+    "longitude": -96.3231692,
+    "source": "https://www.openstreetmap.org/way/410058965"
+  },
+  "69616": {
+    "latitude": 39.4117291,
+    "longitude": -84.1496142,
+    "source": "https://www.openstreetmap.org/way/539930453"
+  },
+  "69618": {
+    "latitude": 38.0015953,
+    "longitude": -100.9964041,
+    "source": "https://www.openstreetmap.org/way/1027163794"
+  },
+  "69637": {
+    "latitude": 41.9035488,
+    "longitude": -88.1232148,
+    "source": "https://www.openstreetmap.org/way/1314563796"
+  },
+  "69651": {
+    "latitude": 34.837344,
+    "longitude": -97.608747,
+    "source": "https://www.openstreetmap.org/node/12509611734"
+  },
+  "69652": {
+    "latitude": 41.3621627,
+    "longitude": -86.3503946,
+    "source": "https://www.openstreetmap.org/way/1324616850"
+  },
+  "69653": {
+    "latitude": 39.2909724,
+    "longitude": -102.2770494,
+    "source": "https://www.openstreetmap.org/way/1092219765"
+  },
+  "69654": {
+    "latitude": 36.7196948,
+    "longitude": -95.6285036,
+    "source": "https://www.openstreetmap.org/relation/19318109"
+  },
+  "69668": {
+    "latitude": 36.853685,
+    "longitude": -89.5843656,
+    "source": "https://www.openstreetmap.org/way/1259731684"
+  },
+  "69669": {
+    "latitude": 31.9482637,
+    "longitude": -102.140307,
+    "source": "https://www.openstreetmap.org/way/1325284150"
+  },
+  "69670": {
+    "latitude": 42.363072,
+    "longitude": -73.4303824,
+    "source": "https://www.openstreetmap.org/way/382733172"
+  },
+  "69671": {
+    "latitude": 38.4643791,
+    "longitude": -100.9051108,
+    "source": "https://www.openstreetmap.org/way/1323684916"
+  },
+  "69679": {
+    "latitude": 28.2437321,
+    "longitude": -81.6577895,
+    "source": "https://www.openstreetmap.org/way/1222403125"
+  },
+  "69680": {
+    "latitude": 41.7543846,
+    "longitude": -87.7986692,
+    "source": "https://www.openstreetmap.org/way/1079314406"
+  },
+  "69681": {
+    "latitude": 33.5934319,
+    "longitude": -86.1212791,
+    "source": "https://www.openstreetmap.org/way/1317873769"
+  },
+  "69682": {
+    "latitude": 36.3766878,
+    "longitude": -84.2498159,
+    "source": "https://www.openstreetmap.org/way/1323508621"
+  },
+  "69708": {
+    "latitude": 31.6511667,
+    "longitude": -94.6794543,
+    "source": "https://www.openstreetmap.org/way/1329740737"
+  },
+  "69709": {
+    "latitude": 35.879134,
+    "longitude": -101.9733462,
+    "source": "https://www.openstreetmap.org/way/1323683985"
+  },
+  "69710": {
+    "latitude": 41.1092018,
+    "longitude": -102.9520775,
+    "source": "https://www.openstreetmap.org/way/1255423751"
+  },
+  "69711": {
+    "latitude": 30.3711813,
+    "longitude": -81.763498,
+    "source": "https://www.openstreetmap.org/way/931496366"
+  },
+  "69712": {
+    "latitude": 45.8253175,
+    "longitude": -119.7980411,
+    "source": "https://www.openstreetmap.org/way/836937222"
+  },
+  "69720": {
+    "latitude": 26.6670177,
+    "longitude": -80.7163298,
+    "source": "https://www.openstreetmap.org/way/1306726640"
+  },
+  "69740": {
+    "latitude": 36.7565063,
+    "longitude": -81.8560062,
+    "source": "https://www.openstreetmap.org/node/11712125861"
+  },
+  "69741": {
+    "latitude": 33.4583125,
+    "longitude": -112.2398521,
+    "source": "https://www.openstreetmap.org/way/1004594293"
+  },
+  "69742": {
+    "latitude": 36.398842,
+    "longitude": -97.8203553,
+    "source": "https://www.openstreetmap.org/way/1323919755"
+  },
+  "69743": {
+    "latitude": 39.8351643,
+    "longitude": -97.6372782,
+    "source": "https://www.openstreetmap.org/way/1135802508"
+  },
+  "69744": {
+    "latitude": 37.044038,
+    "longitude": -100.9018751,
+    "source": "https://www.openstreetmap.org/way/1323685508"
+  },
+  "69745": {
+    "latitude": 34.9469358,
+    "longitude": -104.650658,
+    "source": "https://www.openstreetmap.org/way/1267215023"
+  },
+  "69755": {
+    "latitude": 32.9035341,
+    "longitude": -79.9841137,
+    "source": "https://www.openstreetmap.org/way/1317853096"
+  },
+  "69785": {
+    "latitude": 34.2918763,
+    "longitude": -99.7576687,
+    "source": "https://www.openstreetmap.org/way/1067719938"
+  },
+  "69786": {
+    "latitude": 35.8846127,
+    "longitude": -89.9168113,
+    "source": "https://www.openstreetmap.org/way/1324847200"
+  },
+  "69787": {
+    "latitude": 38.6366321,
+    "longitude": -94.3571146,
+    "source": "https://www.openstreetmap.org/way/915903246"
+  },
+  "69788": {
+    "latitude": 38.7936529,
+    "longitude": -90.4478424,
+    "source": "https://www.openstreetmap.org/way/598192769"
+  },
+  "69789": {
+    "latitude": 29.6022488,
+    "longitude": -82.0860243,
+    "source": "https://www.openstreetmap.org/node/11695252750"
+  },
+  "69790": {
+    "latitude": 36.0706134,
+    "longitude": -89.3939585,
+    "source": "https://www.openstreetmap.org/way/1324847028"
+  },
+  "69791": {
+    "latitude": 36.3307517,
+    "longitude": -102.0734772,
+    "source": "https://www.openstreetmap.org/way/1309237626"
+  },
+  "69792": {
+    "latitude": 37.2141757,
+    "longitude": -93.3821074,
+    "source": "https://www.openstreetmap.org/way/1323207860"
+  },
+  "69817": {
+    "latitude": 32.3216149,
+    "longitude": -89.3441857,
+    "source": "https://www.openstreetmap.org/way/1164809193"
+  },
+  "69818": {
+    "latitude": 35.6364786,
+    "longitude": -95.9632118,
+    "source": "https://www.openstreetmap.org/way/1323908689"
+  },
+  "69819": {
+    "latitude": 40.5543704,
+    "longitude": -85.5536939,
+    "source": "https://www.openstreetmap.org/way/1307140737"
+  },
+  "69823": {
+    "latitude": 39.3477425,
+    "longitude": -87.3907876,
+    "source": "https://www.openstreetmap.org/way/1324618299"
+  },
+  "69824": {
+    "latitude": 30.5469761,
+    "longitude": -91.9636976,
+    "source": "https://www.openstreetmap.org/way/1325282421"
+  },
+  "69826": {
+    "latitude": 36.4675512,
+    "longitude": -86.6867692,
+    "source": "https://www.openstreetmap.org/way/1323905622"
+  },
+  "69832": {
+    "latitude": 30.4187053,
+    "longitude": -89.1894071,
+    "source": "https://www.openstreetmap.org/way/1163017114"
+  },
+  "69833": {
+    "latitude": 36.1755037,
+    "longitude": -94.5733548,
+    "source": "https://www.openstreetmap.org/way/650426297"
+  },
+  "69835": {
+    "latitude": 38.4882959,
+    "longitude": -102.7843991,
+    "source": "https://www.openstreetmap.org/way/1255415432"
+  },
+  "69837": {
+    "latitude": 41.5993019,
+    "longitude": -87.5794969,
+    "source": "https://www.openstreetmap.org/way/1259728861"
+  },
+  "69854": {
+    "latitude": 43.3891677,
+    "longitude": -89.4695398,
+    "source": "https://www.openstreetmap.org/way/1058435666"
+  },
+  "69855": {
+    "latitude": 43.1224298,
+    "longitude": -92.7346069,
+    "source": "https://www.openstreetmap.org/way/1256837490"
+  },
+  "69856": {
+    "latitude": 33.9543981,
+    "longitude": -80.9939709,
+    "source": "https://www.openstreetmap.org/way/1324491248"
+  },
+  "6986": {
+    "latitude": 47.2449432,
+    "longitude": -122.3845879,
+    "source": "https://www.openstreetmap.org/way/225046866"
+  },
+  "69874": {
+    "latitude": 39.6896383,
+    "longitude": -90.2304794,
+    "source": "https://www.openstreetmap.org/way/1219254706"
+  },
+  "69875": {
+    "latitude": 42.0117973,
+    "longitude": -97.4281525,
+    "source": "https://www.openstreetmap.org/way/1258805552"
+  },
+  "69876": {
+    "latitude": 42.3124792,
+    "longitude": -93.5715732,
+    "source": "https://www.openstreetmap.org/way/1323922481"
+  },
+  "69877": {
+    "latitude": 39.5742283,
+    "longitude": -91.4044174,
+    "source": "https://www.openstreetmap.org/way/1257599261"
+  },
+  "69886": {
+    "latitude": 40.674301,
+    "longitude": -96.1776921,
+    "source": "https://www.openstreetmap.org/way/1323669829"
+  },
+  "69900": {
+    "latitude": 39.8931509,
+    "longitude": -83.7228527,
+    "source": "https://www.openstreetmap.org/way/1323900552"
+  },
+  "69903": {
+    "latitude": 34.8094562,
+    "longitude": -102.4078557,
+    "source": "https://www.openstreetmap.org/way/1323682844"
+  },
+  "69904": {
+    "latitude": 37.6398638,
+    "longitude": -98.4273168,
+    "source": "https://www.openstreetmap.org/way/923984464"
+  },
+  "69906": {
+    "latitude": 37.6470714,
+    "longitude": -95.4758652,
+    "source": "https://www.openstreetmap.org/way/1100890474"
+  },
+  "69908": {
+    "latitude": 40.9191638,
+    "longitude": -90.2931633,
+    "source": "https://www.openstreetmap.org/way/1324938625"
+  },
+  "6992": {
+    "latitude": 46.9516359,
+    "longitude": -122.940692,
+    "source": "https://www.openstreetmap.org/way/1314426200"
+  },
+  "69921": {
+    "latitude": 39.2533127,
+    "longitude": -88.1521737,
+    "source": "https://www.openstreetmap.org/way/1324623223"
+  },
+  "69922": {
+    "latitude": 41.5087867,
+    "longitude": -112.0545176,
+    "source": "https://www.openstreetmap.org/way/1226741157"
+  },
+  "69927": {
+    "latitude": 39.7002562,
+    "longitude": -77.7331405,
+    "source": "https://www.openstreetmap.org/way/1210184016"
+  },
+  "69936": {
+    "latitude": 26.8352135,
+    "longitude": -81.1320866,
+    "source": "https://www.openstreetmap.org/way/681551275"
+  },
+  "69958": {
+    "latitude": 40.8560867,
+    "longitude": -83.3002496,
+    "source": "https://www.openstreetmap.org/way/1323917444"
+  },
+  "69974": {
+    "latitude": 28.0121497,
+    "longitude": -97.5323245,
+    "source": "https://www.openstreetmap.org/way/1324398596"
+  },
+  "69975": {
+    "latitude": 38.0140552,
+    "longitude": -97.9425486,
+    "source": "https://www.openstreetmap.org/way/1323920005"
+  },
+  "69978": {
+    "latitude": 33.6960959,
+    "longitude": -95.5554945,
+    "source": "https://www.openstreetmap.org/way/1324215109"
+  },
+  "69979": {
+    "latitude": 46.2196239,
+    "longitude": -119.7931403,
+    "source": "https://www.openstreetmap.org/way/1325291256"
+  },
+  "69987": {
+    "latitude": 45.7493836,
+    "longitude": -107.6094991,
+    "source": "https://www.openstreetmap.org/way/1324450371"
+  },
+  "69988": {
+    "latitude": 43.6772588,
+    "longitude": -87.7582126,
+    "source": "https://www.openstreetmap.org/way/1256825583"
+  },
+  "69989": {
+    "latitude": 33.583757,
+    "longitude": -88.657546,
+    "source": "https://www.openstreetmap.org/way/1323594164"
+  },
+  "69990": {
+    "latitude": 39.2417564,
+    "longitude": -114.8692521,
+    "source": "https://www.openstreetmap.org/way/894694500"
+  },
+  "69995": {
+    "latitude": 32.0841924,
+    "longitude": -110.8030681,
+    "source": "https://www.openstreetmap.org/way/855741041"
+  },
+  "70001": {
+    "latitude": 39.5557003,
+    "longitude": -82.9579496,
+    "source": "https://www.openstreetmap.org/way/922944850"
+  },
+  "70002": {
+    "latitude": 31.8755231,
+    "longitude": -89.755582,
+    "source": "https://www.openstreetmap.org/way/1090852948"
+  },
+  "70007": {
+    "latitude": 28.3744029,
+    "longitude": -80.8021319,
+    "source": "https://www.openstreetmap.org/way/1306985918"
+  },
+  "70028": {
+    "latitude": 35.6357178,
+    "longitude": -81.3017947,
+    "source": "https://www.openstreetmap.org/way/1325266816"
+  },
+  "70029": {
+    "latitude": 29.9893159,
+    "longitude": -94.2115915,
+    "source": "https://www.openstreetmap.org/way/1259026941"
+  },
+  "70041": {
+    "latitude": 37.5013041,
+    "longitude": -77.091491,
+    "source": "https://www.openstreetmap.org/way/1325265051"
+  },
+  "70068": {
+    "latitude": 35.2773914,
+    "longitude": -97.6016989,
+    "source": "https://www.openstreetmap.org/way/620924307"
+  },
+  "70079": {
+    "latitude": 34.3956181,
+    "longitude": -103.1530462,
+    "source": "https://www.openstreetmap.org/way/1314144420"
+  },
+  "70085": {
+    "latitude": 41.9878821,
+    "longitude": -87.9605125,
+    "source": "https://www.openstreetmap.org/way/1174214531"
+  },
+  "70087": {
+    "latitude": 40.7193276,
+    "longitude": -74.1246325,
+    "source": "https://www.openstreetmap.org/way/1112517706"
+  },
+  "70093": {
+    "latitude": 35.0763735,
+    "longitude": -88.5447702,
+    "source": "https://www.openstreetmap.org/way/1323593920"
+  },
+  "70095": {
+    "latitude": 33.2211937,
+    "longitude": -97.7383673,
+    "source": "https://www.openstreetmap.org/way/1054505828"
+  },
+  "70096": {
+    "latitude": 34.1936858,
+    "longitude": -91.9201851,
+    "source": "https://www.openstreetmap.org/way/1201244721"
+  },
+  "70100": {
+    "latitude": 32.1963876,
+    "longitude": -86.414535,
+    "source": "https://www.openstreetmap.org/way/1259755653"
+  },
+  "70104": {
+    "latitude": 40.2663414,
+    "longitude": -103.6391629,
+    "source": "https://www.openstreetmap.org/way/1323926241"
+  },
+  "70105": {
+    "latitude": 28.6667986,
+    "longitude": -82.1469987,
+    "source": "https://www.openstreetmap.org/way/1194619728"
+  },
+  "70106": {
+    "latitude": 31.190622,
+    "longitude": -97.3125735,
+    "source": "https://www.openstreetmap.org/way/1325283606"
+  },
+  "70107": {
+    "latitude": 40.6532803,
+    "longitude": -82.5465589,
+    "source": "https://www.openstreetmap.org/way/1017955890"
+  },
+  "70144": {
+    "latitude": 35.5410648,
+    "longitude": -94.2354172,
+    "source": "https://www.openstreetmap.org/way/1323784308"
+  },
+  "70150": {
+    "latitude": 41.0462251,
+    "longitude": -95.8273514,
+    "source": "https://www.openstreetmap.org/way/1092228298"
+  },
+  "70151": {
+    "latitude": 32.2878497,
+    "longitude": -96.5433388,
+    "source": "https://www.openstreetmap.org/way/1324212897"
+  },
+  "70157": {
+    "latitude": 42.4621813,
+    "longitude": -92.403849,
+    "source": "https://www.openstreetmap.org/way/1073996101"
+  },
+  "70158": {
+    "latitude": 33.0810041,
+    "longitude": -80.2108657,
+    "source": "https://www.openstreetmap.org/way/1314144169"
+  },
+  "70159": {
+    "latitude": 37.156692,
+    "longitude": -77.273501,
+    "source": "https://www.openstreetmap.org/way/1231401016"
+  },
+  "70162": {
+    "latitude": 36.7143545,
+    "longitude": -76.6694202,
+    "source": "https://www.openstreetmap.org/relation/12929994"
+  },
+  "70170": {
+    "latitude": 37.6552221,
+    "longitude": -85.8866901,
+    "source": "https://www.openstreetmap.org/way/1272501810"
+  },
+  "70174": {
+    "latitude": 42.9896575,
+    "longitude": -82.930094,
+    "source": "https://www.openstreetmap.org/node/11711729189"
+  },
+  "7018": {
+    "latitude": 40.7267726,
+    "longitude": -111.9153659,
+    "source": "https://www.openstreetmap.org/way/229730978"
+  },
+  "70183": {
+    "latitude": 31.826625,
+    "longitude": -103.9093474,
+    "source": "https://www.openstreetmap.org/way/1322073322"
+  },
+  "70185": {
+    "latitude": 31.8437645,
+    "longitude": -103.1040378,
+    "source": "https://www.openstreetmap.org/way/1307516097"
+  },
+  "70187": {
+    "latitude": 31.4011775,
+    "longitude": -103.5205463,
+    "source": "https://www.openstreetmap.org/way/1314310201"
+  },
+  "70190": {
+    "latitude": 34.6517358,
+    "longitude": -106.7930237,
+    "source": "https://www.openstreetmap.org/way/1324493348"
+  },
+  "70191": {
+    "latitude": 34.1726446,
+    "longitude": -98.4986691,
+    "source": "https://www.openstreetmap.org/way/1080391283"
+  },
+  "70192": {
+    "latitude": 31.3609086,
+    "longitude": -92.5888854,
+    "source": "https://www.openstreetmap.org/node/11114476149"
+  },
+  "70218": {
+    "latitude": 37.4156754,
+    "longitude": -87.4746545,
+    "source": "https://www.openstreetmap.org/way/1254161902"
+  },
+  "70219": {
+    "latitude": 31.4120274,
+    "longitude": -94.7185931,
+    "source": "https://www.openstreetmap.org/way/1324216898"
+  },
+  "70220": {
+    "latitude": 35.8126062,
+    "longitude": -80.8343554,
+    "source": "https://www.openstreetmap.org/way/1256810042"
+  },
+  "70221": {
+    "latitude": 41.8914044,
+    "longitude": -91.6676889,
+    "source": "https://www.openstreetmap.org/way/854645439"
+  },
+  "70227": {
+    "latitude": 30.0023445,
+    "longitude": -82.5993584,
+    "source": "https://www.openstreetmap.org/way/1325260852"
+  },
+  "70229": {
+    "latitude": 35.9715346,
+    "longitude": -114.9114239,
+    "source": "https://www.openstreetmap.org/way/972635196"
+  },
+  "7023": {
+    "latitude": 35.1910507,
+    "longitude": -101.7582608,
+    "source": "https://www.openstreetmap.org/way/221640035"
+  },
+  "70236": {
+    "latitude": 35.6197155,
+    "longitude": -105.2081573,
+    "source": "https://www.openstreetmap.org/node/11687464539"
+  },
+  "70254": {
+    "latitude": 38.9334219,
+    "longitude": -97.2579597,
+    "source": "https://www.openstreetmap.org/way/1257615932"
+  },
+  "70256": {
+    "latitude": 27.9176013,
+    "longitude": -81.7192096,
+    "source": "https://www.openstreetmap.org/way/1236824100"
+  },
+  "70257": {
+    "latitude": 26.1824669,
+    "longitude": -98.0679935,
+    "source": "https://www.openstreetmap.org/way/1324397128"
+  },
+  "70266": {
+    "latitude": 31.785081,
+    "longitude": -102.4770862,
+    "source": "https://www.openstreetmap.org/way/1311742005"
+  },
+  "70267": {
+    "latitude": 44.6986478,
+    "longitude": -123.0551691,
+    "source": "https://www.openstreetmap.org/way/1108382011"
+  },
+  "70280": {
+    "latitude": 40.3049032,
+    "longitude": -104.9835748,
+    "source": "https://www.openstreetmap.org/way/997417557"
+  },
+  "70281": {
+    "latitude": 41.9656389,
+    "longitude": -83.3451041,
+    "source": "https://www.openstreetmap.org/way/907163219"
+  },
+  "70287": {
+    "latitude": 40.2770374,
+    "longitude": -86.1295376,
+    "source": "https://www.openstreetmap.org/way/1323903306"
+  },
+  "70291": {
+    "latitude": 41.329471,
+    "longitude": -105.6107093,
+    "source": "https://www.openstreetmap.org/way/1324492315"
+  },
+  "70292": {
+    "latitude": 36.7830823,
+    "longitude": -114.1399355,
+    "source": "https://www.openstreetmap.org/way/818872556"
+  },
+  "70298": {
+    "latitude": 32.705084,
+    "longitude": -80.8748937,
+    "source": "https://www.openstreetmap.org/way/1091376514"
+  },
+  "70300": {
+    "latitude": 33.4147444,
+    "longitude": -111.9960746,
+    "source": "https://www.openstreetmap.org/way/1307524346"
+  },
+  "70305": {
+    "latitude": 35.4969441,
+    "longitude": -97.9032992,
+    "source": "https://www.openstreetmap.org/way/1259752266"
+  },
+  "70309": {
+    "latitude": 32.1208643,
+    "longitude": -103.1884235,
+    "source": "https://www.openstreetmap.org/way/1318369086"
+  },
+  "70318": {
+    "latitude": 33.1175553,
+    "longitude": -95.6373033,
+    "source": "https://www.openstreetmap.org/way/1324216084"
+  },
+  "70321": {
+    "latitude": 32.9778284,
+    "longitude": -115.5034641,
+    "source": "https://www.openstreetmap.org/way/1080972244"
+  },
+  "70323": {
+    "latitude": 40.1299266,
+    "longitude": -87.7770678,
+    "source": "https://www.openstreetmap.org/way/1212472208"
+  },
+  "70324": {
+    "latitude": 41.6648847,
+    "longitude": -85.8902126,
+    "source": "https://www.openstreetmap.org/way/830870288"
+  },
+  "70326": {
+    "latitude": 31.587345,
+    "longitude": -102.9172638,
+    "source": "https://www.openstreetmap.org/way/1307520504"
+  },
+  "70331": {
+    "latitude": 37.7948142,
+    "longitude": -79.8842188,
+    "source": "https://www.openstreetmap.org/way/1229447020"
+  },
+  "70337": {
+    "latitude": 30.5710562,
+    "longitude": -100.5862014,
+    "source": "https://www.openstreetmap.org/way/1325296075"
+  },
+  "70338": {
+    "latitude": 40.2653688,
+    "longitude": -84.1858606,
+    "source": "https://www.openstreetmap.org/way/1049797944"
+  },
+  "70341": {
+    "latitude": 36.3272963,
+    "longitude": -79.6404317,
+    "source": "https://www.openstreetmap.org/way/1325266138"
+  },
+  "70343": {
+    "latitude": 48.1870136,
+    "longitude": -122.1960187,
+    "source": "https://www.openstreetmap.org/way/1311846413"
+  },
+  "70345": {
+    "latitude": 42.7819409,
+    "longitude": -86.0240864,
+    "source": "https://www.openstreetmap.org/way/1324617499"
+  },
+  "70359": {
+    "latitude": 36.8971716,
+    "longitude": -113.9109175,
+    "source": "https://www.openstreetmap.org/way/1173865805"
+  },
+  "70374": {
+    "latitude": 39.8930816,
+    "longitude": -89.0023993,
+    "source": "https://www.openstreetmap.org/way/1324622351"
+  },
+  "70380": {
+    "latitude": 35.2551955,
+    "longitude": -80.9802139,
+    "source": "https://www.openstreetmap.org/node/11711708211"
+  },
+  "70388": {
+    "latitude": 31.6142163,
+    "longitude": -102.8119429,
+    "source": "https://www.openstreetmap.org/way/1307551649"
+  },
+  "70389": {
+    "latitude": 31.967343,
+    "longitude": -102.2523067,
+    "source": "https://www.openstreetmap.org/way/1318370213"
+  },
+  "70390": {
+    "latitude": 31.8538669,
+    "longitude": -103.0676626,
+    "source": "https://www.openstreetmap.org/way/1309559002"
+  },
+  "70405": {
+    "latitude": 32.4343482,
+    "longitude": -103.1208898,
+    "source": "https://www.openstreetmap.org/way/1325284491"
+  },
+  "70406": {
+    "latitude": 41.8981485,
+    "longitude": -89.0658724,
+    "source": "https://www.openstreetmap.org/node/11707829623"
+  },
+  "70423": {
+    "latitude": 42.1478148,
+    "longitude": -88.5150053,
+    "source": "https://www.openstreetmap.org/way/1065691951"
+  },
+  "70424": {
+    "latitude": 43.3478456,
+    "longitude": -83.8608249,
+    "source": "https://www.openstreetmap.org/way/1323915948"
+  },
+  "70425": {
+    "latitude": 41.0376172,
+    "longitude": -80.1281043,
+    "source": "https://www.openstreetmap.org/way/1163070085"
+  },
+  "70452": {
+    "latitude": 33.0387859,
+    "longitude": -115.6290305,
+    "source": "https://www.openstreetmap.org/way/1325287988"
+  },
+  "70478": {
+    "latitude": 38.9300075,
+    "longitude": -111.8533182,
+    "source": "https://www.openstreetmap.org/way/1176514632"
+  },
+  "70493": {
+    "latitude": 34.8152143,
+    "longitude": -91.5690537,
+    "source": "https://www.openstreetmap.org/way/1324939186"
+  },
+  "70495": {
+    "latitude": 33.330713,
+    "longitude": -91.2931149,
+    "source": "https://www.openstreetmap.org/way/1201131544"
+  },
+  "70530": {
+    "latitude": 25.954551,
+    "longitude": -97.418355,
+    "source": "https://www.openstreetmap.org/way/1324398292"
+  },
+  "70539": {
+    "latitude": 39.4191969,
+    "longitude": -87.6954192,
+    "source": "https://www.openstreetmap.org/way/1311869097"
+  },
+  "70540": {
+    "latitude": 27.8730062,
+    "longitude": -81.593126,
+    "source": "https://www.openstreetmap.org/way/1236820577"
+  },
+  "70557": {
+    "latitude": 36.5689452,
+    "longitude": -95.2177226,
+    "source": "https://www.openstreetmap.org/way/1139070420"
+  },
+  "70558": {
+    "latitude": 42.6526546,
+    "longitude": -88.5437048,
+    "source": "https://www.openstreetmap.org/way/1324607235"
+  },
+  "7056": {
+    "latitude": 32.448595,
+    "longitude": -100.4434002,
+    "source": "https://www.openstreetmap.org/way/229316182"
+  },
+  "70561": {
+    "latitude": 31.876635,
+    "longitude": -102.4221591,
+    "source": "https://www.openstreetmap.org/way/1318371006"
+  },
+  "70563": {
+    "latitude": 35.7002954,
+    "longitude": -114.4766172,
+    "source": "https://www.openstreetmap.org/way/815670337"
+  },
+  "70571": {
+    "latitude": 41.6275474,
+    "longitude": -84.7683129,
+    "source": "https://www.openstreetmap.org/way/984195599"
+  },
+  "70572": {
+    "latitude": 42.8636973,
+    "longitude": -82.5602857,
+    "source": "https://www.openstreetmap.org/way/1306689877"
+  },
+  "70580": {
+    "latitude": 46.9470198,
+    "longitude": -114.133624,
+    "source": "https://www.openstreetmap.org/node/7798799746"
+  },
+  "70581": {
+    "latitude": 32.8663028,
+    "longitude": -87.92285,
+    "source": "https://www.openstreetmap.org/way/1325279612"
+  },
+  "70583": {
+    "latitude": 36.9746701,
+    "longitude": -91.9401715,
+    "source": "https://www.openstreetmap.org/way/1257614603"
+  },
+  "70584": {
+    "latitude": 31.9680871,
+    "longitude": -102.073461,
+    "source": "https://www.openstreetmap.org/way/1318371428"
+  },
+  "70585": {
+    "latitude": 32.3073099,
+    "longitude": -102.5416097,
+    "source": "https://www.openstreetmap.org/way/1318369815"
+  },
+  "7059": {
+    "latitude": 32.2648381,
+    "longitude": -101.4900214,
+    "source": "https://www.openstreetmap.org/way/229301328"
+  },
+  "70592": {
+    "latitude": 34.1396983,
+    "longitude": -80.7489165,
+    "source": "https://www.openstreetmap.org/node/10228325504"
+  },
+  "70593": {
+    "latitude": 34.4440938,
+    "longitude": -84.9158651,
+    "source": "https://www.openstreetmap.org/way/1069847706"
+  },
+  "70618": {
+    "latitude": 39.844882,
+    "longitude": -82.9383639,
+    "source": "https://www.openstreetmap.org/way/987240260"
+  },
+  "70620": {
+    "latitude": 34.3881418,
+    "longitude": -92.8459632,
+    "source": "https://www.openstreetmap.org/way/1324937686"
+  },
+  "70628": {
+    "latitude": 47.0054099,
+    "longitude": -120.5876849,
+    "source": "https://www.openstreetmap.org/way/1307476736"
+  },
+  "70638": {
+    "latitude": 39.0823238,
+    "longitude": -95.7270232,
+    "source": "https://www.openstreetmap.org/way/1323787423"
+  },
+  "70640": {
+    "latitude": 35.8402947,
+    "longitude": -98.3945782,
+    "source": "https://www.openstreetmap.org/way/773803713"
+  },
+  "70641": {
+    "latitude": 38.0214582,
+    "longitude": -79.1433859,
+    "source": "https://www.openstreetmap.org/way/1021489858"
+  },
+  "70642": {
+    "latitude": 32.3623062,
+    "longitude": -90.6668521,
+    "source": "https://www.openstreetmap.org/node/11691931797"
+  },
+  "70643": {
+    "latitude": 32.5365433,
+    "longitude": -85.0821725,
+    "source": "https://www.openstreetmap.org/way/1257605370"
+  },
+  "70647": {
+    "latitude": 31.5280039,
+    "longitude": -103.1198513,
+    "source": "https://www.openstreetmap.org/way/1318368318"
+  },
+  "70656": {
+    "latitude": 42.076415,
+    "longitude": -83.6684337,
+    "source": "https://www.openstreetmap.org/way/1323916114"
+  },
+  "70668": {
+    "latitude": 41.4514088,
+    "longitude": -97.0853437,
+    "source": "https://www.openstreetmap.org/way/1239781822"
+  },
+  "70682": {
+    "latitude": 38.5621349,
+    "longitude": -90.1325548,
+    "source": "https://www.openstreetmap.org/way/1324845680"
+  },
+  "70707": {
+    "latitude": 32.9285335,
+    "longitude": -85.1144692,
+    "source": "https://www.openstreetmap.org/way/1330191609"
+  },
+  "70708": {
+    "latitude": 42.7865154,
+    "longitude": -84.6690718,
+    "source": "https://www.openstreetmap.org/way/1323915756"
+  },
+  "70710": {
+    "latitude": 34.9521591,
+    "longitude": -88.909719,
+    "source": "https://www.openstreetmap.org/way/1172586865"
+  },
+  "70711": {
+    "latitude": 27.6441335,
+    "longitude": -99.5555976,
+    "source": "https://www.openstreetmap.org/way/1325296531"
+  },
+  "70714": {
+    "latitude": 36.9951613,
+    "longitude": -111.5640796,
+    "source": "https://www.openstreetmap.org/way/1317988972"
+  },
+  "70724": {
+    "latitude": 33.5919876,
+    "longitude": -80.3543778,
+    "source": "https://www.openstreetmap.org/way/1153260765"
+  },
+  "70725": {
+    "latitude": 36.7087707,
+    "longitude": -87.4552283,
+    "source": "https://www.openstreetmap.org/way/1225743056"
+  },
+  "7078": {
+    "latitude": 35.5952286,
+    "longitude": -89.0562005,
+    "source": "https://www.openstreetmap.org/way/229590271"
+  },
+  "70787": {
+    "latitude": 32.1839212,
+    "longitude": -81.4566519,
+    "source": "https://www.openstreetmap.org/way/1094893181"
+  },
+  "70790": {
+    "latitude": 38.8969642,
+    "longitude": -91.4538056,
+    "source": "https://www.openstreetmap.org/way/1086059807"
+  },
+  "70791": {
+    "latitude": 35.8399163,
+    "longitude": -88.0835509,
+    "source": "https://www.openstreetmap.org/way/1323939981"
+  },
+  "70793": {
+    "latitude": 38.9945182,
+    "longitude": -110.1839612,
+    "source": "https://www.openstreetmap.org/way/325139235"
+  },
+  "7087": {
+    "latitude": 43.8858188,
+    "longitude": -100.7047831,
+    "source": "https://www.openstreetmap.org/way/265138289"
+  },
+  "70873": {
+    "latitude": 29.9956108,
+    "longitude": -82.5957584,
+    "source": "https://www.openstreetmap.org/way/1172923860"
+  },
+  "70877": {
+    "latitude": 42.4892194,
+    "longitude": -87.9535003,
+    "source": "https://www.openstreetmap.org/way/1259769842"
+  },
+  "70887": {
+    "latitude": 33.5616899,
+    "longitude": -83.4954288,
+    "source": "https://www.openstreetmap.org/way/1095104635"
+  },
+  "7092": {
+    "latitude": 43.6042014,
+    "longitude": -96.713211,
+    "source": "https://www.openstreetmap.org/way/224604781"
+  },
+  "71023": {
+    "latitude": 31.8528393,
+    "longitude": -103.0701557,
+    "source": "https://www.openstreetmap.org/way/1325284621"
+  },
+  "71024": {
+    "latitude": 40.8982368,
+    "longitude": -90.6598919,
+    "source": "https://www.openstreetmap.org/way/1324938669"
+  },
+  "71047": {
+    "latitude": 34.335299,
+    "longitude": -112.117548,
+    "source": "https://www.openstreetmap.org/way/1216383856"
+  },
+  "71055": {
+    "latitude": 36.0664597,
+    "longitude": -86.4290726,
+    "source": "https://www.openstreetmap.org/way/1221401270"
+  },
+  "71057": {
+    "latitude": 44.6127389,
+    "longitude": -121.1377682,
+    "source": "https://www.openstreetmap.org/way/1063414008"
+  },
+  "71064": {
+    "latitude": 39.7937531,
+    "longitude": -88.2659658,
+    "source": "https://www.openstreetmap.org/way/1084498993"
+  },
+  "71072": {
+    "latitude": 31.9767852,
+    "longitude": -83.7584349,
+    "source": "https://www.openstreetmap.org/way/1037320852"
+  },
+  "71073": {
+    "latitude": 37.7460774,
+    "longitude": -88.9492636,
+    "source": "https://www.openstreetmap.org/way/1324623793"
+  },
+  "71124": {
+    "latitude": 30.2911302,
+    "longitude": -81.9858372,
+    "source": "https://www.openstreetmap.org/way/1058592380"
+  },
+  "71142": {
+    "latitude": 42.2159161,
+    "longitude": -89.1070933,
+    "source": "https://www.openstreetmap.org/way/1212061793"
+  },
+  "71150": {
+    "latitude": 42.9252542,
+    "longitude": -114.9398455,
+    "source": "https://www.openstreetmap.org/way/1086329558"
+  },
+  "71151": {
+    "latitude": 38.711833,
+    "longitude": -88.0922896,
+    "source": "https://www.openstreetmap.org/way/1324623284"
+  },
+  "71152": {
+    "latitude": 41.415378,
+    "longitude": -84.1090894,
+    "source": "https://www.openstreetmap.org/way/892523956"
+  },
+  "71167": {
+    "latitude": 41.4333703,
+    "longitude": -88.1914206,
+    "source": "https://www.openstreetmap.org/way/1324607368"
+  },
+  "71168": {
+    "latitude": 40.9504175,
+    "longitude": -117.7569118,
+    "source": "https://www.openstreetmap.org/way/1097824625"
+  },
+  "71169": {
+    "latitude": 40.887315,
+    "longitude": -85.5238169,
+    "source": "https://www.openstreetmap.org/way/1324617601"
+  },
+  "71170": {
+    "latitude": 46.9107088,
+    "longitude": -98.0047695,
+    "source": "https://www.openstreetmap.org/way/1212600802"
+  },
+  "71190": {
+    "latitude": 41.5598064,
+    "longitude": -109.5386432,
+    "source": "https://www.openstreetmap.org/way/1324492139"
+  },
+  "71198": {
+    "latitude": 43.9540327,
+    "longitude": -92.0634817,
+    "source": "https://www.openstreetmap.org/way/1323923589"
+  },
+  "71199": {
+    "latitude": 34.0930934,
+    "longitude": -88.0059426,
+    "source": "https://www.openstreetmap.org/way/1323594920"
+  },
+  "71200": {
+    "latitude": 41.1569347,
+    "longitude": -96.137433,
+    "source": "https://www.openstreetmap.org/node/11707846796"
+  },
+  "71221": {
+    "latitude": 39.1529682,
+    "longitude": -94.4749729,
+    "source": "https://www.openstreetmap.org/way/1323785949"
+  },
+  "71240": {
+    "latitude": 35.4189893,
+    "longitude": -86.0148453,
+    "source": "https://www.openstreetmap.org/way/1212706778"
+  },
+  "71247": {
+    "latitude": 31.7825844,
+    "longitude": -89.0575147,
+    "source": "https://www.openstreetmap.org/way/1325280422"
+  },
+  "71259": {
+    "latitude": 30.5319175,
+    "longitude": -88.2386014,
+    "source": "https://www.openstreetmap.org/node/11711684938"
+  },
+  "71260": {
+    "latitude": 41.1075721,
+    "longitude": -81.0488113,
+    "source": "https://www.openstreetmap.org/way/1323897096"
+  },
+  "71262": {
+    "latitude": 39.9446953,
+    "longitude": -82.6785432,
+    "source": "https://www.openstreetmap.org/way/1236321435"
+  },
+  "71263": {
+    "latitude": 37.6166705,
+    "longitude": -104.7561957,
+    "source": "https://www.openstreetmap.org/way/1259749989"
+  },
+  "71266": {
+    "latitude": 36.276254,
+    "longitude": -82.9258865,
+    "source": "https://www.openstreetmap.org/way/1007160891"
+  },
+  "71267": {
+    "latitude": 42.3745376,
+    "longitude": -85.6590753,
+    "source": "https://www.openstreetmap.org/way/1324617410"
+  },
+  "7128": {
+    "latitude": 40.4632929,
+    "longitude": -76.3404763,
+    "source": "https://www.openstreetmap.org/way/220650046"
+  },
+  "71284": {
+    "latitude": 34.7447309,
+    "longitude": -89.4535126,
+    "source": "https://www.openstreetmap.org/way/1323593378"
+  },
+  "7129": {
+    "latitude": 41.172773,
+    "longitude": -79.0994131,
+    "source": "https://www.openstreetmap.org/way/220638284"
+  },
+  "71290": {
+    "latitude": 31.5807467,
+    "longitude": -84.1074738,
+    "source": "https://www.openstreetmap.org/way/1325261704"
+  },
+  "71313": {
+    "latitude": 33.9985698,
+    "longitude": -96.4289458,
+    "source": "https://www.openstreetmap.org/way/1212258707"
+  },
+  "71314": {
+    "latitude": 32.4929146,
+    "longitude": -91.9920849,
+    "source": "https://www.openstreetmap.org/way/1180982098"
+  },
+  "71318": {
+    "latitude": 41.9988998,
+    "longitude": -87.9611208,
+    "source": "https://www.openstreetmap.org/way/1259770389"
+  },
+  "71319": {
+    "latitude": 28.6677279,
+    "longitude": -80.8729731,
+    "source": "https://www.openstreetmap.org/way/1325271580"
+  },
+  "71320": {
+    "latitude": 38.7635998,
+    "longitude": -94.9625876,
+    "source": "https://www.openstreetmap.org/way/1329753465"
+  },
+  "7135": {
+    "latitude": 40.2309762,
+    "longitude": -77.1408385,
+    "source": "https://www.openstreetmap.org/way/217788749"
+  },
+  "71392": {
+    "latitude": 41.2421011,
+    "longitude": -87.6290184,
+    "source": "https://www.openstreetmap.org/way/1324616435"
+  },
+  "71399": {
+    "latitude": 39.0129701,
+    "longitude": -94.0661085,
+    "source": "https://www.openstreetmap.org/way/1159199521"
+  },
+  "71438": {
+    "latitude": 32.1024962,
+    "longitude": -81.1943775,
+    "source": "https://www.openstreetmap.org/way/1325268529"
+  },
+  "71439": {
+    "latitude": 30.5751037,
+    "longitude": -87.030281,
+    "source": "https://www.openstreetmap.org/way/1325272648"
+  },
+  "71443": {
+    "latitude": 40.371947,
+    "longitude": -83.7254038,
+    "source": "https://www.openstreetmap.org/way/1323901078"
+  },
+  "71474": {
+    "latitude": 30.2137506,
+    "longitude": -97.1396574,
+    "source": "https://www.openstreetmap.org/node/10261748854"
+  },
+  "71480": {
+    "latitude": 36.0768239,
+    "longitude": -102.5366878,
+    "source": "https://www.openstreetmap.org/way/1325315061"
+  },
+  "71481": {
+    "latitude": 48.5699281,
+    "longitude": -97.1890846,
+    "source": "https://www.openstreetmap.org/way/1323925496"
+  },
+  "71482": {
+    "latitude": 47.4750995,
+    "longitude": -111.3603857,
+    "source": "https://www.openstreetmap.org/way/1329189069"
+  },
+  "71487": {
+    "latitude": 38.9489037,
+    "longitude": -112.3527333,
+    "source": "https://www.openstreetmap.org/way/1038853917"
+  },
+  "71488": {
+    "latitude": 43.7363839,
+    "longitude": -98.9562455,
+    "source": "https://www.openstreetmap.org/way/1255422766"
+  },
+  "71490": {
+    "latitude": 33.6479177,
+    "longitude": -85.5057501,
+    "source": "https://www.openstreetmap.org/node/13770704758"
+  },
+  "71492": {
+    "latitude": 38.2448289,
+    "longitude": -86.3569028,
+    "source": "https://www.openstreetmap.org/way/1323938372"
+  },
+  "71503": {
+    "latitude": 37.9610005,
+    "longitude": -100.8326553,
+    "source": "https://www.openstreetmap.org/way/1258806414"
+  },
+  "71514": {
+    "latitude": 31.8622104,
+    "longitude": -106.6866253,
+    "source": "https://www.openstreetmap.org/way/1325284978"
+  },
+  "71515": {
+    "latitude": 38.2770783,
+    "longitude": -88.9033377,
+    "source": "https://www.openstreetmap.org/way/1092481607"
+  },
+  "71516": {
+    "latitude": 42.2584325,
+    "longitude": -79.7441479,
+    "source": "https://www.openstreetmap.org/way/1323918339"
+  },
+  "71524": {
+    "latitude": 40.8986752,
+    "longitude": -81.4380361,
+    "source": "https://www.openstreetmap.org/way/1323897890"
+  },
+  "71525": {
+    "latitude": 35.9699954,
+    "longitude": -83.2484885,
+    "source": "https://www.openstreetmap.org/way/1160596401"
+  },
+  "71526": {
+    "latitude": 42.9643613,
+    "longitude": -76.8487218,
+    "source": "https://www.openstreetmap.org/way/1222942840"
+  },
+  "71536": {
+    "latitude": 34.9601004,
+    "longitude": -106.6596402,
+    "source": "https://www.openstreetmap.org/way/1124744226"
+  },
+  "71562": {
+    "latitude": 42.9463726,
+    "longitude": -74.3563336,
+    "source": "https://www.openstreetmap.org/way/1309969954"
+  },
+  "71582": {
+    "latitude": 34.7986121,
+    "longitude": -80.4052982,
+    "source": "https://www.openstreetmap.org/way/1225480879"
+  },
+  "71590": {
+    "latitude": 36.4503762,
+    "longitude": -104.5928345,
+    "source": "https://www.openstreetmap.org/way/397897508"
+  },
+  "71600": {
+    "latitude": 31.7253758,
+    "longitude": -96.1770496,
+    "source": "https://www.openstreetmap.org/way/1331897294"
+  },
+  "71607": {
+    "latitude": 47.1028978,
+    "longitude": -119.3396646,
+    "source": "https://www.openstreetmap.org/way/1320811551"
+  },
+  "71608": {
+    "latitude": 45.5114984,
+    "longitude": -94.2865671,
+    "source": "https://www.openstreetmap.org/way/1323924459"
+  },
+  "71618": {
+    "latitude": 39.7330993,
+    "longitude": -94.2186631,
+    "source": "https://www.openstreetmap.org/way/1136346039"
+  },
+  "71632": {
+    "latitude": 32.3368415,
+    "longitude": -81.2595473,
+    "source": "https://www.openstreetmap.org/way/1102797424"
+  },
+  "71654": {
+    "latitude": 42.0996091,
+    "longitude": -89.0197649,
+    "source": "https://www.openstreetmap.org/way/1324606949"
+  },
+  "71659": {
+    "latitude": 41.9271599,
+    "longitude": -72.2592607,
+    "source": "https://www.openstreetmap.org/way/1167524523"
+  },
+  "71697": {
+    "latitude": 41.1710209,
+    "longitude": -79.0467629,
+    "source": "https://www.openstreetmap.org/way/1324450773"
+  },
+  "71719": {
+    "latitude": 45.2484242,
+    "longitude": -93.02306,
+    "source": "https://www.openstreetmap.org/way/1257994748"
+  },
+  "71735": {
+    "latitude": 46.2642938,
+    "longitude": -119.0821517,
+    "source": "https://www.openstreetmap.org/node/11687476874"
+  },
+  "71739": {
+    "latitude": 32.3039799,
+    "longitude": -81.8703532,
+    "source": "https://www.openstreetmap.org/way/1331887152"
+  },
+  "71801": {
+    "latitude": 42.7661488,
+    "longitude": -96.2117305,
+    "source": "https://www.openstreetmap.org/way/1323669287"
+  },
+  "71818": {
+    "latitude": 39.8420223,
+    "longitude": -89.5218732,
+    "source": "https://www.openstreetmap.org/way/1302097494"
+  },
+  "7183": {
+    "latitude": 41.8769661,
+    "longitude": -80.6673051,
+    "source": "https://www.openstreetmap.org/node/8715460627"
+  },
+  "71831": {
+    "latitude": 36.2910981,
+    "longitude": -97.3252415,
+    "source": "https://www.openstreetmap.org/way/1323913120"
+  },
+  "71862": {
+    "latitude": 41.7578454,
+    "longitude": -81.0452629,
+    "source": "https://www.openstreetmap.org/way/1392446773"
+  },
+  "71875": {
+    "latitude": 32.1615771,
+    "longitude": -94.3193074,
+    "source": "https://www.openstreetmap.org/way/1257611845"
+  },
+  "71876": {
+    "latitude": 35.7325847,
+    "longitude": -84.401078,
+    "source": "https://www.openstreetmap.org/way/1271548478"
+  },
+  "71877": {
+    "latitude": 41.4149737,
+    "longitude": -88.3674466,
+    "source": "https://www.openstreetmap.org/way/1324607295"
+  },
+  "71878": {
+    "latitude": 39.7156648,
+    "longitude": -82.6713268,
+    "source": "https://www.openstreetmap.org/way/1110610071"
+  },
+  "71898": {
+    "latitude": 40.5410674,
+    "longitude": -88.999575,
+    "source": "https://www.openstreetmap.org/way/1163498617"
+  },
+  "71899": {
+    "latitude": 41.3933144,
+    "longitude": -91.0878101,
+    "source": "https://www.openstreetmap.org/way/1324938784"
+  },
+  "71976": {
+    "latitude": 30.4623707,
+    "longitude": -81.6748002,
+    "source": "https://www.openstreetmap.org/way/1259760539"
+  },
+  "7198": {
+    "latitude": 35.6086341,
+    "longitude": -80.5180934,
+    "source": "https://www.openstreetmap.org/node/11670164686"
+  },
+  "7225": {
+    "latitude": 34.3951847,
+    "longitude": -103.1443789,
+    "source": "https://www.openstreetmap.org/way/226327844"
+  },
+  "7229": {
+    "latitude": 35.5059939,
+    "longitude": -108.8360036,
+    "source": "https://www.openstreetmap.org/way/226328152"
+  },
+  "7234": {
+    "latitude": 40.6594673,
+    "longitude": -75.0749378,
+    "source": "https://www.openstreetmap.org/way/220547359"
+  },
+  "72351": {
+    "latitude": 40.451915,
+    "longitude": -86.8501007,
+    "source": "https://www.openstreetmap.org/way/1365688111"
+  },
+  "72352": {
+    "latitude": 32.0641602,
+    "longitude": -93.5677308,
+    "source": "https://www.openstreetmap.org/way/1324952159"
+  },
+  "72389": {
+    "latitude": 31.7785919,
+    "longitude": -102.3685085,
+    "source": "https://www.openstreetmap.org/node/13099697572"
+  },
+  "72394": {
+    "latitude": 34.6746652,
+    "longitude": -82.5400278,
+    "source": "https://www.openstreetmap.org/way/1259603796"
+  },
+  "7240": {
+    "latitude": 40.6370175,
+    "longitude": -74.967824,
+    "source": "https://www.openstreetmap.org/way/220548274"
+  },
+  "72473": {
+    "latitude": 26.2496748,
+    "longitude": -97.7266278,
+    "source": "https://www.openstreetmap.org/way/1311708631"
+  },
+  "72566": {
+    "latitude": 39.4554828,
+    "longitude": -108.0447597,
+    "source": "https://www.openstreetmap.org/way/1324454488"
+  },
+  "72574": {
+    "latitude": 32.2663192,
+    "longitude": -109.8472604,
+    "source": "https://www.openstreetmap.org/way/1325285715"
+  },
+  "72575": {
+    "latitude": 30.9234613,
+    "longitude": -88.5143418,
+    "source": "https://www.openstreetmap.org/way/1258801510"
+  },
+  "72586": {
+    "latitude": 30.4776561,
+    "longitude": -92.0741036,
+    "source": "https://www.openstreetmap.org/way/1365973701"
+  },
+  "7263": {
+    "latitude": 41.0521895,
+    "longitude": -102.0705214,
+    "source": "https://www.openstreetmap.org/node/7502086792"
+  },
+  "72642": {
+    "latitude": 38.0794956,
+    "longitude": -117.2529295,
+    "source": "https://www.openstreetmap.org/way/1151336666"
+  },
+  "72648": {
+    "latitude": 38.4496482,
+    "longitude": -105.1570461,
+    "source": "https://www.openstreetmap.org/way/1288212487"
+  },
+  "72649": {
+    "latitude": 41.9821707,
+    "longitude": -114.671324,
+    "source": "https://www.openstreetmap.org/way/1324491649"
+  },
+  "72650": {
+    "latitude": 28.4157037,
+    "longitude": -99.2493081,
+    "source": "https://www.openstreetmap.org/way/1325296129"
+  },
+  "72667": {
+    "latitude": 33.8275911,
+    "longitude": -93.395804,
+    "source": "https://www.openstreetmap.org/way/1352058279"
+  },
+  "72668": {
+    "latitude": 31.4281461,
+    "longitude": -110.9626409,
+    "source": "https://www.openstreetmap.org/way/1325286656"
+  },
+  "72701": {
+    "latitude": 38.2570961,
+    "longitude": -90.4041096,
+    "source": "https://www.openstreetmap.org/way/1539448686"
+  },
+  "72702": {
+    "latitude": 32.5962173,
+    "longitude": -93.8290612,
+    "source": "https://www.openstreetmap.org/way/1365821681"
+  },
+  "72714": {
+    "latitude": 32.8784001,
+    "longitude": -85.1479483,
+    "source": "https://www.openstreetmap.org/way/1325276839"
+  },
+  "72719": {
+    "latitude": 36.8880802,
+    "longitude": -113.9388714,
+    "source": "https://www.openstreetmap.org/way/1242398933"
+  },
+  "72745": {
+    "latitude": 44.0017674,
+    "longitude": -75.9229017,
+    "source": "https://www.openstreetmap.org/way/1305766580"
+  },
+  "72756": {
+    "latitude": 41.6528902,
+    "longitude": -86.8965522,
+    "source": "https://www.openstreetmap.org/way/1539872321"
+  },
+  "72757": {
+    "latitude": 30.4674428,
+    "longitude": -89.6868979,
+    "source": "https://www.openstreetmap.org/node/11598648173"
+  },
+  "72791": {
+    "latitude": 37.312971,
+    "longitude": -108.6082637,
+    "source": "https://www.openstreetmap.org/way/1324495746"
+  },
+  "72806": {
+    "latitude": 32.8952184,
+    "longitude": -93.8657791,
+    "source": "https://www.openstreetmap.org/way/1372919675"
+  },
+  "72809": {
+    "latitude": 29.7454399,
+    "longitude": -81.349258,
+    "source": "https://www.openstreetmap.org/way/1365984792"
+  },
+  "72905": {
+    "latitude": 28.9956939,
+    "longitude": -98.4329122,
+    "source": "https://www.openstreetmap.org/way/1530502841"
+  },
+  "7293": {
+    "latitude": 36.7581215,
+    "longitude": -89.5344289,
+    "source": "https://www.openstreetmap.org/way/226181185"
+  },
+  "72968": {
+    "latitude": 36.2250096,
+    "longitude": -80.3221714,
+    "source": "https://www.openstreetmap.org/way/1368757910"
+  },
+  "72969": {
+    "latitude": 40.8482583,
+    "longitude": -84.312147,
+    "source": "https://www.openstreetmap.org/way/1539445521"
+  },
+  "72972": {
+    "latitude": 37.0766374,
+    "longitude": -94.1032005,
+    "source": "https://www.openstreetmap.org/way/1539443396"
+  },
+  "72995": {
+    "latitude": 44.7854779,
+    "longitude": -117.808561,
+    "source": "https://www.openstreetmap.org/way/1539446558"
+  },
+  "72996": {
+    "latitude": 40.9639502,
+    "longitude": -80.6585327,
+    "source": "https://www.openstreetmap.org/way/1380117727"
+  },
+  "73085": {
+    "latitude": 30.7736874,
+    "longitude": -83.2984874,
+    "source": "https://www.openstreetmap.org/way/1488763077"
+  },
+  "73088": {
+    "latitude": 32.1809497,
+    "longitude": -81.4571187,
+    "source": "https://www.openstreetmap.org/way/1539966195"
+  },
+  "7332": {
+    "latitude": 42.1349199,
+    "longitude": -83.2398256,
+    "source": "https://www.openstreetmap.org/way/677421985"
+  },
+  "7372": {
+    "latitude": 38.9166231,
+    "longitude": -84.6268365,
+    "source": "https://www.openstreetmap.org/way/1331889007"
+  },
+  "7398": {
+    "latitude": 41.6600843,
+    "longitude": -93.4997853,
+    "source": "https://www.openstreetmap.org/way/223444086"
+  },
+  "7406": {
+    "latitude": 42.4356835,
+    "longitude": -96.372509,
+    "source": "https://www.openstreetmap.org/way/225361842"
+  },
+  "7410": {
+    "latitude": 41.6309112,
+    "longitude": -93.7798436,
+    "source": "https://www.openstreetmap.org/way/132733836"
+  },
+  "7436": {
+    "latitude": 39.9478645,
+    "longitude": -86.3575415,
+    "source": "https://www.openstreetmap.org/way/223165641"
+  },
+  "7437": {
+    "latitude": 39.3180267,
+    "longitude": -85.3276966,
+    "source": "https://www.openstreetmap.org/way/219705122"
+  },
+  "7457": {
+    "latitude": 39.1361542,
+    "longitude": -88.5668208,
+    "source": "https://www.openstreetmap.org/way/223479980"
+  },
+  "7466": {
+    "latitude": 37.7399825,
+    "longitude": -88.9640428,
+    "source": "https://www.openstreetmap.org/way/1212925347"
+  },
+  "7469": {
+    "latitude": 38.6504714,
+    "longitude": -90.1313363,
+    "source": "https://www.openstreetmap.org/way/263998973"
+  },
+  "7533": {
+    "latitude": 28.875617,
+    "longitude": -82.0945589,
+    "source": "https://www.openstreetmap.org/way/226886623"
+  },
+  "7611": {
+    "latitude": 35.0819807,
+    "longitude": -97.8892826,
+    "source": "https://www.openstreetmap.org/way/1323672323"
+  },
+  "7625": {
+    "latitude": 35.5181697,
+    "longitude": -98.8709879,
+    "source": "https://www.openstreetmap.org/way/226286402"
+  },
+  "7635": {
+    "latitude": 32.3276964,
+    "longitude": -86.3318159,
+    "source": "https://www.openstreetmap.org/node/13908279067"
+  },
+  "7636": {
+    "latitude": 33.1730671,
+    "longitude": -87.478841,
+    "source": "https://www.openstreetmap.org/way/105818796"
+  },
+  "7655": {
+    "latitude": 35.2239834,
+    "longitude": -99.8698905,
+    "source": "https://www.openstreetmap.org/way/226290641"
+  },
+  "7705": {
+    "latitude": 35.2195773,
+    "longitude": -114.0067928,
+    "source": "https://www.openstreetmap.org/way/230486478"
+  },
+  "7708": {
+    "latitude": 26.6550548,
+    "longitude": -81.8015788,
+    "source": "https://www.openstreetmap.org/way/236421648"
+  },
+  "7719": {
+    "latitude": 38.8398256,
+    "longitude": -91.2291786,
+    "source": "https://www.openstreetmap.org/way/231121862"
+  },
+  "7733": {
+    "latitude": 35.1941857,
+    "longitude": -101.7230062,
+    "source": "https://www.openstreetmap.org/way/236120077"
+  },
+  "7767": {
+    "latitude": 41.0980627,
+    "longitude": -104.8541408,
+    "source": "https://www.openstreetmap.org/way/225052783"
+  },
+  "7792": {
+    "latitude": 33.2077655,
+    "longitude": -84.0648724,
+    "source": "https://www.openstreetmap.org/way/219843904"
+  },
+  "7825": {
+    "latitude": 38.0605849,
+    "longitude": -85.7027431,
+    "source": "https://www.openstreetmap.org/way/267331645"
+  },
+  "7838": {
+    "latitude": 44.7808345,
+    "longitude": -93.0336401,
+    "source": "https://www.openstreetmap.org/way/231137530"
+  },
+  "7946": {
+    "latitude": 42.5273302,
+    "longitude": -88.9799649,
+    "source": "https://www.openstreetmap.org/way/267159051"
+  },
+  "8840": {
+    "latitude": 35.3778251,
+    "longitude": -97.4962283,
+    "source": "https://www.openstreetmap.org/way/226296154"
+  },
+  "8927": {
+    "latitude": 35.3816129,
+    "longitude": -96.6704579,
+    "source": "https://www.openstreetmap.org/way/997806065"
+  },
+  "8961": {
+    "latitude": 31.4016525,
+    "longitude": -103.4861521,
+    "source": "https://www.openstreetmap.org/way/236133457"
+  },
+  "8987": {
+    "latitude": 35.4865839,
+    "longitude": -95.1480979,
+    "source": "https://www.openstreetmap.org/way/226297127"
+  },
+  "906": {
+    "latitude": 35.1578227,
+    "longitude": -90.1379994,
+    "source": "https://www.openstreetmap.org/way/219424141"
+  },
+  "912": {
+    "latitude": 33.2805481,
+    "longitude": -87.0907447,
+    "source": "https://www.openstreetmap.org/way/218492787"
+  },
+  "9160": {
+    "latitude": 40.7603403,
+    "longitude": -98.5867635,
+    "source": "https://www.openstreetmap.org/way/263299693"
+  },
+  "9365": {
+    "latitude": 34.3396438,
+    "longitude": -79.5337456,
+    "source": "https://www.openstreetmap.org/way/231126396"
+  },
+  "9382": {
+    "latitude": 39.8314244,
+    "longitude": -84.630696,
+    "source": "https://www.openstreetmap.org/way/229319024"
+  },
+  "9383": {
+    "latitude": 39.9455453,
+    "longitude": -82.5366791,
+    "source": "https://www.openstreetmap.org/way/221392148"
+  },
+  "9386": {
+    "latitude": 41.1745576,
+    "longitude": -83.6469437,
+    "source": "https://www.openstreetmap.org/way/220278401"
+  },
+  "9403": {
+    "latitude": 40.6595485,
+    "longitude": -75.0726433,
+    "source": "https://www.openstreetmap.org/way/220547531"
+  },
+  "9423": {
+    "latitude": 38.939803,
+    "longitude": -91.9386955,
+    "source": "https://www.openstreetmap.org/way/220039244"
+  },
+  "9468": {
+    "latitude": 41.5905643,
+    "longitude": -87.2398851,
+    "source": "https://www.openstreetmap.org/way/229469514"
+  },
+  "9469": {
+    "latitude": 35.0471962,
+    "longitude": -81.8117863,
+    "source": "https://www.openstreetmap.org/way/1089762177"
+  },
+  "9485": {
+    "latitude": 33.7211551,
+    "longitude": -84.903882,
+    "source": "https://www.openstreetmap.org/way/1306985668"
+  },
+  "9618": {
+    "latitude": 33.3438127,
+    "longitude": -96.589822,
+    "source": "https://www.openstreetmap.org/way/1305176141"
+  },
+  "9638": {
+    "latitude": 34.2672762,
+    "longitude": -79.7020636,
+    "source": "https://www.openstreetmap.org/way/236634914"
+  },
+  "9675": {
+    "latitude": 35.8819669,
+    "longitude": -84.2351539,
+    "source": "https://www.openstreetmap.org/way/220072524"
+  },
+  "9703": {
+    "latitude": 41.7861687,
+    "longitude": -80.8533897,
+    "source": "https://www.openstreetmap.org/relation/18122025"
+  },
+  "977": {
+    "latitude": 33.6615576,
+    "longitude": -114.2361097,
+    "source": "https://www.openstreetmap.org/way/264996164"
+  },
+  "9808": {
+    "latitude": 42.2963667,
+    "longitude": -83.8763346,
+    "source": "https://www.openstreetmap.org/way/223084738"
+  },
+  "9821": {
+    "latitude": 35.9978945,
+    "longitude": -86.5949459,
+    "source": "https://www.openstreetmap.org/way/291649829"
+  },
+  "9855": {
+    "latitude": 39.5521813,
+    "longitude": -86.0463582,
+    "source": "https://www.openstreetmap.org/way/225347185"
+  },
+  "9862": {
+    "latitude": 41.5725822,
+    "longitude": -87.4013194,
+    "source": "https://www.openstreetmap.org/way/229466172"
+  },
+  "9941": {
+    "latitude": 32.732334,
+    "longitude": -111.5488942,
+    "source": "https://www.openstreetmap.org/way/223408740"
+  },
+  "9959": {
+    "latitude": 37.9396164,
+    "longitude": -77.4686851,
+    "source": "https://www.openstreetmap.org/way/220794339"
+  },
+  "9995": {
+    "latitude": 41.6132213,
+    "longitude": -93.7796762,
+    "source": "https://www.openstreetmap.org/way/824032557"
+  }
+}

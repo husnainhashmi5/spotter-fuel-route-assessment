@@ -1,0 +1,19 @@
+{
+  "id": "a1211221-9f18-409b-889f-9a74ae2e035d",
+  "name": "Route & Refuel — Local",
+  "values": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:8000",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "last_coordinate_summary",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    }
+  ],
+  "_postman_variable_scope": "environment"
+}
