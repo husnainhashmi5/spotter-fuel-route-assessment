@@ -95,3 +95,13 @@ def test_health_and_map(client):
     assert client.get("/api/health/").status_code == 200
     assert client.get("/").status_code == 200
     assert client.get("/api/schema/").json()["openapi"] == "3.1.0"
+
+
+def test_map_sends_origin_referrer_for_osm_tiles(client):
+    response = client.get("/")
+    # OSM requires a Referer on browser tile requests. Sending only the origin
+    # identifies the site without disclosing page paths or query parameters.
+    assert response.headers["Referrer-Policy"] == "strict-origin-when-cross-origin"
+    html = response.content.decode()
+    assert "https://tile.openstreetmap.org/{z}/{x}/{y}.png" in html
+    assert "{s}.tile.openstreetmap.org" not in html

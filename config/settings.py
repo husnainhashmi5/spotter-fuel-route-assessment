@@ -50,4 +50,6 @@ HTTP_USER_AGENT = os.getenv("HTTP_USER_AGENT", "SpotterAssessment/1.0 (local ass
 ROUTE_CACHE_SECONDS = int(os.getenv("ROUTE_CACHE_SECONDS", "86400"))
 HTTP_TIMEOUT_SECONDS = 20
 SECURE_CONTENT_TYPE_NOSNIFF = True
+# Identify the site to map tiles without exposing page paths or query strings.
+SECURE_REFERRER_POLICY = "strict-origin-when-cross-origin"
 X_FRAME_OPTIONS = "DENY"

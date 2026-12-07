@@ -96,7 +96,7 @@ Defaults use the [public OSRM routing service](https://project-osrm.org/docs/v26
 | `DJANGO_SECRET_KEY` | Set a private value when debug is disabled |
 | `DJANGO_ALLOWED_HOSTS` | Comma-separated hosts, default `localhost,127.0.0.1,testserver` |
 
-The file-lock rate limiter coordinates processes sharing the same host/filesystem. It does not coordinate multiple hosts or isolated container filesystems. For production, use dedicated/self-hosted routing and geocoding, a shared limiter/cache, application rate limits, HTTPS, and a managed database. The map loads Leaflet 1.9.4 and [OpenStreetMap tiles](https://operations.osmfoundation.org/policies/tiles/); OSM attribution and a map-correction link are displayed.
+The file-lock rate limiter coordinates processes sharing the same host/filesystem. It does not coordinate multiple hosts or isolated container filesystems. For production, use dedicated/self-hosted routing and geocoding, a shared limiter/cache, application rate limits, HTTPS, and a managed database. The map loads Leaflet 1.9.4 and [OpenStreetMap tiles](https://operations.osmfoundation.org/policies/tiles/); OSM attribution and a map-correction link are displayed. The page uses `strict-origin-when-cross-origin` so browser tile requests identify the site without exposing page paths or query strings. Preserve this referrer policy when deploying; suppressing the cross-origin referrer can cause blocked tiles.
 
 ## Verify and demonstrate
 
